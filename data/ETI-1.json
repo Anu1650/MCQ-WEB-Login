@@ -1,0 +1,721 @@
+[
+  {
+    "question": "Which of these schools was not among the early leaders in AI research?",
+    "options": {
+      "A": "Dartmouth University",
+      "B": "Harvard University",
+      "C": "Massachusetts Institute of Technology",
+      "D": "Stanford University",
+      "E": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DARPA, the agency that has funded a great deal of American AI research, is part of the Department of:",
+    "options": {
+      "A": "Defense",
+      "B": "Energy",
+      "C": "Education",
+      "D": "Justice",
+      "E": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The conference that launched the AI revolution in 1956 was held at:",
+    "options": {
+      "A": "Dartmouth",
+      "B": "Harvard",
+      "C": "New York",
+      "D": "Stanford",
+      "E": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the term used for describing the judgmental or commonsense part of problem solving?",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical",
+      "E": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What of the following is considered to be a pivotal event in the history of AI?",
+    "options": {
+      "A": "1949, Donald O, The organization of Behavior.",
+      "B": "1950, Computing Machinery and Intelligence.",
+      "C": "1956, Dartmouth University Conference Organized by John McCarthy.",
+      "D": "1961, Computer and Computer Sense.",
+      "E": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A certain Professor at the Stanford University coined the word 'artificial intelligence' in 1956 at a conference held at Dartmouth College. Can you name the Professor?",
+    "options": {
+      "A": "David Levy",
+      "B": "John McCarthy",
+      "C": "Joseph Weizenbaum",
+      "D": "Hans Berliner",
+      "E": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The field that investigates the mechanics of human intelligence is:",
+    "options": {
+      "A": "History",
+      "B": "Cognitive science",
+      "C": "Psychology",
+      "D": "Sociology",
+      "E": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A.M. Turing developed a technique for determining whether a computer could or could not demonstrate artificial intelligence. Presently, this technique is called:",
+    "options": {
+      "A": "Turing Test",
+      "B": "Algorithm",
+      "C": "Boolean Algebra",
+      "D": "Logarithm",
+      "E": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The first AI programming language was called:",
+    "options": {
+      "A": "BASIC",
+      "B": "FORTRAN",
+      "C": "IPL",
+      "D": "LISP",
+      "E": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is Artificial Intelligence?",
+    "options": {
+      "A": "Putting your intelligence into Computer",
+      "B": "Programming with your own intelligence",
+      "C": "Making a Machine intelligent",
+      "D": "Putting more memory into Computer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Who is a father of AI?",
+    "options": {
+      "A": "Alain Colmerauer",
+      "B": "John McCarthy",
+      "C": "Nicklaus Wirth",
+      "D": "Seymour Papert"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Artificial Intelligence has its expansion in the following application.",
+    "options": {
+      "A": "Planning and Scheduling",
+      "B": "Game Playing",
+      "C": "Robotics",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The characteristics of the computer system capable of thinking, reasoning and learning is known is",
+    "options": {
+      "A": "machine intelligence",
+      "B": "human intelligence",
+      "C": "artificial intelligence",
+      "D": "virtual intelligence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The first AI programming language was called:",
+    "options": {
+      "A": "BASIC",
+      "B": "FORTRAN",
+      "C": "IPL",
+      "D": "LISP"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The first widely used commercial form of Artificial Intelligence (AI) is being used in many popular products like microwave ovens, automobiles and plug in circuit boards for desktop PCs. What is name of AI?",
+    "options": {
+      "A": "Boolean logic",
+      "B": "Human logic",
+      "C": "Fuzzy logic",
+      "D": "Functional logic"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is the term used for describing the judgmental or commonsense part of problem solving?",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ is a branch of computer science which deals with helping machines finds solutions to complex problems in a more human like fashions",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Internet of Things",
+      "C": "Embedded System",
+      "D": "Cyber Security"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In ____ the goal is for the software to use what it has learned in one area to solve problems in other areas.",
+    "options": {
+      "A": "Machine Learning",
+      "B": "Deep Learning",
+      "C": "Neural Networks",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer programs that mimic the way the human brain processes information is called as",
+    "options": {
+      "A": "Machine Learning",
+      "B": "Deep Learning",
+      "C": "Neural Networks",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A ____ is a rule of thumb, strategy, trick, simplification, or any other kind of device which drastically limits search for solutions in large problem spaces.",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ do not guarantee optimal/any solutions",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Cognitive science related with _____",
+    "options": {
+      "A": "Act like human",
+      "B": "ELIZA",
+      "C": "Think like human",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ Model should reflect how results were obtained.",
+    "options": {
+      "A": "Design model",
+      "B": "Logic model",
+      "C": "Computational model",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Communication between man and machine is related with ______",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "All of above",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "ELIZA created by _____",
+    "options": {
+      "A": "John McCarthy",
+      "B": "Steve Russell",
+      "C": "Alain Colmerauer",
+      "D": "Joseph Weizenbaum"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The concept derived from ________ level are propositional logic, tautology, predicate calculus, model, temporal logic.",
+    "options": {
+      "A": "Cognition level",
+      "B": "Logic level",
+      "C": "Functional level",
+      "D": "All of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "PROLOG is an AI programming language which solves problems with a form of symbolic logic known as ______.",
+    "options": {
+      "A": "Propositional logic",
+      "B": "Tautology",
+      "C": "Predicate calculus",
+      "D": "Temporal logic"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The ____ level contains constituents at the third level which are knowledge based system, heuristic search, automatic theorem proving, multi-agent system.",
+    "options": {
+      "A": "Cognition level",
+      "B": "Gross level",
+      "C": "Functional level",
+      "D": "All of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "PROLOG, LISP, NLP are the language of ____",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Machine Learning",
+      "C": "Internet of Things",
+      "D": "Deep Learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ is used for AI because it supports the implementation of software that computes with symbols very well.",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "PROLOG",
+      "D": "NLP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Symbols, symbolic expressions and computing with those is at the core of ______",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "PROLOG",
+      "D": "NLP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ that deals with the interaction between computers and humans using the natural language",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "PROLOG",
+      "D": "NLP"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The core components are constituents of AI are derived from",
+    "options": {
+      "A": "Concept of logic",
+      "B": "Cognition",
+      "C": "Computation",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Aristotle’s theory of syllogism and Descartes and Kant’s critic of pure reasoning made knowledge on _____.",
+    "options": {
+      "A": "Logic",
+      "B": "Computation logic",
+      "C": "Cognition logic",
+      "D": "All of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Charles Babbage and Boole who demonstrate the power of _______",
+    "options": {
+      "A": "Logic",
+      "B": "Computation logic",
+      "C": "Cognition logic",
+      "D": "All of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In 1960s, _____ pushed the logical formalism to integrate reasoning with knowledge.",
+    "options": {
+      "A": "Marvin Minsky",
+      "B": "Alain Colmerauer",
+      "C": "John McCarthy",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Sensing organs as input, mechanical movement organs as output and CNS in brain as control and computing devices is known as _____ of human being",
+    "options": {
+      "A": "Information Control Paradigm",
+      "B": "Information Processing Paradigm",
+      "C": "Information Processing Control",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ model were developed and incorporated in machines which mimicked the functionalities of human origin.",
+    "options": {
+      "A": "Functional model",
+      "B": "Neural model",
+      "C": "Computational model",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Chomsky’s linguistic computational theory generated a model for syntactic analysis through __________",
+    "options": {
+      "A": "Regular Grammar",
+      "B": "Regular Expression",
+      "C": "Regular Word",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Human to Machine is _____ and Machine to Machine is ______.",
+    "options": {
+      "A": "Process, Process",
+      "B": "Process, Program",
+      "C": "Program, Hardware",
+      "D": "Program, Program"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Weak AI is also known as ____",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ AI is able to perform dedicated task.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Narrow AI is performs multiple task at a time.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Weak AI is____________",
+    "options": {
+      "A": "The embodiment of human intellectual capabilities within a computer.",
+      "B": "A set of computer programs that produce output that would be considered to reflect intelligence if it were generated by humans.",
+      "C": "The study of mental faculties through the use of mental models implemented on a computer",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Strong AI is__________",
+    "options": {
+      "A": "The embodiment of human intellectual capabilities within a computer.",
+      "B": "A set of computer programs that produce output that would be considered to reflect intelligence if it were generated by humans.",
+      "C": "The study of mental faculties through the use of mental models implemented on a computer",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Artificial intelligence is___________",
+    "options": {
+      "A": "The embodiment of human intellectual capabilities within a computer.",
+      "B": "A set of computer programs that produce output that would be considered to reflect intelligence if it were generated by humans.",
+      "C": "The study of mental faculties through the use of mental models implemented on a computer",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Apple siri is a good example of ______ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IBM Watson supercomputer comes under ____ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ AI is a type of intelligence which could perform any intellectual task with efficiency like human.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The idea behind _________AI to make such a system which could be smarter and think like a human by its own.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The worldwide researchers are now focusing on developing machines with ___ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Playing chess, purchasing suggestions on e-commerce site, self-driving cars, speech recognition, and image recognition are the example of ____.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Machine can perform any task better than human with cognitive properties is known as ___ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Ability to think, puzzle, make judgments, plan, learn, communication by its own is known as ___ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____ AI is hypothetical concept of AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which AI system not store memories or past experiences for future actions.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which machines only focus on current scenarios and react on it as per as possible best action.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IBM’s deep blue system is example of ___.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Google Alpha Go is example of ____.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which can stores past experiences or some data for short period time.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Self-driving car is example of ____.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which AI should understand the human emotions, people, and beliefs and be able to interact socially like humans.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which machines will be smarter than human mind?",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "Self-Awareness"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_________machines will have their own consciousness and sentiments",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Theory of mind",
+      "C": "Self-Awareness",
+      "D": "Both B & C"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which is not the commonly used programming language for AI?",
+    "options": {
+      "A": "PROLOG",
+      "B": "LISP",
+      "C": "Perl",
+      "D": "Java script"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is Machine learning?",
+    "options": {
+      "A": "The autonomous acquisition of knowledge through the use of computer programs",
+      "B": "The autonomous acquisition of knowledge through the use of manual programs",
+      "C": "The selective acquisition of knowledge through the use of computer programs",
+      "D": "The selective acquisition of knowledge through the use of manual programs"
+    }
+  },
+  {
+    "question": "______________is a branch of science that deals with programing the systems in such a way that they automatically learn and improve with experience",
+    "options": {
+      "A": "Machine Learning",
+      "B": "Deep Learning",
+      "C": "Neural Networks",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Classifying email as a spam, labeling webpages based on their content, voice recognition are the example of _____.",
+    "options": {
+      "A": "Supervised learning",
+      "B": "Unsupervised learning",
+      "C": "Machine learning",
+      "D": "Deep learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "K-means, self-organizing maps, hierarchical clustering are the example of _____.",
+    "options": {
+      "A": "Supervised learning",
+      "B": "Unsupervised learning",
+      "C": "Machine learning",
+      "D": "Deep learning"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Deep learning is a subfield of machine learning where concerned algorithms are inspired by the structured and function of the brain called _____.",
+    "options": {
+      "A": "Machine learning",
+      "B": "Artificial neural networks",
+      "C": "Deep learning",
+      "D": "Robotics"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Machine learning invent by _____.",
+    "options": {
+      "A": "John McCarthy",
+      "B": "Nicklaus Wirth",
+      "C": "Joseph Weizenbaum",
+      "D": "Arthur Samuel"
+    },
+    "correct_option": "D"
+  }
+]

@@ -1,0 +1,670 @@
+[
+  {
+    "question": "SNMP stands for",
+    "options": {
+      "A": "Simple Network Messaging Protocol",
+      "B": "Simple Network Mailing Protocol",
+      "C": "Simple Network Management Protocol",
+      "D": "Simple Network Master Protocol"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following tool is used for Network Testing and port Scanning",
+    "options": {
+      "A": "NetCat",
+      "B": "SuperScan",
+      "C": "NetScan",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Banner grabbing is used for",
+    "options": {
+      "A": "White Hat Hacking",
+      "B": "Black Hat Hacking",
+      "C": "Grey Hat Hacking",
+      "D": "Script Kiddies"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "An attacker can create an attack by sending hundreds or thousands of e-mails a with very large attachments.",
+    "options": {
+      "A": "Connection Attack",
+      "B": "Auto responder Attack",
+      "C": "Attachment Overloading Attack",
+      "D": "All the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following tool is used for Windows for network queries from DNS lookups to trace routes?",
+    "options": {
+      "A": "Sam Spade",
+      "B": "SuperScan",
+      "C": "NetScan",
+      "D": "Netcat"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which tool is used for ping sweeps and port scanning?",
+    "options": {
+      "A": "Netcat",
+      "B": "SamSpade",
+      "C": "SuperScan",
+      "D": "All the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following tool is used for security checks as port scanning and firewall testing?",
+    "options": {
+      "A": "Netcat",
+      "B": "Nmap",
+      "C": "Netscan",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the most important activity in system cracking?",
+    "options": {
+      "A": "Information gathering",
+      "B": "Cracking password",
+      "C": "Escalating privileges",
+      "D": "Covering tracks"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which Nmap scan does not completely open a TCP connection?",
+    "options": {
+      "A": "SYN stealth scan",
+      "B": "TCP scan",
+      "C": "XMAS tree scan",
+      "D": "ACK scan"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Key loggers are form of",
+    "options": {
+      "A": "Spyware",
+      "B": "Shoulder surfing",
+      "C": "Trojan",
+      "D": "Social engineering"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Nmap is abbreviated as Network Mapper.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is a popular tool used for discovering network as well as security auditing.",
+    "options": {
+      "A": "Ettercap",
+      "B": "Metasploit",
+      "C": "Nmap",
+      "D": "Burp Suit"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of this Nmap do not check?",
+    "options": {
+      "A": "Services different hosts are offering",
+      "B": "On what OS they are running.",
+      "C": "What kind of firewall in use?",
+      "D": "What type of antivirus in use?"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is purpose of Denial of Service attacks?",
+    "options": {
+      "A": "Exploit weakness in TCP/IP attack.",
+      "B": "To execute a trojan horse on a system.",
+      "C": "To overload a system so it is no longer operational.",
+      "D": "To shutdown services by turning them off."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the some of the most common vulnerabilities that exist in a network system?",
+    "options": {
+      "A": "Changing manufacturer, or recommended settings of newly installed application.",
+      "B": "Additional unused feature on commercial software package.",
+      "C": "Utilizing open source application code.",
+      "D": "Balancing security and ease of use of system."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not a characteristic of ethical hacker?",
+    "options": {
+      "A": "Excellent knowledge of Windows.",
+      "B": "Understands the process of exploiting network vulnerabilities.",
+      "C": "Patience, persistence and perseverance.",
+      "D": "Has the highest level of security for the organization."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ ethical hacking.",
+    "options": {
+      "A": "Local networking",
+      "B": "Social engineering",
+      "C": "Physical entry",
+      "D": "Remote networking"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The first phase of hacking an IT system is compromise of which foundation of security?",
+    "options": {
+      "A": "Availability",
+      "B": "Confidentiality",
+      "C": "Integrity",
+      "D": "Authentication"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Why would a ping sweep be used?",
+    "options": {
+      "A": "To identify live systems",
+      "B": "To locate live systems",
+      "C": "To identify open ports",
+      "D": "To locate firewalls"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What are the port states determined by Nmap?",
+    "options": {
+      "A": "Active, inactive, standby",
+      "B": "Open, half-open, closed",
+      "C": "Open, filtered, unfiltered",
+      "D": "Active, closed, unused"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What port does Telnet use?",
+    "options": {
+      "A": "22",
+      "B": "80",
+      "C": "20",
+      "D": "23"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following will allow foot printing to be conducted without detection?",
+    "options": {
+      "A": "PingSweep",
+      "B": "Traceroute",
+      "C": "War Dialers",
+      "D": "ARIN"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Performing hacking activities with the intent on gaining visibility for an unfair situation is called",
+    "options": {
+      "A": "Cracking",
+      "B": "Analysis",
+      "C": "Hacktivism",
+      "D": "Exploitation"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Why would a hacker use a proxy server?",
+    "options": {
+      "A": "To create a stronger connection with the target.",
+      "B": "To create a ghost server on the network.",
+      "C": "To obtain a remote access connection",
+      "D": "To hide malicious activity on the network"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which phase of hacking performs actual attack on a network or system?",
+    "options": {
+      "A": "Reconnaissance",
+      "B": "Maintaining Access",
+      "C": "Scanning",
+      "D": "Gaining Access"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ stack",
+    "options": {
+      "A": "Passive stack",
+      "B": "Active stack",
+      "C": "Passive banner grabbing",
+      "D": "Scanned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Services running on a system are determined by",
+    "options": {
+      "A": "The system’s IP address",
+      "B": "The Active Directory",
+      "C": "The system’s network name",
+      "D": "The port assigned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What are the types of scanning?",
+    "options": {
+      "A": "Port, network, and services",
+      "B": "Network, vulnerability, and port",
+      "C": "Passive, active, and interactive",
+      "D": "Server, client, and network"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Enumeration is part of what phase of ethical hacking?",
+    "options": {
+      "A": "Reconnaissance",
+      "B": "Maintaining Access",
+      "C": "Gaining Access",
+      "D": "Scanning"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "is a popular IP address and port scanner.",
+    "options": {
+      "A": "Cain and Abel",
+      "B": "Snort",
+      "C": "Angry IP Scanner",
+      "D": "Ettercap"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "is a popular tool used for network analysis in multiprotocol diverse network",
+    "options": {
+      "A": "Snort",
+      "B": "SuperScan",
+      "C": "Burp Suit",
+      "D": "EtterPeak"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "scans TCP ports and resolves different hostnames.",
+    "options": {
+      "A": "SuperScan",
+      "B": "Snort",
+      "C": "Ettercap",
+      "D": "QualysGuard"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What tool can be used to perform SNMP enumeration?",
+    "options": {
+      "A": "DNSlookup",
+      "B": "Whois",
+      "C": "Nslookup",
+      "D": "IP Network Browser"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Wireshark is a tool.",
+    "options": {
+      "A": "network protocol analysis",
+      "B": "network connection security",
+      "C": "connection analysis",
+      "D": "defending malicious packet-filtering"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Aircrack-ng is used for",
+    "options": {
+      "A": "Firewall bypassing",
+      "B": "Wi-Fi attacks",
+      "C": "Packet filtering",
+      "D": "System password cracking"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Phishing is a form of",
+    "options": {
+      "A": "Spamming",
+      "B": "Identify Theft",
+      "C": "Impersonation",
+      "D": "Scanning"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the types of scanning?",
+    "options": {
+      "A": "Port, network, and services",
+      "B": "Network, vulnerability, and port",
+      "C": "Passive, active, and interactive",
+      "D": "Server, client, and network"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "is used for searching of multiple hosts in order to target just one specific open port.",
+    "options": {
+      "A": "Ping Sweep",
+      "B": "Port scan",
+      "C": "Ipconfig",
+      "D": "Spamming"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ARP spoofing is often referred to as",
+    "options": {
+      "A": "Man-in-the-Middle attack",
+      "B": "Denial-of-Service attack",
+      "C": "Sniffing",
+      "D": "Spoofing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is a tool that allows you to look into network and analyze data going across the wire for network optimization, security and troubleshooting purposes.",
+    "options": {
+      "A": "Network analyzer",
+      "B": "Crypt tool",
+      "C": "John-the -Ripper",
+      "D": "Back track"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is not a function of network analyzer tool.",
+    "options": {
+      "A": "Captures all network traffic",
+      "B": "Interprets or decodes what is found into a human-readable format.",
+      "C": "Displays it all in chronological order.",
+      "D": "Banner grabbing"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "protocol is used for network monitoring.",
+    "options": {
+      "A": "FTP",
+      "B": "SNMP",
+      "C": "RELNET",
+      "D": "ARP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the attack called “evil twin”?",
+    "options": {
+      "A": "rouge access point",
+      "B": "ARP poisoning",
+      "C": "session hijacking",
+      "D": "MAC spoofing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the primary goal of an ethical hacker?",
+    "options": {
+      "A": "avoiding detection",
+      "B": "testing security controls",
+      "C": "resolving security vulnerabilities",
+      "D": "determining return on investment for security measures"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the forms of password cracking technique?",
+    "options": {
+      "A": "Attack syllable",
+      "B": "Attack brute forcing",
+      "C": "Attacks hybrid",
+      "D": "All the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which type of hacker represents the highest risk to your network?",
+    "options": {
+      "A": "black-hat hackers",
+      "B": "grey-hat hackers",
+      "C": "script kiddies",
+      "D": "disgruntled employees"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Hacking for a cause is called",
+    "options": {
+      "A": "hacktivism",
+      "B": "black-hat hacking",
+      "C": "active hacking",
+      "D": "activism"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is a type of cyber attack that occurs from outside the network.",
+    "options": {
+      "A": "local access",
+      "B": "remote attack",
+      "C": "internal attack",
+      "D": "physical access"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A type of attack that overloads the resources of a single system to cause it to crash or hang.",
+    "options": {
+      "A": "Resource Starvation",
+      "B": "Active Sniffing",
+      "C": "Passive Sniffing",
+      "D": "Session Hijacking"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In computer networking, is any technical effort to manipulate the normal behavior of network connections and connected systems.",
+    "options": {
+      "A": "Hacking",
+      "B": "Evidence",
+      "C": "Tracing",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "generally refers to unauthorized intrusion into a computer or a network.",
+    "options": {
+      "A": "Hacking",
+      "B": "Evidence",
+      "C": "Tracing",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "We can eliminate many well-known network vulnerabilities by simply patch-ing your network hosts with their latest and",
+    "options": {
+      "A": "Hackers and Prackers",
+      "B": "Updates and patches",
+      "C": "Firewalls and antivirus",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Network consist devices such as routers, firewalls, hosts that you must assess as a part of process.",
+    "options": {
+      "A": "Prackers",
+      "B": "Black hat hacking",
+      "C": "Grey hat hacking process",
+      "D": "Ethical hacking process"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Network infrastructure vulnerabilities are the foundation for most technical security issues in your information systems.",
+    "options": {
+      "A": "Operating system vulnerabilities",
+      "B": "Web vulnerabilities",
+      "C": "Wireless network vulnerabilities",
+      "D": "Network infrastructure vulnerabilities"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "attack, which can take down your Internet connection or your entire network.",
+    "options": {
+      "A": "MAC",
+      "B": "DOS",
+      "C": "IDS",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DOS stands for",
+    "options": {
+      "A": "Detection of system",
+      "B": "Denial of Service",
+      "C": "Detection of service",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IDS stands for",
+    "options": {
+      "A": "Intrusion detection system",
+      "B": "Information documentation service",
+      "C": "Intrusion documentation system",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which protocols are in use is vulnerable",
+    "options": {
+      "A": "TCL",
+      "B": "SSL",
+      "C": "FTP",
+      "D": "SMTP"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "SSL stands for",
+    "options": {
+      "A": "Secure Sockets Layer",
+      "B": "Software Security Layer",
+      "C": "Socket security layer",
+      "D": "System software layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "include phishing, SQL injection, hacking, social engineering, spamming, denial of service attacks, Trojans, virus and worm attacks.",
+    "options": {
+      "A": "Operating system vulnerabilities",
+      "B": "Web vulnerabilities",
+      "C": "Wireless network vulnerabilities",
+      "D": "Network infrastructure vulnerabilities"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Who invent worm attack?",
+    "options": {
+      "A": "Brightn Godfrey",
+      "B": "Alan yeung",
+      "C": "Robert Morris",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is not a typical characteristic of an ethical hacker?",
+    "options": {
+      "A": "Excellent knowledge of Windows.",
+      "B": "Understands the process of exploiting network vulnerabilities.",
+      "C": "Patience, persistence and perseverance.",
+      "D": "Has the highest level of security for the organization."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is the purpose of a Denial of Service attack?",
+    "options": {
+      "A": "Exploit a weakness in the TCP/IP stack",
+      "B": "To execute a Trojan on a system",
+      "C": "To overload a system so it is no longer operational",
+      "D": "To shutdown services by turning them off"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are some of the most common vulnerabilities that exist in a network or system?",
+    "options": {
+      "A": "Changing manufacturer, or recommended, settings of a newly installed application.",
+      "B": "Additional unused features on commercial software packages.",
+      "C": "Utilizing open source application code",
+      "D": "Balancing security concerns with functionality and ease of use of a system."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the sequence of a TCP connection?",
+    "options": {
+      "A": "SYN-ACK-FIN",
+      "B": "SYN-SYN ACK-ACK",
+      "C": "SYN-ACK",
+      "D": "SYN-SYN-ACK"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Why would a ping sweep be used?",
+    "options": {
+      "A": "To identify live systems",
+      "B": "To locate live systems",
+      "C": "To identify open ports",
+      "D": "To locate firewalls"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A packet with no flags set is which type of scan?",
+    "options": {
+      "A": "TCP",
+      "B": "XMAS",
+      "C": "IDLE",
+      "D": "NULL"
+    },
+    "correct_option": "D"
+  }
+]

@@ -1,0 +1,1429 @@
+[
+  {
+    "question": "Embedded systems are_____",
+    "options": {
+      "A": "General purpose",
+      "B": "Special purpose"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Embedded system is______",
+    "options": {
+      "A": "An electronic system",
+      "B": "A pure mechanical system",
+      "C": "An electro-mechanical system",
+      "D": "(A) or (C)"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is not true about embedded systems?",
+    "options": {
+      "A": "Built around specialized hardware",
+      "B": "Always contain an operating system",
+      "C": "Execution behavior may be deterministic",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "E"
+  },
+  {
+    "question": "Which of the following is not an example of a “small-scale embedded system”?",
+    "options": {
+      "A": "Electronic Barbie doll",
+      "B": "Simple calculator",
+      "C": "Cell phone",
+      "D": "Electronic toy car"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The first recognized modern embedded system is",
+    "options": {
+      "A": "Apple computer",
+      "B": "Apollo Guidance Computer (AGC)",
+      "C": "Calculator",
+      "D": "Radio navigation system"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The first mass produced embedded system is",
+    "options": {
+      "A": "Minuteman-I",
+      "B": "Minuteman-II",
+      "C": "Autonetics D-17",
+      "D": "Apollo Guidance Computer (AGC)"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is an (are) an intended purpose(s) of embedded systems?",
+    "options": {
+      "A": "Data collection",
+      "B": "Data processing",
+      "C": "Data communication",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is (are) example(s) of embedded system for data communication? USB Mass Storage device",
+    "options": {
+      "A": "Network router",
+      "B": "Digital camera",
+      "C": "Music player",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What are the essential tight constraint/s related to the design metrics of an embedded system?",
+    "options": {
+      "A": "Ability to fit on a single chip",
+      "B": "Low power consumption",
+      "C": "Fast data processing for real-time operations",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "A digital multi meter is an example of an embedded system for",
+    "options": {
+      "A": "Data communication",
+      "B": "Monitoring",
+      "C": "Control",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is an (are) example(s) of an embedded system for signal processing?",
+    "options": {
+      "A": "Apple iPOD (media player device)",
+      "B": "SanDisk USB mass storage device",
+      "C": "Both (A) and (B)",
+      "D": "None of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The instruction set of RISC processor is",
+    "options": {
+      "A": "Simple and lesser in number",
+      "B": "Complex and lesser in number",
+      "C": "Simple and larger in number",
+      "D": "Complex and larger in number"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is true about CISC processors?",
+    "options": {
+      "A": "The instruction set is non-orthogonal",
+      "B": "The number of general purpose registers is limited",
+      "C": "Instructions are like macros in c language",
+      "D": "Variable length instructions",
+      "E": "All of these",
+      "F": "None of these"
+    },
+    "correct_option": "E"
+  },
+  {
+    "question": "Main processor chip in computers is_______",
+    "options": {
+      "A": "ASIC",
+      "B": "ASSP",
+      "C": "CPU",
+      "D": "CPLD"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Processors used in many microcontroller products need to be______",
+    "options": {
+      "A": "high power",
+      "B": "low power",
+      "C": "low interrupt response",
+      "D": "low code density"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In microcontrollers, UART is acronym of_____",
+    "options": {
+      "A": "Universal Applied Receiver/Transmitter",
+      "B": "Universal Asynchronous Rectified Transmitter",
+      "C": "Universal Asynchronous Receiver/Transmitter",
+      "D": "United Asynchronous Receiver/Transmitter"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which architecture is followed by general purpose microprocessors?",
+    "options": {
+      "A": "Harvard architecture",
+      "B": "Von Neumann architecture",
+      "C": "None of the mentioned",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which architecture involves both the volatile and the non-volatile memory?",
+    "options": {
+      "A": "Harvard architecture",
+      "B": "Von Neumann architecture",
+      "C": "None of the mentioned",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which architecture provides separate buses for program and data memory?",
+    "options": {
+      "A": "Harvard architecture",
+      "B": "Von Neumann architecture",
+      "C": "None of the mentioned",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Harvard architecture allows:",
+    "options": {
+      "A": "Separate program and data memory",
+      "B": "Pipe-ling",
+      "C": "Complex architecture",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following processor architecture supports easier instruction pipelining?",
+    "options": {
+      "A": "Harvard",
+      "B": "Von Neumann",
+      "C": "Both of them",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is an example for wireless communication interface?",
+    "options": {
+      "A": "RS-232C",
+      "B": "Wi-Fi",
+      "C": "Bluetooth",
+      "D": "EEE1394",
+      "E": "Both (B) and (C)"
+    },
+    "correct_option": "E"
+  },
+  {
+    "question": "ARM stands for _________",
+    "options": {
+      "A": "Advanced RISC Machine",
+      "B": "Advanced RISC Methodology",
+      "C": "Advanced Reduced Machine",
+      "D": "Advanced Reduced Methodology"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the processor used by ARM7?",
+    "options": {
+      "A": "8-bit CISC",
+      "B": "8-bit RISC",
+      "C": "32-bit CISC",
+      "D": "32-bit RISC"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The main importance of ARM micro-processors is providing operation with ______",
+    "options": {
+      "A": "Low cost and low power consumption",
+      "B": "Higher degree of multi-tasking",
+      "C": "Lower error or glitches",
+      "D": "Efficient memory management"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ARM processors where basically designed for _______",
+    "options": {
+      "A": "Main frame systems",
+      "B": "Distributed systems",
+      "C": "Mobile systems",
+      "D": "Super computers"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "ASIC chip is",
+    "options": {
+      "A": "Simple in design.",
+      "B": "Manufacturing time is less.",
+      "C": "It is faster.",
+      "D": "Both A&C."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "ASIC stands for",
+    "options": {
+      "A": "Application-System Integrated Circuits",
+      "B": "Application-Specific Integrated Circuits",
+      "C": "Application-System Internal Circuits",
+      "D": "Application-Specific Internal Circuits"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In microcontrollers, I2C stands for",
+    "options": {
+      "A": "Inter-Integrated Clock",
+      "B": "Initial-Integrated Clock",
+      "C": "Intel-Integrated Circuit",
+      "D": "Inter-Integrated Circuit"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______________ is the smallest microcontrollers which can be programmed to perform a large range of tasks.",
+    "options": {
+      "A": "PIC microcontrollers",
+      "B": "ARM microcontrollers",
+      "C": "AVR microcontrollers",
+      "D": "ASIC microcontrollers"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______________ was developed in the year 1996 by ATMEL Corporation.",
+    "options": {
+      "A": "PIC",
+      "B": "AVR",
+      "C": "ARM",
+      "D": "ASIC"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "AVR stands for_____________________.",
+    "options": {
+      "A": "Advanced Virtual RISC",
+      "B": "Alf-Egil Bogen and Vegard Wollan RISC",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "AVR microcontroller executes most of the instruction in _________________.",
+    "options": {
+      "A": "Single execution cycle",
+      "B": "Double execution cycle",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Term 'the Internet of things' was coined by",
+    "options": {
+      "A": "Edward L. Schneider",
+      "B": "Kevin Ashton",
+      "C": "John H.",
+      "D": "Charles Anthony"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The huge numbers of devices connected to the Internet of Things have to communicate automatically, not via humans, what is this called?",
+    "options": {
+      "A": "Bot to Bot (B2B)",
+      "B": "Machine to Machine (M2M)",
+      "C": "InterCloud",
+      "D": "Skynet"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What does “Things” in IoT refers to?",
+    "options": {
+      "A": "General device",
+      "B": "Information",
+      "C": "IoT devices",
+      "D": "Object"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Interconnection of Internet and computing devices embedded in everyday objects, enabling them to send and receive data is called_____________",
+    "options": {
+      "A": "Internet of Things",
+      "B": "Network Interconnection",
+      "C": "Object Determination",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____________ is a computing concept that describes the idea of everyday physical objects being connected to the internet.",
+    "options": {
+      "A": "IOT (Internet of Things)",
+      "B": "MQTT",
+      "C": "COAP",
+      "D": "SPI"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ devices may support a number of interoperable communication protocols and communicate with other device and also with infrastructure.",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Machine Learning",
+      "C": "Internet of Things",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which one is not element of IOT?",
+    "options": {
+      "A": "Process",
+      "B": "People",
+      "C": "Security",
+      "D": "Things"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "IIOT stands for",
+    "options": {
+      "A": "Information Internet of Things",
+      "B": "Industrial Internet of Things",
+      "C": "Inovative Internet of Things",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Name of the IOT device which is first recognized?",
+    "options": {
+      "A": "Smart Watch",
+      "B": "ATM",
+      "C": "Radio",
+      "D": "Video Game"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ is used by IOT",
+    "options": {
+      "A": "Radio information technology",
+      "B": "Satellite",
+      "C": "Cable",
+      "D": "Broadband"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ consists of communication protocols for electronic devices, typically a mobile device and a standard device.",
+    "options": {
+      "A": "RFID",
+      "B": "MQTT",
+      "C": "NFC",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____________ refers to establish a proper connection between all the things of IOT.",
+    "options": {
+      "A": "Connectivity",
+      "B": "Analyzing",
+      "C": "Sensing",
+      "D": "Active Engagement"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IOT devices which have unique identities and can perform ________________________.",
+    "options": {
+      "A": "Remote sensing",
+      "B": "Actuating",
+      "C": "Monitoring capabilities",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The sensed data communicated ___________________.",
+    "options": {
+      "A": "Cloud-based servers/storage",
+      "B": "I/O interfaces",
+      "C": "Internet connectivity",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IOT devices are various types, for instance______________.",
+    "options": {
+      "A": "Wearable sensors",
+      "B": "Smart watches",
+      "C": "LED lights",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______________ is a collection of wired Ethernet standard for the link layer.",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ is a collection of WLAN communication standards.",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____ is a collection of wireless broadband standards (WiMax).",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___ is a collection of standards for LR-WPANs.",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "LR-WPANs standards from basis of specifications for high level communication protocol such as ___.",
+    "options": {
+      "A": "Zigbee",
+      "B": "Allsean",
+      "C": "Tyrell",
+      "D": "Microsoft's Azure"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ includes GSM and CDMA.",
+    "options": {
+      "A": "2G",
+      "B": "3G",
+      "C": "4G",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______include UMTS and CDMA2000.",
+    "options": {
+      "A": "2G",
+      "B": "3G",
+      "C": "4G",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______include LTE.",
+    "options": {
+      "A": "2G",
+      "B": "3G",
+      "C": "4G",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____________ layer protocols determine how the data is physically sent over the network’s physical layer or medium.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______ layer is responsible for sending of IP datagrams from the source network to the destination network.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___ layer perform the host addressing and packet routing.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____________ protocols provide end to end message transfer capability independent of the underlying network.",
+    "options": {
+      "A": "Network layer",
+      "B": "Transport layer",
+      "C": "Application layer",
+      "D": "Link layer"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The ___ protocols define how the applications interface with the lower layer protocol to send the data over the network.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "6LOWPAN stands for",
+    "options": {
+      "A": "6 LOW Personal Area Network",
+      "B": "IPv6 LOW Personal Area Network",
+      "C": "IPv6 over Low power wireless personal area network",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "802.3 is the standard for 10BASE5 Ethernet that uses ___________ cable as shared medium.",
+    "options": {
+      "A": "Twisted pair cable",
+      "B": "Coaxial cable",
+      "C": "Fiber optic cable",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IEEE 802.11 standards provide data rates ______________",
+    "options": {
+      "A": "10 Gbit/s",
+      "B": "1 Gbit/s",
+      "C": "1 Mb/s to up to 6.75 Gb/s",
+      "D": "250 Kb/s"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "________ of the following is a protocol related to IOT",
+    "options": {
+      "A": "Zigbee",
+      "B": "6LoWPAN",
+      "C": "CoAP",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______________ is useful for time-sensitive application that have very small data units to exchange and do not want the overhead of connection setup.",
+    "options": {
+      "A": "TCP",
+      "B": "UDP",
+      "C": "Transport layer",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____________ protocol uses Universal Resource Identifiers (URIs) to identify HTTP resources.",
+    "options": {
+      "A": "HTTP",
+      "B": "COAP",
+      "C": "WebSocket",
+      "D": "MQTT"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The 10/100Mbit Ethernet support enables the board to connect to _________",
+    "options": {
+      "A": "LAN",
+      "B": "MAN",
+      "C": "WAN",
+      "D": "WLAN"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which one out of these is not a data link layer technology?",
+    "options": {
+      "A": "Bluetooth",
+      "B": "UART",
+      "C": "Wi-Fi",
+      "D": "HTTP"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is size of the IPv6 Address?",
+    "options": {
+      "A": "32 bits",
+      "B": "64 bits",
+      "C": "128 bits",
+      "D": "256 bits"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "MQTT stands for _____________",
+    "options": {
+      "A": "MQ Telemetry Things",
+      "B": "MQ Transport Telemetry",
+      "C": "MQ Transport Things",
+      "D": "MQ Telemetry Transport"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "MQTT is better than HTTP for sending and receiving data.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "MQTT is _________ protocol.",
+    "options": {
+      "A": "Machine to Machine",
+      "B": "Internet of Things",
+      "C": "Machine to Machine and Internet of Things",
+      "D": "Machine Things"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which protocol is lightweight?",
+    "options": {
+      "A": "MQTT",
+      "B": "HTTP",
+      "C": "CoAP",
+      "D": "SPI"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "MQTT is:",
+    "options": {
+      "A": "Based on client-server architecture",
+      "B": "Based on publish-subscribe architecture",
+      "C": "Based on both of the above",
+      "D": "Based on none of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "XMPP is used for streaming which type of elements?",
+    "options": {
+      "A": "XPL",
+      "B": "XML",
+      "C": "XHL",
+      "D": "MPL"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "XMPP creates _________ identity.",
+    "options": {
+      "A": "Device",
+      "B": "Email",
+      "C": "Message",
+      "D": "Data"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "XMPP uses ________ architecture.",
+    "options": {
+      "A": "Decentralized client-server",
+      "B": "Centralized client-server",
+      "C": "Message",
+      "D": "Public/subscriber"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What does HTTP do?",
+    "options": {
+      "A": "Enables network resources and reduces perception of latency",
+      "B": "Reduces perception of latency and allows multiple concurrency exchange",
+      "C": "Allows multiple concurrent exchange and enables network resources",
+      "D": "Enables network resources and reduces perception of latency and Allows multiple concurrent exchange"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "HTTP expands?",
+    "options": {
+      "A": "Hyper Text Transfer Protocol",
+      "B": "Hyper Terminal Transfer Protocol",
+      "C": "Hyper Text Terminal Protocol",
+      "D": "Hyper Terminal Text Protocol"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "CoAP is specialized in ___________",
+    "options": {
+      "A": "Internet applications",
+      "B": "Device applications",
+      "C": "Wireless applications",
+      "D": "Wired applications"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which protocol is used to link all the devices in the IoT?",
+    "options": {
+      "A": "TCP/IP",
+      "B": "Network",
+      "C": "UDP",
+      "D": "HTTP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Data in network layer is transferred in the form of ____________",
+    "options": {
+      "A": "Layers",
+      "B": "Packets",
+      "C": "Bytes",
+      "D": "Bits"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Services provided by application layer?",
+    "options": {
+      "A": "Web chat",
+      "B": "Error control",
+      "C": "Connection services",
+      "D": "Congestion control"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "TCP and UDP are called?",
+    "options": {
+      "A": "Application protocols",
+      "B": "Session protocols",
+      "C": "Transport protocols",
+      "D": "Network protocols"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Security based connection is provided by which layer?",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Session layer",
+      "D": "Network layer"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Using which layer in transport layer data integrity can be assured?",
+    "options": {
+      "A": "Checksum",
+      "B": "Repetition codes",
+      "C": "Cyclic redundancy checks",
+      "D": "Error correction codes"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Transport layer receives data in the form of?",
+    "options": {
+      "A": "Packets",
+      "B": "Byte streams",
+      "C": "Bits stream",
+      "D": "both packet and Byte stream"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The network layer is considered as the _______?",
+    "options": {
+      "A": "Backbone",
+      "B": "packets",
+      "C": "Bytes",
+      "D": "bits"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The network layer consists of which hardware devices?",
+    "options": {
+      "A": "Router",
+      "B": "Bridges",
+      "C": "Switches",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Network layer protocol exists in_____?",
+    "options": {
+      "A": "Host",
+      "B": "Switches",
+      "C": "Packets",
+      "D": "Bridges"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which protocol has a quality of service?",
+    "options": {
+      "A": "XMPP",
+      "B": "HTTP",
+      "C": "CoAP",
+      "D": "MQTT"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is a data-centric middleware standard for device-to-device and machine-to-machine communication.",
+    "options": {
+      "A": "Data Distribution Service (DDS)",
+      "B": "Advance Message Queuing Protocol (AMQP)",
+      "C": "Extensible Messaging and Presence Protocol (XMPP)",
+      "D": "Message Queue Telemetry Transport (MQTT)"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is a bi-directional, fully duplex communication model that uses a persistent connection between client and server.",
+    "options": {
+      "A": "Request-Response",
+      "B": "Publish-Subscriber",
+      "C": "Push-Pull",
+      "D": "Exclusive Pair"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ is a stateful communication model and server is aware of all open connection.",
+    "options": {
+      "A": "Request-Response",
+      "B": "Publish-Subscriber",
+      "C": "Push-Pull",
+      "D": "Exclusive Pair"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which is not an IoT communication model.",
+    "options": {
+      "A": "Request-Response",
+      "B": "Publish-Subscribe",
+      "C": "Push-Producer",
+      "D": "Exclusive Pair"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In Node MCU, MCU stands for_____.",
+    "options": {
+      "A": "Micro Control Unit",
+      "B": "Micro Controller Unit",
+      "C": "Macro Control Unit",
+      "D": "Macro Controller Unit"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "REST is acronym for________",
+    "options": {
+      "A": "Representational State Transfer",
+      "B": "Represent State Transfer",
+      "C": "Representational State Transmit",
+      "D": "Representational Store Transfer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "WSN stands for",
+    "options": {
+      "A": "Wide Sensor Network",
+      "B": "Wireless Sensor Network",
+      "C": "Wired Sensor Network",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Benefit of cloud computing services",
+    "options": {
+      "A": "Fast",
+      "B": "Anywhere access",
+      "C": "Higher utilization",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "PaaS stands for_____",
+    "options": {
+      "A": "Platform as a Service",
+      "B": "Platform as a Survey",
+      "C": "People as a Service",
+      "D": "Platform as a Survey"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_________ as a Service is a cloud computing infrastructure that creates a development environment upon which applications may be build.",
+    "options": {
+      "A": "Infrastructure",
+      "B": "Service",
+      "C": "Platform",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_________ is a cloud computing service model in which hardware is virtualized in the cloud.",
+    "options": {
+      "A": "IaaS",
+      "B": "CaaS",
+      "C": "PaaS",
+      "D": "None of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is the fundamental unit of virtualized client in an IaaS deployment?",
+    "options": {
+      "A": "workunit",
+      "B": "workspace",
+      "C": "workload",
+      "D": "all of the mentioned"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "______ offering provides the tools and development environment to deploy applications on another vendor’s application.",
+    "options": {
+      "A": "PaaS",
+      "B": "IaaS",
+      "C": "CaaS",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_________ is the most refined and restrictive service model.",
+    "options": {
+      "A": "IaaS",
+      "B": "CaaS",
+      "C": "PaaS",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ is suitable for IOT applications to have low latency or high throughput requirements.",
+    "options": {
+      "A": "REST",
+      "B": "Publish-Subscriber",
+      "C": "Push-Pull",
+      "D": "WebSocket"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ is a one of the most popular wireless technologies used by WSNs.",
+    "options": {
+      "A": "Zigbee",
+      "B": "AllSean",
+      "C": "Tyrell",
+      "D": "Z-Wave"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Zigbee specification are based on ______.",
+    "options": {
+      "A": "802.3",
+      "B": "802.11",
+      "C": "802.16",
+      "D": "802.15.4"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ is a transformative computing paradigm that involves delivering applications and services over the internet.",
+    "options": {
+      "A": "WSN",
+      "B": "Cloud Computing",
+      "C": "Big Data",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The process of collecting, organizing and collecting large sets of data called as",
+    "options": {
+      "A": "WSN",
+      "B": "Cloud Computing",
+      "C": "Big Data",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Does Raspberry Pi need external hardware?",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Does RPi have an internal memory?",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What do we use to connect TV to RPi?",
+    "options": {
+      "A": "Male HDMI",
+      "B": "Female HDMI",
+      "C": "Male HDMI and Adapter",
+      "D": "Female HDMI and Adapter"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "How power supply is done to RPi?",
+    "options": {
+      "A": "USB connection",
+      "B": "Internal battery",
+      "C": "Charger",
+      "D": "Adapter"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the Ethernet/LAN cable used in RPi?",
+    "options": {
+      "A": "Cat5",
+      "B": "at5e",
+      "C": "cat6",
+      "D": "RJ45"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which instruction set architecture is used in Raspberry Pi?",
+    "options": {
+      "A": "X86",
+      "B": "MSP",
+      "C": "AVR",
+      "D": "ARM"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Does micro SD card present in all modules?",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which characteristics involve the facility the thing to respond in an intelligent way to a particular situation?",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "________ empowers IoT by bringing together everyday objects.",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The collection of data is achieved with ________ changes.",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The number of devices that need to be managed and that communicate with each other will be much larger.",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "________ in IoT as one of the key characteristics, devices have different hardware platforms and networks.",
+    "options": {
+      "A": "Sensors",
+      "B": "Heterogeneity",
+      "C": "Security",
+      "D": "Connectivity"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Devices that transforms electrical signals into physical movements",
+    "options": {
+      "A": "Sensors",
+      "B": "Actuators",
+      "C": "Switches",
+      "D": "Display"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Stepper motors are_____",
+    "options": {
+      "A": "AC motors",
+      "B": "DC motors",
+      "C": "Electromagnets",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DC motors converts electrical into ___ energy.",
+    "options": {
+      "A": "Mechanical",
+      "B": "Wind",
+      "C": "Electric",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Linear actuators are used in________",
+    "options": {
+      "A": "Machine tools",
+      "B": "Industrial machinery",
+      "C": "both A and B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Solenoid is a specially designed ________",
+    "options": {
+      "A": "Actuator",
+      "B": "Machine",
+      "C": "Electromagnet",
+      "D": "none of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Stepper motors are_____",
+    "options": {
+      "A": "AC motors",
+      "B": "DC motors",
+      "C": "Electromagnets",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Accelerometer sensors are used in______",
+    "options": {
+      "A": "Smartphones",
+      "B": "Aircrafts",
+      "C": "Both",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Image sensors are found in_______",
+    "options": {
+      "A": "Cameras",
+      "B": "Night-vision equipment",
+      "C": "Sonars",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Gas sensors are used to detect _____gases.",
+    "options": {
+      "A": "Toxic",
+      "B": "Natural",
+      "C": "Oxygen",
+      "D": "Hydrogen"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Properties of Arduino are:",
+    "options": {
+      "A": "Inexpensive",
+      "B": "Independent",
+      "C": "Simple",
+      "D": "both A and C"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Properties of IoT devices.",
+    "options": {
+      "A": "Sense",
+      "B": "Send and receive data",
+      "C": "Both A and B",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "IoT devices are ____",
+    "options": {
+      "A": "Standard",
+      "B": "Non-standard",
+      "C": "Both",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the microcontroller used in Arduino UNO?",
+    "options": {
+      "A": "ATmega328p",
+      "B": "ATmega2560",
+      "C": "ATmega32114",
+      "D": "AT91SAM3x8E"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ is an open source electronic platform based on easy to used hardware and software.",
+    "options": {
+      "A": "Arduino",
+      "B": "Uno",
+      "C": "Raspberry Pi",
+      "D": "Node"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ is used latching, locking, triggering.",
+    "options": {
+      "A": "Solenoid",
+      "B": "Relay",
+      "C": "Linear Actuator",
+      "D": "Servo motors"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____detect the presence or absence of nearby object without any physical contact.",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Pressure Sensor",
+      "C": "IR Sensor",
+      "D": "Proximity Sensor"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ sensors include thermocouples, thermistors, resistor temperature detectors (RTDs) and integratd circuits (ICs).",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Temperature Sensor",
+      "C": "IR Sensor",
+      "D": "Proximity Sensor"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The measurement of humidity is",
+    "options": {
+      "A": "RH",
+      "B": "PH",
+      "C": "IC",
+      "D": "None of aboved"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ sensor is used for automatic door controls, automatic parking system, automated sinks, automated toilet flushers, hand dryers.",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Temperature Sensor",
+      "C": "IR Sensor",
+      "D": "Motion Sensor"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ sensor measure heat emitted by objects.",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Temperature Sensor",
+      "C": "IR Sensor",
+      "D": "Proximity Sensor"
+    },
+    "correct_option": "C"
+  }
+]

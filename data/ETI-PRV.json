@@ -1,0 +1,4465 @@
+[
+  {
+    "question": "Hackers use resources as _________",
+    "options": {
+      "A": "Public computers at Libraries or kiosks",
+      "B": "Registered website",
+      "C": "Authorized computer at reception",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Deep learning is subfield of ________",
+    "options": {
+      "A": "Human Learning",
+      "B": "Machine Learning",
+      "C": "Source Learning",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "To determine what evidence to collect first, you should access evidences in ______ order of volatility.",
+    "options": {
+      "A": "Increasing",
+      "B": "Decreasing",
+      "C": "Any",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not a best practice for minimizing security risk?",
+    "options": {
+      "A": "Use of encrypted msg",
+      "B": "Disable unused protocol",
+      "C": "Use of right software",
+      "D": "Injection of malware in system"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Unix is",
+    "options": {
+      "A": "Uniplexed Information and computing service",
+      "B": "Unique information and computing service",
+      "C": "User information and computing service",
+      "D": "Universal information and computing service"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Most of the wireless vulnerability are in",
+    "options": {
+      "A": "802.09 protocol",
+      "B": "802.01 protocol",
+      "C": "802.11 protocol",
+      "D": "802.10 protocol"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A _________ is a device that alters the physical quantity as it can cause a mechanical component to move after getting some input from sensor.",
+    "options": {
+      "A": "Sensors",
+      "B": "Actuators",
+      "C": "Both a and b",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Encrypted data can be impossible to view without the ______",
+    "options": {
+      "A": "Key",
+      "B": "Password",
+      "C": "Evidence",
+      "D": "None of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In EMCI Model, ___________ is the phase during which crime is reported to some authority.",
+    "options": {
+      "A": "Awareness",
+      "B": "Planning",
+      "C": "Storage",
+      "D": "Collection"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "When accessing security and responding to security incidents, a network analyser can help you:",
+    "options": {
+      "A": "View anomalous networking traffic",
+      "B": "Develop baseline of network activity",
+      "C": "Track down an intruder",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______ data is a data that is lost if the power is switched off.",
+    "options": {
+      "A": "Non-volatile",
+      "B": "Volatile",
+      "C": "Primary",
+      "D": "Secondary"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "An EMCI model follows ______ as every activity occurs in sequence.",
+    "options": {
+      "A": "Agile model",
+      "B": "Spiral model",
+      "C": "Waterfall model",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Vulnerability is nothing but",
+    "options": {
+      "A": "Weakness of a system",
+      "B": "Strong points of a system",
+      "C": "Both a & b",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Guidelines selecting hacking tools may consists of ___________",
+    "options": {
+      "A": "Study of user guide for commercial tools",
+      "B": "Detailed reports on the discovered vulnerabilities",
+      "C": "Updated and supported when needed",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Digital Evidences must follow the requirements of the _______",
+    "options": {
+      "A": "Ideal Evidence rule",
+      "B": "Best Evidence rule",
+      "C": "Exchange rule",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Use of Ping sweep is",
+    "options": {
+      "A": "Identify live systems",
+      "B": "Locate live systems",
+      "C": "Identify open ports",
+      "D": "Locate firewall"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Enemies of information security are",
+    "options": {
+      "A": "Security researchers",
+      "B": "Hacktivists",
+      "C": "Cyber Terrorists",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Network analyzer performs",
+    "options": {
+      "A": "Capture all networking traffic",
+      "B": "Display it all in chronological order",
+      "C": "Decode what is found in human readable format",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "DMZ Stands for",
+    "options": {
+      "A": "DeMiliterized Zone",
+      "B": "DeMail Zone",
+      "C": "DoMain Zone",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Device that transforms electrical signals into physical movements",
+    "options": {
+      "A": "Sensors",
+      "B": "Actuators",
+      "C": "Switches",
+      "D": "Display"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which obstacle will be handled by Investigation while achieving the goal of DFI?",
+    "options": {
+      "A": "Handle & Locate valid data from large storage",
+      "B": "If file is secured , investigator must find way to read the protected data in an unauthorized manner",
+      "C": "Every case is different , Identifying the techniques and tools will take long time",
+      "D": "All"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Ethical hacker does not require ______ for effective operation.",
+    "options": {
+      "A": "Assets to be protected",
+      "B": "Potential Threat source",
+      "C": "Support by organization",
+      "D": "Development life cycle"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______ jack allows connection of analog TVs and other similar output devices.",
+    "options": {
+      "A": "RCA",
+      "B": "Audio out",
+      "C": "USB",
+      "D": "HDMI"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "________ is competitor OS for Microsoft.",
+    "options": {
+      "A": "Linux",
+      "B": "Windows",
+      "C": "Symbian",
+      "D": "All of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is not community hacked port number?",
+    "options": {
+      "A": "18",
+      "B": "19",
+      "C": "20",
+      "D": "21"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Forest Fire Detection is an example of _____",
+    "options": {
+      "A": "IOT Level 5",
+      "B": "IOT Level 6",
+      "C": "IOT Level 2",
+      "D": "IOT Level 1"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Keeping the software up to date is sign of",
+    "options": {
+      "A": "Good security",
+      "B": "Bad security",
+      "C": "A and B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Key criteria for handling of digital evidence is :",
+    "options": {
+      "A": "Proper protocol should be followed for acquisition of evidence",
+      "B": "All material should be date and time stamped",
+      "C": "All Artifacts physical and digital should be collected and retained",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is a part of social engineering life cycle?",
+    "options": {
+      "A": "Gaining information",
+      "B": "User Identification",
+      "C": "System monitoring",
+      "D": "Shoulder Surfing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A chain of custody form is used to document which of the following?",
+    "options": {
+      "A": "Investigator who has been in contact with evidence in a case",
+      "B": "Anyone who has not been in contact with evidence in a case",
+      "C": "Anyone who has been in contact with evidence in an case",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______ is one with very little knowledge about hacking but uses free tools and internet to perform malicious act.",
+    "options": {
+      "A": "Ex Employee",
+      "B": "Script kiddies",
+      "C": "Malicious Users",
+      "D": "Gray Hat"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Web server provide ______ as security mechanism.",
+    "options": {
+      "A": "ACL",
+      "B": "Root directory",
+      "C": "Both A and B",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______ tool is most versatile security tool for such security checks as port scanning and firewall testing",
+    "options": {
+      "A": "Ether peek",
+      "B": "Ettercap",
+      "C": "Net cat",
+      "D": "Nmap"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following term suits more to White Hat Hackers?",
+    "options": {
+      "A": "Formar Black Hat",
+      "B": "Formar Gray Hat",
+      "C": "Fame Gainer",
+      "D": "Security Professional"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "IOT stands for",
+    "options": {
+      "A": "Internet of Technology",
+      "B": "Intranet of Things",
+      "C": "Internet of Things",
+      "D": "Information of Things"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "TCP is most widely used _______ protocol, that is used by web browsers, email programs and file transfer.",
+    "options": {
+      "A": "Application Layer",
+      "B": "Transport Layer",
+      "C": "Network Layer",
+      "D": "Link Layer"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The correct Procedure followed according to the chain of custody for electronic evidence is:",
+    "options": {
+      "A": "A-b-c-e-d-f",
+      "B": "A-c-b-d-e-f",
+      "C": "C-a-d-f-e-b",
+      "D": "C-a-d-e-f-b"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "One of the example of hackers on the basis of their work and mind set is _____",
+    "options": {
+      "A": "Evading an intrusion prevention system",
+      "B": "Supporting security",
+      "C": "Promoting pollution in environment",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IEEE 802.11 is a collection of WLAN communication standards, including extensive description of the _____",
+    "options": {
+      "A": "Link layer",
+      "B": "Application layer",
+      "C": "Transport layer",
+      "D": "Network layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "SQLMap supports __________",
+    "options": {
+      "A": "Open source and cross platforms",
+      "B": "Supports database engines",
+      "C": "Sniffing networks",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is rootkit?",
+    "options": {
+      "A": "A simple tool to gain access to the root of the windows system",
+      "B": "An invasive program that affects file , including the kernal and libraries.",
+      "C": "Tool to perform a buffer overflow",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer programs that mimic the way of human brain processes information is called________",
+    "options": {
+      "A": "Computer networks",
+      "B": "Circuits Network",
+      "C": "Neural Network",
+      "D": "Humal Network"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Apache Mahout is used for training___________",
+    "options": {
+      "A": "Support Vector Machines(SVMs)",
+      "B": "Self-organizing maps",
+      "C": "Hierarchical clustering",
+      "D": "Naïve Bayes Classifier"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following application are hacking targets on your network?",
+    "options": {
+      "A": "Messaging application",
+      "B": "Email",
+      "C": "A and B",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Ethical behind training how to hack a system",
+    "options": {
+      "A": "Think like hacker",
+      "B": "Hacking system without permission",
+      "C": "To hack vulnerable networking",
+      "D": "To Corrupt Software using malware"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Hacking for a cause is called_______",
+    "options": {
+      "A": "Active Hacking",
+      "B": "Hacktivism",
+      "C": "Activism",
+      "D": "Black hat hacking"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ belong to Email Attack",
+    "options": {
+      "A": "Email Bomb",
+      "B": "Banner",
+      "C": "Both A and B",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is not community hacked port number?",
+    "options": {
+      "A": "18",
+      "B": "19",
+      "C": "20",
+      "D": "21"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A proof that is introduced in the form of physical object is referred as ______",
+    "options": {
+      "A": "Electronic evidence",
+      "B": "Documented evidence",
+      "C": "Substantial evidence",
+      "D": "Explainable evidence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Illustrative evidence is also called as _________",
+    "options": {
+      "A": "Demonstrative Evidence",
+      "B": "Explainable Evidence",
+      "C": "Substantial  Evidence",
+      "D": "Documented Evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Planning and reconnaissance phase of penetration testing in hacking ____",
+    "options": {
+      "A": "Defines salary if hacker for testing",
+      "B": "Defines test goals and intelligence is gathered",
+      "C": "Avoids inspection in testing phase",
+      "D": "Implements random process in penetration testing"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Guidelines selecting hacking tools may consists of ________",
+    "options": {
+      "A": "Study the user guide for commercial tools",
+      "B": "Detailed reports on the discovered vulnerabilities",
+      "C": "Updated and supports when needed",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is not a computer networking device.",
+    "options": {
+      "A": "Router",
+      "B": "Firewall",
+      "C": "Generic Host",
+      "D": "None"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which is not the type of tool that Is used by Ethical Hackers?",
+    "options": {
+      "A": "Nmap",
+      "B": ".net Framework",
+      "C": "Superscan",
+      "D": "ToneLoc"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The message transfer capability can be set up on connections, either using handshakes such as __ or without handshakes/acknowledgements such as _____",
+    "options": {
+      "A": "TCP,UDP",
+      "B": "UDP,TCP",
+      "C": "HTTP,CoAP",
+      "D": "CoAP,HTTP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Piggybacking onto a network through an insecure wireless configuration is a _____",
+    "options": {
+      "A": "Default windows OS configuration",
+      "B": "Weak SQL server administrator password",
+      "C": "Operating system attack",
+      "D": "Network infrastructure attack"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "When assessing the reliability of digital evidence, the investigator is concerned with whether the computer that generated the evidence was functioning normally and:",
+    "options": {
+      "A": "Whether chain of custody was maintained",
+      "B": "Whether there are indications that the actual digital evidence was tampered with",
+      "C": "Whether the evidence was properly secured in transmit",
+      "D": "Whether the evidence media compatible with forensic machines"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In forensic investigation, in which format the computer and data would be, during the acquisition of the media",
+    "options": {
+      "A": "Protected",
+      "B": "Non protected",
+      "C": "Partially protected",
+      "D": "Hidden"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In an e-mail harassment case, the act of sending threatening messages via a web-based e-mail service can leave a number of traces. Investigator can obtain information from",
+    "options": {
+      "A": "Offende’s hard drive",
+      "B": "Web server access logs",
+      "C": "IP addresses",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ is executed through the searching of single host for open ports",
+    "options": {
+      "A": "Port Scanning",
+      "B": "Ping Sweep",
+      "C": "MAC Spoofing",
+      "D": "Sniffing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ is not a commercial firewall",
+    "options": {
+      "A": "Nmap",
+      "B": "EtherPeek",
+      "C": "Ethereal",
+      "D": "WebInspect"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "At what point should computer security professionals stop handling digital evidence and contact law enforcement?",
+    "options": {
+      "A": "Stop and contact law enforcement whenever they detect a crime",
+      "B": "When their organization’s policy specifies",
+      "C": "When the task is beyond their training and experience",
+      "D": "When they would be committing an offense by performing an action"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following statement is wrong?",
+    "options": {
+      "A": "Investigator should not declare any confidential matters.",
+      "B": "Investigator should respect privacy of others",
+      "C": "Investigator should be honest and trustworthy",
+      "D": "None"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In ____ system has a single node as well as data is stored and analyzed in the cloud application is cloud based.",
+    "options": {
+      "A": "IOT Level 1",
+      "B": "IOT Level 2",
+      "C": "IOT Level 3",
+      "D": "IOT Level 4"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In _______ multiple large messages can quickly fill total storage capacity of an email server",
+    "options": {
+      "A": "Storage overload",
+      "B": "Bandwidth blocking",
+      "C": "A & B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_______ and _______ supports methods such as GET, PUT, POST and DELETE.",
+    "options": {
+      "A": "HTTP,CoAP",
+      "B": "Websocket,MQTT",
+      "C": "XMPP,AMQP",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The ARM micro-controller architecture is _______",
+    "options": {
+      "A": "Load-Store RISC Architecture",
+      "B": "Load Store CISC Architecture",
+      "C": "ROM Based Architecture",
+      "D": "Hardwired Architecture"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ZigBee is one of the most popular wireless technologies used by _____",
+    "options": {
+      "A": "WSN",
+      "B": "MANET",
+      "C": "Both a and b",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_________ form the basis of various applications.",
+    "options": {
+      "A": "Algorithms",
+      "B": "Programs",
+      "C": "Code",
+      "D": "Testing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Scanning is performed in which phase of a pen test?",
+    "options": {
+      "A": "Pre-Attack",
+      "B": "Attack",
+      "C": "Post-Attack",
+      "D": "Reconnaissance"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "802.15.4 also called as _________",
+    "options": {
+      "A": "Ethernet",
+      "B": "Wifi",
+      "C": "WiMax",
+      "D": "LR-WPAN"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following are network analysing tools supported by unix OS",
+    "options": {
+      "A": "Ethereal",
+      "B": "Ettercap",
+      "C": "Dsniff",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Digital Evidences may be in the form of",
+    "options": {
+      "A": "Email Messages",
+      "B": "Office file",
+      "C": "Registry",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "To access the security of the system one must understand _____ of the hacker.",
+    "options": {
+      "A": "Nature",
+      "B": "Hobbies",
+      "C": "Mindset",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Do not store old sensitive or otherwise non public files on your web server is countermeasure for",
+    "options": {
+      "A": "Directory traversal attack",
+      "B": "XSS",
+      "C": "SQL injection",
+      "D": "All of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "6LOWPAN provides data transfer rates of _________",
+    "options": {
+      "A": "250Kb/s",
+      "B": "1.5 Mb/s",
+      "C": "100Mbit/s",
+      "D": "1 Gbit/s"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "WebSocket APIs ______ network traffic and latency as there is no overhead for connection setup and termination requests for each messages.",
+    "options": {
+      "A": "Reduce",
+      "B": "Increase",
+      "C": "Both a and b",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ALU of ARM Microcontroller is ______ bit",
+    "options": {
+      "A": "8",
+      "B": "32",
+      "C": "64",
+      "D": "10"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "To determine what evidence to collect first, you should access evidences in ______ order of volatility.",
+    "options": {
+      "A": "Increasing",
+      "B": "Decreasing",
+      "C": "Any",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IBMs Watson supercomputer comes under __________",
+    "options": {
+      "A": "General AI",
+      "B": "Super AI",
+      "C": "Narrow AI",
+      "D": "All of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "SQL stands for",
+    "options": {
+      "A": "Simple Query Language",
+      "B": "Structured Query Language",
+      "C": "Standard Query Language",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The most difficult task for an evidence handler is to substantiate the ________ at the judicial proceedings.",
+    "options": {
+      "A": "Copied Evidences",
+      "B": "Persistent Evidence",
+      "C": "Collected Evidence",
+      "D": "Lost Evidence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The amateur in the field of hacking who don’t have many skills about coding and in-depth working of security and hacking tools are called _____",
+    "options": {
+      "A": "Sponsored hackers",
+      "B": "Whistle hackers",
+      "C": "Hacktivists",
+      "D": "Script Kiddies"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ Sensors are used in smartphones, vehicles, aircrafts and other applications to detect orientation of an object shake, tap, tilt, motion, positioning, shock or vibration.",
+    "options": {
+      "A": "IR",
+      "B": "Accelerometer",
+      "C": "Image",
+      "D": "Proximity"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical Hacking can be_______",
+    "options": {
+      "A": "Technical",
+      "B": "Non-Technical",
+      "C": "Both A and B",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "An IOT device can collect various types of data from the on-board or attached sensors, such as",
+    "options": {
+      "A": "Temperature",
+      "B": "Humidity",
+      "C": "Motion",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Hackers use a proxy server ___________",
+    "options": {
+      "A": "To create a stronger connection with target",
+      "B": "To create a ghost server on the network",
+      "C": "To obtain a remote access connection",
+      "D": "To hide malicious activity on the network"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Artificial Intelligence is the ability of a computer program to ________",
+    "options": {
+      "A": "Learn and Earn",
+      "B": "Learn and Experience",
+      "C": "Learn and Think",
+      "D": "Learn and Teach"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Some AI Languages are ______",
+    "options": {
+      "A": "PROLOG",
+      "B": "LISP",
+      "C": "NLP",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following tool cannot be use to crack password?",
+    "options": {
+      "A": "LC4bs",
+      "B": "Pwdump",
+      "C": "John the Ripper",
+      "D": "SuperScan"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "A couple of considerations are involved when dealing with digital evidence check, the incorrect consideration involved:",
+    "options": {
+      "A": "Work with the original evidence to develop procedures",
+      "B": "Use clean Collecting media",
+      "C": "Document any extra scope",
+      "D": "Consider safety of personnel at the scene"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Criminal minded individuals who work for terrorist organizations and steal information of nations and other secret intelligence for economical and revenge type of gain are _____",
+    "options": {
+      "A": "State sponsored hackers",
+      "B": "White hat hackers",
+      "C": "Cyber terrorists",
+      "D": "Red hat hackers"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is the meaning of CART in forensics science?",
+    "options": {
+      "A": "Statistical Application development Report Team",
+      "B": "Classification and Regression Tree",
+      "C": "Computer Analysis and Response team",
+      "D": "Computer Application Research team"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Following is not web application security vulnerability",
+    "options": {
+      "A": "SQL injection",
+      "B": "Cross Site Scripting",
+      "C": "Firewall",
+      "D": "Directory traversal"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In Mobile communication, 4G includes _",
+    "options": {
+      "A": "LTE",
+      "B": "UMTS",
+      "C": "CDMA",
+      "D": "CDMA 2000"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "WAF stands for",
+    "options": {
+      "A": "Web Application Firewall",
+      "B": "Wireless Application Firewall",
+      "C": "Wired Application Firewall",
+      "D": "Wide Application Firewll"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Vulnerabilities in database management system are",
+    "options": {
+      "A": "Loose access permissions",
+      "B": "Excessive retension of sensitive data",
+      "C": "Aggregation personly identifiable information",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Ethical behind training how to hack system",
+    "options": {
+      "A": "Think like hacker",
+      "B": "Hacking system without permission",
+      "C": "To hack vulnerable networking",
+      "D": "To corrupt software using malware"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The Y dimension of AI philosophy in a 3 dimensional representation consists of ____",
+    "options": {
+      "A": "Cognition",
+      "B": "Logic",
+      "C": "Interface",
+      "D": "Computation"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______ is a tool for ethical hacking web application",
+    "options": {
+      "A": "Netsparker",
+      "B": "Bursuite",
+      "C": "Angry IP Scanner",
+      "D": "GFI LanGuard"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not network analyzer detection tool",
+    "options": {
+      "A": "Sniffelet",
+      "B": "PromiscDetect",
+      "C": "NetFlow traffic Analyzer",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______ is a tool that scan vulnerability in web application",
+    "options": {
+      "A": "GFI LanGuard",
+      "B": "Probely",
+      "C": "Bursuite",
+      "D": "Angry IP Scanner"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following hold the highest value of evidence in the court?",
+    "options": {
+      "A": "Documentary",
+      "B": "Demonstrative",
+      "C": "Testimonial",
+      "D": "Real"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Obstacles(s) to protect from hackers attacks _______",
+    "options": {
+      "A": "Wide spread use of networking and internet connectivity",
+      "B": "Greater number and availability of hacking tools",
+      "C": "A and B",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Banners are intended for _____",
+    "options": {
+      "A": "Networking administration",
+      "B": "White hat hacking",
+      "C": "A & B",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ Is not one of the following different stages of hacking",
+    "options": {
+      "A": "Reconnaissance",
+      "B": "Scanning",
+      "C": "Compiling",
+      "D": "Maintaining Access"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____ tool is used for ping sweeps and port scanning",
+    "options": {
+      "A": "Sam spade",
+      "B": "SuperScan",
+      "C": "Both a & b",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Foot Printing is ___",
+    "options": {
+      "A": "Measuring the shoe size of an ethical hacker",
+      "B": "Accumulation of data by gathering information on a target",
+      "C": "Scanning a target network to detect operating system types",
+      "D": "Mapping out target infrastructure"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "To examine intelligently while gathering information about the target is",
+    "options": {
+      "A": "Investigation",
+      "B": "Scanning",
+      "C": "Tracing",
+      "D": "Intelligent"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In 1995 , on which topic the International organization was found?",
+    "options": {
+      "A": "Computer security",
+      "B": "Computer Evidence",
+      "C": "Computer Network",
+      "D": "Computer Graphics"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Hosting Obscene profiles and creating fake profiles comes under section of law_____",
+    "options": {
+      "A": "66 of Information Technology act",
+      "B": "67 of information technology act",
+      "C": "68 of information technology act",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The Evidence or proof that is obtained from the electronic source is called as _",
+    "options": {
+      "A": "Digital Evidence",
+      "B": "Explainable Evidence",
+      "C": "Demonstrative Evidence",
+      "D": "Substantial Evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "When assessing security and responding to security incidents a network analyzer can help you",
+    "options": {
+      "A": "View anomalous networking traffic",
+      "B": "Develop baseline of network activity",
+      "C": "Track down a intruder",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ norms should not satisfy by Investigator.",
+    "options": {
+      "A": "To be Honest and Trustworthy",
+      "B": "Avoid harm to others",
+      "C": "To declare any confidential matters or knowledge",
+      "D": "To respect privacy of others"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which one is the characteristic of digital evidence rule",
+    "options": {
+      "A": "Admissible",
+      "B": "Complete",
+      "C": "Authentic",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Hash test analysis on digital evidence ensures that the data obtained from bit-by-bit copy procedure is _____________ and reflects the nature of original evidence",
+    "options": {
+      "A": "Not corrupt",
+      "B": "Not correct",
+      "C": "Admissible",
+      "D": "Reliable"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In term of digital evidence, the internet is an example of :",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The criminological principle states that contact between two items will result in an exchange , is :",
+    "options": {
+      "A": "Locards exchange principle",
+      "B": "Differential Association Theory",
+      "C": "Beccaria’s Social Contract",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "How many models of Digital Forensics?",
+    "options": {
+      "A": "6",
+      "B": "4",
+      "C": "5",
+      "D": "3"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Use of Port Scanning is",
+    "options": {
+      "A": "Scanning network to check who is there",
+      "B": "Identify network to check who is there",
+      "C": "Scanning network who is not there",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is not a email bomb attack",
+    "options": {
+      "A": "Attachment overloading attack",
+      "B": "Connection attack",
+      "C": "DoS",
+      "D": "Autoresponder attack"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A Branch of Science that deals with helping machines find solutions to complex problems in human like fashion is called______",
+    "options": {
+      "A": "Embedded system",
+      "B": "Cyber security",
+      "C": "Artificial Intelligence",
+      "D": "Internet of things"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "On which things the forensic science is applied?",
+    "options": {
+      "A": "Big Data",
+      "B": "Hacking",
+      "C": "Criminal and civil action",
+      "D": "Security"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Home automation is an example of ______",
+    "options": {
+      "A": "IOT Level 2",
+      "B": "IOT Level 1",
+      "C": "IOT Level 4",
+      "D": "IOT Level 3"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "MQTT Topics are ________",
+    "options": {
+      "A": "Simple floating point",
+      "B": "Simple Integer",
+      "C": "Simple symbol",
+      "D": "Simple string"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Protocols are 802.3 Ethernet, 802.16 WiMax,2G/3G/LTE-Cellular,802.11 Wifi,802.15.4-LRWPAN",
+    "options": {
+      "A": "Application Layer",
+      "B": "Transport Layer",
+      "C": "Network layer",
+      "D": "Link Layer"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The AI technique that allows computers to understand relationship between objects and events is called_____",
+    "options": {
+      "A": "Heuristic processing",
+      "B": "Cognitive science",
+      "C": "Relative Symbolism",
+      "D": "Pattern Matching"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______ uses Natural language processing for photo tagging.",
+    "options": {
+      "A": "Facebook",
+      "B": "Whatsapp",
+      "C": "Gmail",
+      "D": "All of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Although crime scenes are typically photographed,it is good idea to create diagrams of the crime scene because:",
+    "options": {
+      "A": "Diagramming is a common crime scene technician’s skill,however ,it requires continual practice.",
+      "B": "The process of creating a diagram can result in a digital investigator noticing an important item of evidence that would otherwise have been missed."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Social Engineering is the art of ________",
+    "options": {
+      "A": "Making online friends",
+      "B": "Exploiting the human elements to gain access to unauthorized resources",
+      "C": "Searching on internet for various things."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Malicious software(malware) attack is among the type of ______",
+    "options": {
+      "A": "Application based attack",
+      "B": "Operating system attack",
+      "C": "Network infrastructure attack",
+      "D": "Non-technical attack"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Knowledge of ethical hacker for evaluating results may consists of ________",
+    "options": {
+      "A": "Evaluating result",
+      "B": "Corelating specific vulnerabilities",
+      "C": "Simple evaluation process",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "UDP Stands for ___",
+    "options": {
+      "A": "User Datagram protocol",
+      "B": "Usage datagram protocol",
+      "C": "Usecase datagram protocol",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "DOS Denial of Service attack means_____",
+    "options": {
+      "A": "Breaking file-system security",
+      "B": "Flooding a network with too many requests",
+      "C": "Access to malicious software(s) from internet",
+      "D": "Exploiting specific protocol"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "AVR full form is______",
+    "options": {
+      "A": "Action virtual RAM",
+      "B": "Advance Visible Risk",
+      "C": "Advanced Virtual RISC",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______ Pushed the logical formalism to integrate reasoning with knowledge",
+    "options": {
+      "A": "Bertrand Russel",
+      "B": "Marvin Minsky",
+      "C": "Charles Babbage",
+      "D": "Aristotle"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Concept of DMZ is used in",
+    "options": {
+      "A": "Firewall",
+      "B": "Antivirus",
+      "C": "A & B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Ping sweeping, port scanning, grabbing, banners etc. comes under",
+    "options": {
+      "A": "Application Hacking",
+      "B": "Network Hacking",
+      "C": "A & B",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In Nmap tool sP command is used for",
+    "options": {
+      "A": "Ping Scan",
+      "B": "Port scan",
+      "C": "Ping Sweep",
+      "D": "All of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "SNMP Stands for ___",
+    "options": {
+      "A": "Single Network Management Protocol",
+      "B": "Simple Network mobile protocol",
+      "C": "Simple Network management protocol",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Flooding a network with too many requests this type of attack comes under which category?",
+    "options": {
+      "A": "Non-technical attack",
+      "B": "Operating system attacks",
+      "C": "Network infrastructure attacks",
+      "D": "Application and other specialized attacks"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A Hacker who identifies and exploits weaknesses in telephone instead of computer is __",
+    "options": {
+      "A": "Script kiddies",
+      "B": "Hacktivist",
+      "C": "Phreaker",
+      "D": "Cracker"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The most skilled hackers in the hackers community are_____",
+    "options": {
+      "A": "White hat hackers",
+      "B": "Elite hackers",
+      "C": "Licensed Penetration Testers",
+      "D": "Red hat hackers"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which statement of the following is incorrect in view of ethical hacker?",
+    "options": {
+      "A": "They are hired professions to penetrate in system",
+      "B": "They find system vulnerabilities without proper authorization",
+      "C": "They help making system secure and better."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Case : The complaint received an obscene email from an unknown email id. The complaint also noticed that obscene profiles along with photographs of his daughter had been uploaded on matrimonial sites.",
+    "options": {
+      "A": "A-b-c-d",
+      "B": "B-a-d-c",
+      "C": "B-a-c-d",
+      "D": "D-b-a-c"
+    },
+    "correct_option": ""
+  },
+  {
+    "question": "Case Background: The complaint stated that some unknown person had created an email-id using her name and had used this id to post messages on five web pages describing her as a call-girl along with her contact numbers. As a result she started",
+    "options": {
+      "A": "Creation of username to access and view web pages",
+      "B": "The investigating team obtained the access logs of the public group and the message to identify the IP Addresses used to post the messages.",
+      "C": "The ISP was identified with the help of publicly available internet sites."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In IDIP model, the goal of _____ phase is to ensure that operation and infrastructure are able to fully supports an investigation.",
+    "options": {
+      "A": "Deployment",
+      "B": "Readiness",
+      "C": "Collection",
+      "D": "Examination"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "EEDIP model contains some of following phases.",
+    "options": {
+      "A": "Planning, search and collection",
+      "B": "Identification, Collection and examination",
+      "C": "Collect, report and evidence report",
+      "D": "Readiness, Deployment ,Review"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "An example of IOT Level 3 system is_____",
+    "options": {
+      "A": "Home Automation",
+      "B": "Smart Irrigation",
+      "C": "Tracking Package Handling",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "______ is the process of collection, Organizing and analysing large sets of data",
+    "options": {
+      "A": "Infrastructure-as-a-service",
+      "B": "Platform-as-a-service",
+      "C": "Software-as-a-service",
+      "D": "Big data analytics"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___________ uses a 32-bit address scheme that allows total of 232 or 4,294,967,296 addresses",
+    "options": {
+      "A": "IPv4",
+      "B": "IPv6",
+      "C": "6LOWPAN",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Zigbee offers data rates upto _____ and range from _______ depending on the power output and environmental conditions.",
+    "options": {
+      "A": "250KB/s,10 to 100m",
+      "B": "300KB/s,5 to 10m",
+      "C": "250KB/s,5 to 10 m",
+      "D": "300KB/s,10 to 100m"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In a Wireless sensor network a node which are unable to perform an operation because of power failure and environment effects is known as ____",
+    "options": {
+      "A": "Normal node",
+      "B": "Selfish Node",
+      "C": "Failed node",
+      "D": "Badly failed node"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Natural language Understanding is used in ______",
+    "options": {
+      "A": "Natural Language Interfaces",
+      "B": "System for understanding text",
+      "C": "Natural Language Front end",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The term used for describing common sense part of problem solving is called_______",
+    "options": {
+      "A": "Analytical",
+      "B": "Value based",
+      "C": "Heuristic",
+      "D": "Critical"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Malicious Hackers may search_____",
+    "options": {
+      "A": "Organizer’s name",
+      "B": "Computer network and systems names",
+      "C": "IP Address",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "State the purpose of Digital crime investigation phase in IDIP model?",
+    "options": {
+      "A": "To ensure infrastructure should be supported for investigation",
+      "B": "To analyze physical evidence",
+      "C": "To review whole investigation",
+      "D": "To collect and analyze the digital evidence obtained from physical evidence"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "EMIC model was proposed by______",
+    "options": {
+      "A": "Palmar",
+      "B": "Olivier",
+      "C": "Ciardhuian",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A Procedure to find the digital evidence is called_______",
+    "options": {
+      "A": "Investigation",
+      "B": "Process",
+      "C": "Authentication",
+      "D": "All of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is/are substantial Evidences?",
+    "options": {
+      "A": "DNA samples",
+      "B": "Bill Invoice",
+      "C": "Casts of footprints",
+      "D": "Both DNA samples and casts of footprints"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Once you have collected the raw data from volatile sources you may be able to ____",
+    "options": {
+      "A": "Delete the data",
+      "B": "Shutdown the system",
+      "C": "All of the above",
+      "D": "Restart the system"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "How many phases in Road map for digital forensic research",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "4",
+      "D": "7"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which is not a context involved in identifying a piece of digital evidence",
+    "options": {
+      "A": "Physical",
+      "B": "Logical",
+      "C": "Electrical",
+      "D": "Legal"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Digital evidence report does contain",
+    "options": {
+      "A": "Identity of the reporting agency",
+      "B": "Case Investigator",
+      "C": "Descriptive list of items submitted for examination",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Having a member of the search team trained to handle digital evidence",
+    "options": {
+      "A": "Can reduce the number of people who handle the evidence",
+      "B": "Can help in the presentation of the case",
+      "C": "Can help in the Integrity of the evidence",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is the primary of goal of Ethical hacker?",
+    "options": {
+      "A": "Avoid detection",
+      "B": "Hacking",
+      "C": "Find Security weakness",
+      "D": "Testing"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Ethical hacker does not make user _____ in finding system vulnerabilities?",
+    "options": {
+      "A": "Penetrating testing",
+      "B": "Red teaming",
+      "C": "Shoulder surfing",
+      "D": "Intrusion testing"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What type of Ethical hack tests access to the physical infrastructure?",
+    "options": {
+      "A": "Internal Network",
+      "B": "Remote Network",
+      "C": "External Network",
+      "D": "Physical access"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Knowledge of ethical hacker for evaluation results may consists of _____",
+    "options": {
+      "A": "Evaluating result",
+      "B": "Corelating specific vulnerabilities",
+      "C": "Simple evaluation process",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which is the most secure operating system out of the following?",
+    "options": {
+      "A": "Windows",
+      "B": "DOS",
+      "C": "Novell Netware",
+      "D": "Android"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is likely to have highest knowledge about system vulnerabilities?",
+    "options": {
+      "A": "Gray hat",
+      "B": "White hat",
+      "C": "Malicious users",
+      "D": "Script kiddies"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_______ that sends social/, political messages may be as rumors.",
+    "options": {
+      "A": "Cracking",
+      "B": "Analysis",
+      "C": "Hactivism",
+      "D": "Exploitation"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The theory of mechanization was developed by_____",
+    "options": {
+      "A": "Bertland Russel",
+      "B": "Turing",
+      "C": "Aristotle",
+      "D": "Charles Babbage"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "If a security audit is conducted by network administrator on internal network then it is known as _____",
+    "options": {
+      "A": "Security testing",
+      "B": "Gray Box testing",
+      "C": "Black Box testing",
+      "D": "White Box testing"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Ethical hacking means ____",
+    "options": {
+      "A": "Identifying weaknesses in computer system and network",
+      "B": "Coming up with counter measures that protect the weaknesses",
+      "C": "Tests organization information system against a verity of attacks",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Hacker attacks against insecure web applications via HTTP make up the majority of all",
+    "options": {
+      "A": "Internet related attack",
+      "B": "Message related attack",
+      "C": "A & B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Cracking passwords and encryption mechanism",
+    "options": {
+      "A": "Non -technical attack",
+      "B": "Application attack",
+      "C": "Network-infrastructure attack",
+      "D": "Operating system attack"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "An Excessive amount of ARP request can not be sign of ___",
+    "options": {
+      "A": "ARP poisoning attack",
+      "B": "ARP spoofing",
+      "C": "ARP tracking",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ is a common example of supervised learning",
+    "options": {
+      "A": "Voice recognition",
+      "B": "Programming",
+      "C": "Coding",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In Mobile communication, 3G includes____ and ____",
+    "options": {
+      "A": "UMTS and CDMA 2000",
+      "B": "GSM and CDMA",
+      "C": "GSM and UMTS",
+      "D": "GMS and CDMA 2000"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ makes sense of unlabelled data without having any predefined dataset for its training.",
+    "options": {
+      "A": "Unsupervised learning",
+      "B": "Supervised learning",
+      "C": "Human learning",
+      "D": "Machine learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "RMDFR stands for _____",
+    "options": {
+      "A": "Regional Marketing Director flood Retail",
+      "B": "Road Map for digital forensic Research",
+      "C": "Real managing Director for research"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ analyses the training data and produces function, which can be used for mapping new examples.",
+    "options": {
+      "A": "Unsupervised learning",
+      "B": "Deep learning Algorithm",
+      "C": "Supervised learning algorithm",
+      "D": "Neural network algorithm"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "ARM________ handles all the computations that make a computer work (taking input, doing calculations and producing output)",
+    "options": {
+      "A": "CPU",
+      "B": "GPU",
+      "C": "Both a and b",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ provides the users the ability to develop and deploy application in the cloud using the development tools, application programming interfaces (APIs), software libraries and services provided by the cloud service provider.",
+    "options": {
+      "A": "IaaS",
+      "B": "PaaS",
+      "C": "SaaS",
+      "D": "All of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ security mainly focuses on overall IOT system to identify different security challenges, to design different security frameworks and to provide proper security guidelines in order to maintain the security of a network.",
+    "options": {
+      "A": "System",
+      "B": "Application",
+      "C": "Network",
+      "D": "All of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is capable of making systems that can learn new tasks without human guidance but require prior training?",
+    "options": {
+      "A": "Deep Learning",
+      "B": "Neural Networks",
+      "C": "Machine learning",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which is not IOT based home application",
+    "options": {
+      "A": "Smoke detectors",
+      "B": "Intrusion Detection system",
+      "C": "Gas detectors",
+      "D": "Weather monitoring"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "An IOT system comprises of _____ that provide sensing, actuation, monitoring and control functions.",
+    "options": {
+      "A": "Communication",
+      "B": "Device",
+      "C": "Security",
+      "D": "Application"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Noise Monitoring is an example of ____",
+    "options": {
+      "A": "IOT Level 3",
+      "B": "IOT Level 4",
+      "C": "IOT Level 5",
+      "D": "IOT Level 6"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IOT devices are usually integrated into the _____ that allows them to communicate and exchange data with other devices and systems",
+    "options": {
+      "A": "Internet",
+      "B": "Intra network",
+      "C": "Inter network",
+      "D": "Information network"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The ________ layers are responsible for sending IP Datagram from the source network to the destination network.",
+    "options": {
+      "A": "Network layer",
+      "B": "Application layer",
+      "C": "Transport layer",
+      "D": "Link layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "________ is useful for time-sensitive applications that have very small data units to exchange and do not want the overhead of connection setup.",
+    "options": {
+      "A": "TCP",
+      "B": "UDP",
+      "C": "CoAP",
+      "D": "HTTP"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The AI system that can interact with the computer and understand natural language spoken by human is called______",
+    "options": {
+      "A": "Gaming",
+      "B": "Natural Language Processing",
+      "C": "Expert Systems",
+      "D": "Speech Recognition systems"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_______ is a data-centric middleware standard for device-to-device or machine to machine-to-machine communication.",
+    "options": {
+      "A": "WebSocket",
+      "B": "Data Distribution Service",
+      "C": "Constrained Application protocol",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ Is based on TCP and allows streams of messages to be sent back and forth between the client and server while keeping the TCP connection open.",
+    "options": {
+      "A": "WebSocket",
+      "B": "MQTT",
+      "C": "DDS",
+      "D": "AMQP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Power consumption of ASIC is ________",
+    "options": {
+      "A": "High",
+      "B": "Low",
+      "C": "Zero",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not involved in audit report of system security?",
+    "options": {
+      "A": "Review Business Process",
+      "B": "Checklist",
+      "C": "Security Policies",
+      "D": "Measures to prevent attacks"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Information gathered by Netscan tool pro do not include",
+    "options": {
+      "A": "Start IP Address",
+      "B": "No of target IP addresses",
+      "C": "Encryption key",
+      "D": "All of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ Specialize in clustering information and recognizing complex patterns, giving computers the ability to use more sophisticated process to analyse data",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Machine Larning",
+      "C": "Neural Network",
+      "D": "Deep Learning"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "IOT Protocols in _____ are HTTP, CoAP, Websockets, MQTT, XMPP, DDS, AMQP",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In which of the following, learning means recognizing and understanding the input data and making wise decision based on the supplied data.",
+    "options": {
+      "A": "Actual learning",
+      "B": "Machine learning",
+      "C": "Virtual learning",
+      "D": "Deep Learning"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ sensors detect the presence or absence of a nearby object without any physical contact",
+    "options": {
+      "A": "Proximity",
+      "B": "Image",
+      "C": "Accelerometer",
+      "D": "IR"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is data-centric middleware standard for device-to-device or machine-to-machine communication",
+    "options": {
+      "A": "DDS",
+      "B": "XMPP",
+      "C": "AMQP",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Like HTTP, ______ is a web transfer protocol and uses a request-response model, however it runs on top of UDP instead of TCP.",
+    "options": {
+      "A": "MQTT",
+      "B": "CoAP",
+      "C": "XMPP",
+      "D": "AMQP"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "To validate your evidence, you must have___",
+    "options": {
+      "A": "Education",
+      "B": "Trust",
+      "C": "Knowledge",
+      "D": "Power and skill"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "REST architectural constraints are as follows:",
+    "options": {
+      "A": "Client-server and stateless",
+      "B": "cacheable and uniform interface",
+      "C": "Layered system and code on demand",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______ is a branch of science that deals with programming the systems in such way that they automatically learn and improve with experience",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Machine learning",
+      "C": "Neural network",
+      "D": "Deep learning"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "When assessing the reliability of digital evidence. The investigator is concerned with whether the computer that generated the evidence was functioning normally, and:",
+    "options": {
+      "A": "Whether chain of custody was maintained",
+      "B": "Whether there are indications that the actual digital evidence was tampered with",
+      "C": "Whether the evidence was properly secured in transmit"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Forensic categories of devices where evidence can be found________",
+    "options": {
+      "A": "Internet-based",
+      "B": "Stand-alone computers or devices",
+      "C": "Mobile devices",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Do not store old sensitive or otherwise non public files on your web server is countermeasure for",
+    "options": {
+      "A": "Directory traversal attack",
+      "B": "XSS",
+      "C": "SQL injection",
+      "D": "All of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which was the first FBI Regional computer laboratory recognized in 2000?",
+    "options": {
+      "A": "Multimedia Laboratory",
+      "B": "Programming Laboratory",
+      "C": "Forensic laboratory",
+      "D": "Software laboratory"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_________ sensors are used in smartphones, vehicles, aircrafts and other applications to detect orientation of an object, shake, tap, tilt, motion, positioning, shock or vibration.",
+    "options": {
+      "A": "IR",
+      "B": "Accelerometer",
+      "C": "Image",
+      "D": "Proximity"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not a characteristic of 5G?",
+    "options": {
+      "A": "Low data transfer speed",
+      "B": "Low latency",
+      "C": "Higher download speeds",
+      "D": "Increased network coverage"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ cause havoc on system availability and storage space.",
+    "options": {
+      "A": "Inbox mails",
+      "B": "Bulk mail",
+      "C": "Draft mails",
+      "D": "Spam(Junk e-mail)"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ sensors are used in IOT systems to monitor systems and devices that are driven by pressure signals.",
+    "options": {
+      "A": "Smoke",
+      "B": "Pressure",
+      "C": "Gas",
+      "D": "Humidity"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "P2P stands for _____?",
+    "options": {
+      "A": "Private to public",
+      "B": "Password to Password",
+      "C": "Peer to peer",
+      "D": "Process to product"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "If your wireless LAN network is compromised, you can experience ___",
+    "options": {
+      "A": "Loss of client server functions",
+      "B": "Loss of sensitive information, including passwords, customer data and intellectual property.",
+      "C": "Establishment of client with new server connection",
+      "D": "Only loss of network accessibility"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In Digital Evidence, according to which principle, Contact between two items will result in an exchange?",
+    "options": {
+      "A": "Cyber forensic exchange principle",
+      "B": "Locard’s exchange principle",
+      "C": "Best Evidence Principle",
+      "D": "Culley’s principle"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Media Gateways are located in ___ of NGN",
+    "options": {
+      "A": "Access layer",
+      "B": "Transport layer",
+      "C": "Control layer",
+      "D": "Service layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Running too many tests too quickly on a system causes____",
+    "options": {
+      "A": "Many system lockups",
+      "B": "Crashing of system",
+      "C": "Erasing of data",
+      "D": "Restarting a system"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In IDIP Model (which phase requires an investigator to walk through the physical crime scene and identify pieces of physical evidence?",
+    "options": {
+      "A": "Documentation phase",
+      "B": "Survey phase",
+      "C": "Presentation phase",
+      "D": "Reconstruction phase"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A qualitative color scale is used when _____",
+    "options": {
+      "A": "Colors are used to represent data values",
+      "B": "Colors are used to highlight",
+      "C": "Colors are used to distinguish discrete items",
+      "D": "Colors are used to represent descriptive data"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Blockchain 2.0 is born in the year__",
+    "options": {
+      "A": "2009",
+      "B": "2014",
+      "C": "2017",
+      "D": "2018"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "__ are the welcome screens that divulge software version numbers and other systems information on network hosts.",
+    "options": {
+      "A": "Hoardings",
+      "B": "Posters",
+      "C": "Clusters",
+      "D": "Banners"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "MQTT stands for _____",
+    "options": {
+      "A": "Message Queue Telemetry Things",
+      "B": "Message Queue Transport Things",
+      "C": "Message Queue Telemetry Transport",
+      "D": "Message Queue Transport Telemetry"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Ethical hacking is _____",
+    "options": {
+      "A": "Identifying weakness in computer systems and/or computer networks and coming up with counter measure that protect the weaknesses.",
+      "B": "Identifying weakness in programmer and coming up with counter measure that protect the weaknesses."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The victim computers think they need to send traffic to the attackers computer, rather than the true destination computer, when communicating on the network this is often referred to as a_____",
+    "options": {
+      "A": "Banner Grabbing",
+      "B": "Man-in-the-Middle(MiTM) attack",
+      "C": "Passive capturing",
+      "D": "Port sweeping action"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The block which has no previous block for reference is called as____?",
+    "options": {
+      "A": "Block 0",
+      "B": "Block 1",
+      "C": "Block 2",
+      "D": "Block 3"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "WildPacketEtherPeek is used to for ________",
+    "options": {
+      "A": "Dozens of network security assessment functions",
+      "B": "Including ping sweeps, port scanning and SMTP relay testing",
+      "C": "Ping seeps and port scanning",
+      "D": "Network analysis",
+      "E": "Network scanning"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In the retail industry, ________ sensors are used to monitor customers visiting the store through IOT networks.",
+    "options": {
+      "A": "Motion",
+      "B": "Gas",
+      "C": "IR",
+      "D": "Image"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Nmap is a____",
+    "options": {
+      "A": "Widely used paid, and licensed security tool",
+      "B": "Widely used commercial, freeware and open-source security tool",
+      "C": "General paid security tool",
+      "D": "Widely used commercial , freeware and open-source hacking tool"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which type of attack is “breaking file system security”?",
+    "options": {
+      "A": "Operating system attack",
+      "B": "Network infrastructure attack",
+      "C": "Technical attack",
+      "D": "Application attack"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In section 65, Tampering with computer source documents leads to the penalty as:",
+    "options": {
+      "A": "Imprisonment upto three years, or / and with fine upto a, ‘200,000",
+      "B": "Imprisonment upto three years, or / and with fine upto a, ‘100,000",
+      "C": "Imprisonment upto three years, or / and with fine upto a, ‘500,000",
+      "D": "Imprisonment upto life."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is not a characteristics of IOT?",
+    "options": {
+      "A": "Self configuring",
+      "B": "Unique identity",
+      "C": "Self-adapting",
+      "D": "Artificial-intelligence"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Contracts, wills, invoices are examples of _____ ?",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Documented evidence",
+      "C": "Explainable evidence",
+      "D": "Substantial Evidence"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The first block of blockchain is called as____?",
+    "options": {
+      "A": "Genesis block",
+      "B": "Transaction block",
+      "C": "Hash block",
+      "D": "Famous block"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Port-scan tests take time. The length of time depends on ____",
+    "options": {
+      "A": "Only the number of users in the network",
+      "B": "Only the bandwidth of the network",
+      "C": "Only the number of port scanned",
+      "D": "The number of hosts in network, the number of ports scanned, the tools used, and the speed of network links."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ is a branch of forensic science encompassing the recovery and investigation of material found in digital evidence.",
+    "options": {
+      "A": "Analog forensic",
+      "B": "Digital forensic",
+      "C": "Cyber forensic",
+      "D": "Computer forensic"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The intent of ethical hacking _____",
+    "options": {
+      "A": "To discover the hacker who hacks the secure systems",
+      "B": "To promote the malicious attackers hack the to better secure systems",
+      "C": "To discover vulnerabilities from a malicious attackers viewpoint to better secure system"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ try to compromise computers and sensitive information for illgotton-gains usually from the outside as an unauthorized user.",
+    "options": {
+      "A": "Programmers",
+      "B": "Computer Engineers",
+      "C": "Hackers",
+      "D": "Breakers"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "______ tool is used for windows and network queries from the DNS lookup to trace routes?",
+    "options": {
+      "A": "SuperScan",
+      "B": "SamSpade",
+      "C": "NetCat",
+      "D": "NetScan"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ is a light-weight messaging protocol based on the publishsubscribe model.",
+    "options": {
+      "A": "Message Queue Telemetry Transport",
+      "B": "Extensible Messaging and presence Protocol",
+      "C": "Data Distribution Service",
+      "D": "Advanced message queuing protocol"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is the first step in creating a data storytelling presentation?",
+    "options": {
+      "A": "Gathering and analyzing data",
+      "B": "Creating visulaization",
+      "C": "Writing a script",
+      "D": "Rahearsing the presentation"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In which type of evidence, the objects like x-rays, maps are represented as form of proof?",
+    "options": {
+      "A": "Electronic Evidence",
+      "B": "Documented Evidence",
+      "C": "Illustrative Evidence",
+      "D": "Testimonial"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Documented evidence is same as ___ where the proof is presented in writing?",
+    "options": {
+      "A": "Demonstrative",
+      "B": "Destructive",
+      "C": "Testimonial",
+      "D": "Illustrative"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The _____ is located in the service providers network and is under the control of the MGC or application server ,to provide announcements and tones and collect user information",
+    "options": {
+      "A": "Media server",
+      "B": "Application server",
+      "C": "IP core Network",
+      "D": "Access network"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Graphical representation of data and information Is ____",
+    "options": {
+      "A": "Data storytelling",
+      "B": "Data visualization",
+      "C": "Cartesian coordinate system",
+      "D": "Polar coordinate system"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____ occurs when the user input is sent to an interpreter as part of command or query and trick the interpreter into executing unintended commands and gives access to unauthorized data.",
+    "options": {
+      "A": "SQL injection",
+      "B": "CSS",
+      "C": "Banner",
+      "D": "Google Dorking"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ uses a network of sensors to monitor the vibration levels in the structures such as bridges and buildings.",
+    "options": {
+      "A": "Smart roads",
+      "B": "Smart parking",
+      "C": "Structural Health Monitoring",
+      "D": "Fleet Tracking"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The ___________ receive content from the application support functions and service support functions, process and deliver it to the end-user functions using the capabilities of the transport functions, under control of the service control functions.",
+    "options": {
+      "A": "Service control functions(SCF)",
+      "B": "Content Delivery functions(CDF)",
+      "C": "Application support functions(ASF)",
+      "D": "End-user functions"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which port is used for Telnet?",
+    "options": {
+      "A": "Port 23",
+      "B": "Port 7",
+      "C": "Port 21",
+      "D": "Port 19"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_______ provides functions which as error control, segmentation, flow control and congestion control.",
+    "options": {
+      "A": "Link Layer",
+      "B": "Network Layer",
+      "C": "Transport Layer",
+      "D": "Application Layer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "______ protocol allows full duplex communication over a single socket connection for sending messages between client and server.",
+    "options": {
+      "A": "Web Socket",
+      "B": "MQTT",
+      "C": "XMPP",
+      "D": "AMQP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Blockchain is a ____?",
+    "options": {
+      "A": "Centralized ledger",
+      "B": "Distributed ledger on a peer to peer network",
+      "C": "Currency",
+      "D": "Cryptocurrency"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "___ is a software tool that basically scans the network to see how the network is laid out and helps to identify unauthorized hosts or applications.",
+    "options": {
+      "A": "Piggybacking",
+      "B": "Network analysis",
+      "C": "Port Scanner",
+      "D": "Google Dorking"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Hypertext transfer protocol (HTTP) and Simple Mail Transfer protocol(SMTP) application are frequently attacked because:",
+    "options": {
+      "A": "They are very simple",
+      "B": "Their security mechanisms are not configured to allow full access to these program from the internet",
+      "C": "More firewalls and other security mechanisms and configured to allow full access of these programs"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "As an Ethical hacker, you should scan all _____ UDP and _____ TCP ports on each network host that’s found by your scanner",
+    "options": {
+      "A": "65535 65535",
+      "B": "65538 65538",
+      "C": "65530 65530",
+      "D": "65537 65537"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___________ Protocols determine how the data is physically send over the networks physical layer or medium.",
+    "options": {
+      "A": "Link layer",
+      "B": "Physical Layer",
+      "C": "Network Layer",
+      "D": "Transport Layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IDIP stands for ____",
+    "options": {
+      "A": "Integrated digital investigation process",
+      "B": "Initial Digital Investigation Process",
+      "C": "Integrated Direct Investigation process",
+      "D": "Integrated Direct Internal Process"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Mobile apps face increasing attacks given their prevalence in business settings is categorised under ____ attack",
+    "options": {
+      "A": "Operating system",
+      "B": "Network infrastructure",
+      "C": "Application and specialised",
+      "D": "Technical"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is type of volatile evidence?",
+    "options": {
+      "A": "Main Memory and temporary files",
+      "B": "Routing tables and process table",
+      "C": "Both option A and B",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Classify the following type of attack: A DOS attack shuts down internet connection or entire network",
+    "options": {
+      "A": "Operating system attack",
+      "B": "Network infrastructure attack",
+      "C": "Application specific attack",
+      "D": "Technical attack"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ involves comparing a companys security policies to whats actually taking place.",
+    "options": {
+      "A": "Security Auditing",
+      "B": "Business processes",
+      "C": "Software",
+      "D": "Client processes"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following are the considerations involved with digital evidence?",
+    "options": {
+      "A": "Use clean collecting media",
+      "B": "Document any extra scope",
+      "C": "Consider safety of personnel at the scene",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Authentication and Authorization is used ______",
+    "options": {
+      "A": "For deleting data that is no longer needed",
+      "B": "To protect gateways to the network, including ports,routers,and connected devices",
+      "C": "To determine how an organization deals with a disaster ,such as a cyber attack, natural disaster, or large-scale equipment failure.",
+      "D": ""
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ is a branch of science which deals with helping machine find solutions to complex problems in a more human-life fashion.",
+    "options": {
+      "A": "IOT",
+      "B": "Embeded system",
+      "C": "Artificial Intelligence",
+      "D": "Cyber Security"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Identify the missing step in the following from executing the plan in the ethical hacking process: 1] start by getting adequate background information about you organization, you network system names and IO addresses. 2] Assess your results to get more-in-depth know-how on what you uncovered 3]___----------- 4]Narrow your focus more, concentrate on a specific test, and execute scans and other detailed tests",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "Proceed to the implementation of appropriate countermeasures mechanisms recommended from the findings.",
+      "D": ""
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "__________ Systems use security cameras and sensors (PIR sensors and door sensors) to detect intrusion and raise alters.",
+    "options": {
+      "A": "Smart Lighting",
+      "B": "Smoke/Gas Detectos",
+      "C": "Intrusion Detection",
+      "D": "Smart Parking"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Data visualization tools provides an accessible way to see and understand _______ in data",
+    "options": {
+      "A": "trends",
+      "B": "outliners",
+      "C": "patterns",
+      "D": "all of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The raw data collected from volatile sources belongs to____",
+    "options": {
+      "A": "Non-volatile Evidence",
+      "B": "Collection Evidence",
+      "C": "Volatile Evidence",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "________ are highly technical and publicly known security experts who not only monitor and track computer, network, and application vulnerabilities but also write the tool and other code to exploit them",
+    "options": {
+      "A": "Security researchers",
+      "B": "Hactivists",
+      "C": "Script kiddies",
+      "D": "Cyberterrorrists"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which one amongst the following is a network infrastructure vulnerabilitiey.",
+    "options": {
+      "A": "Any unauthorized employee gaining access to the password of a system",
+      "B": "A malicious employee using a network analyzer can steal confidential information in emails and files sent over the network",
+      "C": "A malicious employee gaining authentication to enter into system files and making"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is a dApp?",
+    "options": {
+      "A": "Type of blockchain",
+      "B": "A type of Cryptocurrency",
+      "C": "A decentralized application",
+      "D": "Smart Contract"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The _____ is a computing concept that describes the idea of everyday physical objects being connected to the internet and being able to identify themselves to the devices",
+    "options": {
+      "A": "Internet of things",
+      "B": "Embeded System",
+      "C": "Intranet of Things",
+      "D": "Microprocessor"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ is most commonly used for clustering similar input into logical groups.",
+    "options": {
+      "A": "Unsupervised learning",
+      "B": "Supervised learning",
+      "C": "Deep learning",
+      "D": "Human and Machine Learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In the 3 dimentional philosophy of AI, the X dimension is ____",
+    "options": {
+      "A": "Reasoning",
+      "B": "Knowledge",
+      "C": "Computation",
+      "D": "Vision"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_________ Systems are suitable for solutions where data are involved in big, however, the primary analysis requirement is not computationally intensive and can be done locally itself.",
+    "options": {
+      "A": "IOT Level 1",
+      "B": "IOT Level 2",
+      "C": "IOT Level 3",
+      "D": "IOT Level 4"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ is not a network hacking tool",
+    "options": {
+      "A": "Telnet",
+      "B": "NetCat",
+      "C": "CleanlisLog",
+      "D": "A & B"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____ is DC motor that move in discrete steps.",
+    "options": {
+      "A": "Servo motor",
+      "B": "Linear Actuator",
+      "C": "Induction Motor",
+      "D": "Stepper Motor"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "IOT level which is used for smart irrigation system",
+    "options": {
+      "A": "Level – 1",
+      "B": "Level – 2",
+      "C": "Level – 3",
+      "D": "Level – 4"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "6LOWPAN works with the ____ link layer protocol and defines compression mechanisms for IPV6 datagrams over IEEE 802.15.4 based networks.",
+    "options": {
+      "A": "802.11",
+      "B": "802.3",
+      "C": "802.16",
+      "D": "802.15.4"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_____ can recognize the shape of the letters and convert it into editable text",
+    "options": {
+      "A": "Handwriting recognition system",
+      "B": "Voice recognition system",
+      "C": "Text recognition system",
+      "D": "Speech recognition systems"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Most commonly used units for measurement are relative humidity (RH), dew/frost point (D/F PT) and parts million (PPM)",
+    "options": {
+      "A": "Temperature",
+      "B": "Humidity",
+      "C": "Motion",
+      "D": "All of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____ is a transaction oriented and stateless protocol",
+    "options": {
+      "A": "HTTP",
+      "B": "CoAP",
+      "C": "UDP",
+      "D": "TCP"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____ is a program that simulated a psychotherapist interacting with a patient and successfully passed a Turing test.",
+    "options": {
+      "A": "MAYA",
+      "B": "ALEXA",
+      "C": "MALISKA",
+      "D": "ELIZA"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Need of Artificial Intelligence has grown because of ____",
+    "options": {
+      "A": "Big data which is normally unstructured and vast for humans to comprehend",
+      "B": "Supervised learning has shown promising results",
+      "C": "Neural network which is algorithm used as replacement to human"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "BMP180 is a popular digital ____ sensor for use in mobile phones, PDAs, GPS navigation devices and outdoor equipment",
+    "options": {
+      "A": "Pressure",
+      "B": "Gas",
+      "C": "Smoke",
+      "D": "Image"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ARM microcontrollers support for ____",
+    "options": {
+      "A": "Low level programming language",
+      "B": "High level programming language",
+      "C": "Both a and b",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The WSN nodes are prone to ___",
+    "options": {
+      "A": "Malicious attacks",
+      "B": "Eavesdropping",
+      "C": "Interfaces",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Web-socket based API allows_____ communication between client and server",
+    "options": {
+      "A": "Bi-directional, full duplex",
+      "B": "Uni-directional, half duplex",
+      "C": "Bi-directional, half duplex",
+      "D": "Uni-directional, full duplex"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ ensures reliable transmission of packets in order and also provides error detection capability so that duplicate packets can be discarded and lost packets are retransmitted.",
+    "options": {
+      "A": "UDP",
+      "B": "TCP",
+      "C": "HTTP",
+      "D": "CoAP"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IOT Level which is used for Tracking Package Handling.",
+    "options": {
+      "A": "Level 1",
+      "B": "Level 2",
+      "C": "Level 3",
+      "D": "Level 4"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In UMDFPM, -_____ phase is not there in this model",
+    "options": {
+      "A": "Examine",
+      "B": "Hypothesis",
+      "C": "Analysis",
+      "D": "Report"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In EMIC model, _____ is the phase where nature of investigation has been identified.",
+    "options": {
+      "A": "Awareness",
+      "B": "Authorization",
+      "C": "Planning",
+      "D": "Collection"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In IDIP model, the goal of ____ phase is to collect and analyze the digital evidence",
+    "options": {
+      "A": "Hypothesis",
+      "B": "Deployment",
+      "C": "Digital crime investigation",
+      "D": "Review"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "An information which has positive impact on the action occurred, such as the information supporting the incident is an___",
+    "options": {
+      "A": "Irrelevant evidence",
+      "B": "Relevant evidence",
+      "C": "Cannot say",
+      "D": "All of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Embedded system consists of ____",
+    "options": {
+      "A": "Input device, Microcontroller, and output device",
+      "B": "Hardware and software device",
+      "C": "Transmitter and Receiver device",
+      "D": "Wifi and Bluetooth"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "FBI stands for ___",
+    "options": {
+      "A": "Federal Bureau of intelligence",
+      "B": "Federal Bureau of Investigation",
+      "C": "Feedback bureau of investigation",
+      "D": "Fabric building of integration"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital evidence are used establish credible link between ____",
+    "options": {
+      "A": "Attacker and victim and crime scene",
+      "B": "Attacker and the crime scene",
+      "C": "Victim and crime scene",
+      "D": "Attacker and information"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The application data typically in files, is embedded by the ____ protocol and encapsulated in the ___ protocol which provides connection or transaction oriented communication over the network.",
+    "options": {
+      "A": "Application layer, Transport layer",
+      "B": "Transport layer, Application layer",
+      "C": "Network layer, Link layer",
+      "D": "Link layer, Network layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "State the purpose of Presentation phase in EEDIP model?",
+    "options": {
+      "A": "To obtain and study digital evidence",
+      "B": "To preserve the investigation and finding",
+      "C": "To summarize the evidence found in the process of investigation",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____ forensic model follows waterfall model as every activity occurs in sequence.",
+    "options": {
+      "A": "EMCI",
+      "B": "IDIP",
+      "C": "UMDFPM",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A logon record tells us that, at a specific time",
+    "options": {
+      "A": "An unknown person logged into the system using the account",
+      "B": "The owner of a specific account logged into the system",
+      "C": "The account was used to log into the system"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "When accessing the reliability of digital evidence the investigator is concerned with whether the computer that generated the evidence was functioning normally and:",
+    "options": {
+      "A": "Whether chain of custody was maintained",
+      "B": "Whether there are indications that the actual digital evidence was tampered with",
+      "C": "Whether the evidence was properly secured in transmit",
+      "D": "Whether the evidence media was …"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Dried blood and fingerprints are ____ type of evidence",
+    "options": {
+      "A": "Substantial Evidence",
+      "B": "Illustrative Evidence",
+      "C": "Electronic Evidence",
+      "D": "Documented Evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Select the basic questions raised by ethical hackers during penetration testing among the following:",
+    "options": {
+      "A": "What can an attacker do with available information?",
+      "B": "What information/locations/systems can an attacker gain access?",
+      "C": "What system notice?",
+      "D": "a,b,c,d"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Ethical hacking will allow to ____ all the massive security breaches.",
+    "options": {
+      "A": "Remove",
+      "B": "Measure",
+      "C": "Reject",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Security assessments based around ethical hacking focus on ____",
+    "options": {
+      "A": "System vulnerabilities",
+      "B": "Hacking processes",
+      "C": "Password cracking",
+      "D": "All of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ is not one of the different stages of hacking",
+    "options": {
+      "A": "Reconnaissance",
+      "B": "Scanning",
+      "C": "Compiling",
+      "D": "Maintaining Access"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "An examiner needs to access ___ immediately and extract that evidence before it is lost",
+    "options": {
+      "A": "Disk",
+      "B": "The cache and register",
+      "C": "Archival Media",
+      "D": "Log files"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Examples of hackers on basis of work and mind is / are ___",
+    "options": {
+      "A": "Exploiting a physical security",
+      "B": "Bypassing web access controls",
+      "C": "Using overly trusting colleague’s user ID and password",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ ports are available in UDP",
+    "options": {
+      "A": "66535",
+      "B": "66545",
+      "C": "66555",
+      "D": "66565"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ determines email server version information based on how the server responds to mail formed SMTP request.",
+    "options": {
+      "A": "Nmap scan",
+      "B": "Tmap scan",
+      "C": "Smtp scan",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is a wireless network attack",
+    "options": {
+      "A": "Encrypted traffic",
+      "B": "Vulnerabilities wireless workstation",
+      "C": "Rogue network",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ option tells Nmap to perform an faster scan",
+    "options": {
+      "A": "T3",
+      "B": "T5",
+      "C": "T4",
+      "D": "T6"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Workstations have ton of security vulnerabilities like weak passwords to unpatched security holes to storage of WEP keys such workstations are",
+    "options": {
+      "A": "Default Workstations",
+      "B": "Vulnerable Workstations",
+      "C": "Physical Workstations",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ attack can create never ending loop that bounces thousands of messages back and forth between users",
+    "options": {
+      "A": "Autoresponder",
+      "B": "Connection",
+      "C": "Attachment overloading",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "An EMIC model ______ is impacted by information from within and outside the organization that will affect the investigation",
+    "options": {
+      "A": "Planning",
+      "B": "Awareness",
+      "C": "Authorization",
+      "D": "Transport"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following port no is vulnerable to hacker HTTPs using TCP protocol",
+    "options": {
+      "A": "441",
+      "B": "442",
+      "C": "443",
+      "D": "444"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "POP3 stands for",
+    "options": {
+      "A": "Post office program version 3",
+      "B": "Post office protocol version 3",
+      "C": "Post office process version 3",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Skills of ethical hackers may consists of ____",
+    "options": {
+      "A": "Trained hacker",
+      "B": "Identify security problems with computer network",
+      "C": "Capable of breaching security",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which statement of the following is INCORRECT in view of ethical hacker?",
+    "options": {
+      "A": "They are hired professional to penetrate in system",
+      "B": "They find system vulnerabilities without proper authorization",
+      "C": "They help making system secure and better"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_______ standards form the basis of specifications for high level communication protocols such as ZigBee",
+    "options": {
+      "A": "IEEE 802.15.4",
+      "B": "IEEE 802.3",
+      "C": "IEEE 802.11",
+      "D": "IEEE 802.16"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Although crime scenes are typically photographed, it is good idea to create diagrams of the crime scene because:",
+    "options": {
+      "A": "Diagramming is a common crime scene technician’s skill, however it requires continual practice.",
+      "B": "The process of creating a diagram can result in a digital investigator noticing an important item of evidence that would otherwise have been missed."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Some Arduino Board include ____ used for loading programs from the personal computer",
+    "options": {
+      "A": "USB",
+      "B": "HDMI",
+      "C": "RJ45",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is an actuator that creates motion in a straight line, in contrast to the circular motion of a conventional electric motor",
+    "options": {
+      "A": "Relay",
+      "B": "Solenoid",
+      "C": "Linear Actuator",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In which system the forensic science plays as important role?",
+    "options": {
+      "A": "Criminal justice",
+      "B": "Artificial intelligence",
+      "C": "Machine learning",
+      "D": "Deep Learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Whether Monitoring, Air Pollution Monitoring, Noise pollution Monitoring, Forest fire detection and River flood detection are belong to ____ domain specific IoT",
+    "options": {
+      "A": "Cities",
+      "B": "Environment",
+      "C": "Retail",
+      "D": "Logistics"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The authentication, Authorization, Message and content integrity and data security are functions of ____ functional block.",
+    "options": {
+      "A": "Service",
+      "B": "Management",
+      "C": "Security",
+      "D": "Application"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ is a bi-directional, fully duplex communication model that uses a persistent connection between the client and server.",
+    "options": {
+      "A": "Request-response",
+      "B": "Publish subscribe",
+      "C": "Push-pull",
+      "D": "Exclusive pair"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The ARM architecture uses a _____ architecture which supports separate data and instruction buses for memories",
+    "options": {
+      "A": "Harvard",
+      "B": "Von Neumann",
+      "C": "Control ROM",
+      "D": "Hardwired"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "6LOWPAN operates in the ____ frequency range.",
+    "options": {
+      "A": "5GHz",
+      "B": "2.4GHz",
+      "C": "60GHz",
+      "D": "10GHz"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ does not provide guaranteed delivery, ordering of messages and duplicate elimination.",
+    "options": {
+      "A": "CoAP",
+      "B": "HTTP",
+      "C": "TCP",
+      "D": "UDP"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Coordinator acts as a gateway that connect the ____ to the internet.",
+    "options": {
+      "A": "WSN",
+      "B": "Sensors",
+      "C": "Actuator",
+      "D": "TCP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ deals with learning a function from available training data.",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Deep Learning",
+      "C": "Neural Network",
+      "D": "Supervised learning"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ allows bi-directional, full duplex communication between client and servers.",
+    "options": {
+      "A": "Communication with REST APIs",
+      "B": "WebSocket APIs",
+      "C": "Both a and b",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DDS uses ___ model where publishers (e.g., device that generate data) create topics to which subscribers (e.g., devices that want to consume data) can subscribe.",
+    "options": {
+      "A": "Request-response",
+      "B": "Publish-subscribe",
+      "C": "Push-pull",
+      "D": "Exclusive pair"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Guaranteed delivery and data integrity are handled by the ___ protocols.",
+    "options": {
+      "A": "TCP",
+      "B": "UDP",
+      "C": "CoAP",
+      "D": "HTTP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The WSN nodes are prone to___",
+    "options": {
+      "A": "Malicious attacks",
+      "B": "Eavesdropping",
+      "C": "Interferences",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ is through supervised learning or learning from labelled data and algorithms.",
+    "options": {
+      "A": "Deep learning",
+      "B": "Machine Learning",
+      "C": "Human learning",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "How many important concepts are part of Artificial Intelligence?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following has ability to Recognize, Understand and Act?",
+    "options": {
+      "A": "Data",
+      "B": "Information",
+      "C": "Knowledge",
+      "D": "Intelligence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Type 2 Artificial Intelligence machines are ___",
+    "options": {
+      "A": "Super AI",
+      "B": "General AI",
+      "C": "Weak AI",
+      "D": "Limited Memory Machine"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "IBM's Watson supercomputer comes under ___",
+    "options": {
+      "A": "General AI",
+      "B": "Super AI",
+      "C": "Narrow AI",
+      "D": "All of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___ Security works for IOT application to handle security issues according to scenario requirement.",
+    "options": {
+      "A": "System",
+      "B": "Application",
+      "C": "Network",
+      "D": "All of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "___ contains local and cloud based observer nodes which can subscribe to and receive information collected in the cloud from IOT device.",
+    "options": {
+      "A": "IOT Level 4",
+      "B": "IOT Level 3",
+      "C": "IOT Level 2",
+      "D": "IOT level 1"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ provides the user the ability to provision computing and storage resources.",
+    "options": {
+      "A": "IaaS",
+      "B": "PaaS",
+      "C": "SaaS",
+      "D": "All of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "802.16m provides data rates of 100 Mbit/s for ___ and 1 Gbit/s for ___",
+    "options": {
+      "A": "Mobile station, fixed station",
+      "B": "Fixed station, mobile station",
+      "C": "Both a and b",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ used to connect TV to Raspberry Pi.",
+    "options": {
+      "A": "USB",
+      "B": "HDMI",
+      "C": "RJ45",
+      "D": "VGA"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Websocket APIS is follow ___ model",
+    "options": {
+      "A": "Request-Response Communication",
+      "B": "Publish Subscribe Communication",
+      "C": "Push-Pull Communication",
+      "D": "Exclusive Pair Communication"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "WLAN stands for ____",
+    "options": {
+      "A": "Wireless Local Area Network",
+      "B": "Wire Local Area Network",
+      "C": "Wide Local Area Network",
+      "D": "All of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The DAC converts ____",
+    "options": {
+      "A": "Analog to Digital Converter",
+      "B": "Digital to Analog Converter",
+      "C": "Both A and B",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____ sensor used to detect nearby objects.",
+    "options": {
+      "A": "Proximity Sensor",
+      "B": "Humidity Sensor",
+      "C": "Touch Sensor",
+      "D": "Pressure Sensor"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "802.3 is the standard for ___ Ethernet that uses coaxial cable as a shared medium.",
+    "options": {
+      "A": "10BASE5",
+      "B": "10BASE-F",
+      "C": "10BASE-T",
+      "D": "All of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ standards form the basis of specifications for high level communication protocols such as Zigbee",
+    "options": {
+      "A": "IEEE 802.15.4",
+      "B": "IEEE 802.3",
+      "C": "IEEE 802.11",
+      "D": "IEEE 802.16"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In IDPI model, the purpose of ___ phase is to provide a mechanism for an incident to be detected and confirmed.",
+    "options": {
+      "A": "Readiness",
+      "B": "Digital Crime Investigation",
+      "C": "Review",
+      "D": "Deployment"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Who proposed IDIP model?",
+    "options": {
+      "A": "Palmar",
+      "B": "Carrier and Safford",
+      "C": "Stephenson",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Following are some phases of EMCI model.",
+    "options": {
+      "A": "Awareness, Planning",
+      "B": "Authorization, Notification",
+      "C": "Collection, Transport",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Digital forensic includes the following?",
+    "options": {
+      "A": "Recovery",
+      "B": "Investigation",
+      "C": "Validation",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "How many phases are extra in ADFM as comparing with RMDFR?",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "8"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "To meet the validation challenge it is necessary to ensure that original media matches _____ by using MD5 hashes.",
+    "options": {
+      "A": "Forensic Duplication",
+      "B": "Forensic Currency",
+      "C": "Forensic error",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is not a type of volatile evidence?",
+    "options": {
+      "A": "Routing Tables",
+      "B": "Main Memory",
+      "C": "Log Files",
+      "D": "Cached Data"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "To verify the original drive with the forensic copy, you use ____",
+    "options": {
+      "A": "Password",
+      "B": "Hash Analysis",
+      "C": "Disk to disk verification",
+      "D": "None of the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Collection of evidence starts with ____",
+    "options": {
+      "A": "From the most volatile to least volatile data.",
+      "B": "From the least volatile to most volatile data.",
+      "C": "To get only volatile data.",
+      "D": "To get only Non-volatile data."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Investigate the case a) Cyber cafes through which illegal transfers were made were identified. b) The System server logs of the BPO were collected. c) The IP addresses were traced to the …",
+    "options": {
+      "A": "a-b-c-d-e",
+      "B": "e-d-c-b-a",
+      "C": "b-c-a-e-d",
+      "D": "d-b-c-e-a"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Case: The accused was posing to be a genuine railway ticket agent and had been purchasing tickets online by using stolen credit cards of non residents. The accused created fraudulent electronic records/ profiles. Which he used to carry out the ___",
+    "options": {
+      "A": "Short list persons at cyber cafes when the bookings were made.",
+      "B": "Examine the passengers who had travelled on those tickets.",
+      "C": "Logs of machines of cyber café examined.",
+      "D": "The Ticket booking service provider gave the IP addresses of cyber cafe"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ may not crack password.",
+    "options": {
+      "A": "Port scanner",
+      "B": "Vulnerability scanning",
+      "C": "CT-scan",
+      "D": "Network scanning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Obstacles to protect from hackers attacks ___",
+    "options": {
+      "A": "Wide spread use of networking and internet connectivity.",
+      "B": "Greater number and availability of hacking tools",
+      "C": "A and B",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Ethical hacker must abide rule set by ___",
+    "options": {
+      "A": "Certified Ethical Hacker (CEH)",
+      "B": "E-Commerce Consultants (EC-Council)",
+      "C": "Certified Information System (CIS)",
+      "D": "Computer Security Certification (CSC)"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What are the desired skill set require for Ethical Hacker?",
+    "options": {
+      "A": "Analytical skills",
+      "B": "Problem-solving skills",
+      "C": "Communication Skills",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What type of hacker represents the highest risk to your network?",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "Former Employees",
+      "C": "White hat hackers",
+      "D": "Script kiddies."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Hacking for cause is called ___",
+    "options": {
+      "A": "Active hacking",
+      "B": "Hacktivism",
+      "C": "Activism",
+      "D": "Black hat hacking"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Select correct option which differentiate between White hat Hacker and Black Hat Hacker.",
+    "options": {
+      "A": "Tools",
+      "B": "Methodology",
+      "C": "Good and bad intention",
+      "D": "Trick"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is not role of Hacker.",
+    "options": {
+      "A": "Gain Access Illegally",
+      "B": "Gain Fame",
+      "C": "Improve System Security",
+      "D": "Use system vulnerabilities."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical hacker ____",
+    "options": {
+      "A": "Works with high professional morals and principles.",
+      "B": "Posses low moral low principles.",
+      "C": "Higl principles, low morals",
+      "D": "Low professionals, low morals"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "one of the common motive being hacking is ___.",
+    "options": {
+      "A": "Revenge",
+      "B": "Helping nature",
+      "C": "Ignore insult",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Ethical hacking related carriers may be _____",
+    "options": {
+      "A": "Back-end developer",
+      "B": "Computer networking specialist",
+      "C": "A and B",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Installing/ enabling a network analyzer on a computer network and capturing every packet that travels across it.",
+    "options": {
+      "A": "Network related attacks",
+      "B": "Application attack",
+      "C": "Operating system attack",
+      "D": "Non-technical attack"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ are those individuals who are appointed to maintain and handles IT security in any firm or organization.",
+    "options": {
+      "A": "IT Security Engineer",
+      "B": "Black hat hackers",
+      "C": "Red hat hackers",
+      "D": "Blue hat hackers"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ attack can lead to complete server lockup or crash.",
+    "options": {
+      "A": "Attachment overloading",
+      "B": "Autoresponder",
+      "C": "Connections",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Banner grabbing is done by using ___.",
+    "options": {
+      "A": "Plain old telnet",
+      "B": "Netcat",
+      "C": "A and B",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is not a caveat for using network analyzer.",
+    "options": {
+      "A": "Hun on network",
+      "B": "To capture all traffic",
+      "C": "Monitor port on switch",
+      "D": "None"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following tool is used for network testing and port scanning.",
+    "options": {
+      "A": "Netcat",
+      "B": "Superscan",
+      "C": "Netscan",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ is a program that acts as an interface between software & hardware.",
+    "options": {
+      "A": "Service",
+      "B": "Operating System",
+      "C": "Network",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "for minimizing Database security risk backup should be",
+    "options": {
+      "A": "Encrypted",
+      "B": "Decrypted",
+      "C": "Redundant",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "which of the following is not Hacker attacks against messaging system includes ___",
+    "options": {
+      "A": "Transmitting malware",
+      "B": "Crashing servers",
+      "C": "Obtaining remote control of workstation",
+      "D": "None"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ can create DoS condition by filling either users individual disk space quota on email server.",
+    "options": {
+      "A": "Connection",
+      "B": "Autoresponder",
+      "C": "Attachment overloading",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Crashing server, obtaining remote control of workstation etc. are the hacker attack against",
+    "options": {
+      "A": "Messaging system",
+      "B": "Web Application",
+      "C": "A and B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In ____ the goal is for the software to use what it has learned in one area to solve problems in other areas.",
+    "options": {
+      "A": "Deep Learning",
+      "B": "Machine Learning",
+      "C": "Neural Network",
+      "D": "Artificial Intelligence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ is defined as symbols that represent properties of objects events and their environment.",
+    "options": {
+      "A": "Data",
+      "B": "Information",
+      "C": "Knowledge",
+      "D": "Intelligence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In ___ system has a single node as well as data is stored and analyzed in the cloud application is cloud based.",
+    "options": {
+      "A": "IOT Level 1",
+      "B": "IOT Level 2",
+      "C": "IOT Level 3",
+      "D": "IOT Level 4"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The most common example of embedded operating system include ___",
+    "options": {
+      "A": "Linux",
+      "B": "Palm OS",
+      "C": "iOS- Subset of Mac OS X",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "IDE stands for ___",
+    "options": {
+      "A": "In Deep Environment",
+      "B": "Integrated Development Environment",
+      "C": "Internal Deep Escape",
+      "D": "IDE"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "An IOT device may consist of several interfaces for connections to other devices, both wired and wireless which includes ___",
+    "options": {
+      "A": "I/O interfaces for sensors",
+      "B": "Interfaces for Internet connectivity",
+      "C": "Memory and storage interfaces and audio/video interfaces.",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Brokers in MQTT ___",
+    "options": {
+      "A": "Connects publisher and subscribers",
+      "B": "Classify the sensor data into topics",
+      "C": "Both a and b",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "EMCI stands for ___",
+    "options": {
+      "A": "Enlarged Model of Computer Investigation",
+      "B": "Extended Model of CyberCrime Investigation",
+      "C": "Extended Media of Computer Indication"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Application of temperature sensors are___",
+    "options": {
+      "A": "Air-conditioners,refrigerators",
+      "B": "Manufacturing processes",
+      "C": "Agriculture and health industry",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "REST is acronym for ___",
+    "options": {
+      "A": "Regional State Transfer",
+      "B": "Representational Sensed Data Transfer",
+      "C": "Representational State Transfer",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___ is a connectionless protocol.",
+    "options": {
+      "A": "UDP",
+      "B": "TCP",
+      "C": "HTTP",
+      "D": "CoAP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Resources used by hackers may be ____",
+    "options": {
+      "A": "Open wireless network",
+      "B": "Internet Proxy severs",
+      "C": "Borrowed or stolen remote desktops",
+      "D": "All"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ who helps in finding bugs and vulnerabilities in a system and donts intent to crack a system.",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "Red hat hacker",
+      "C": "Grey hat hacker",
+      "D": "White hat hacker"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "WEP stands for____",
+    "options": {
+      "A": "Wired Equivalent privacy",
+      "B": "Wi-fi Equivalent privacy",
+      "C": "Wired equal privacy",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which command-Line option is used for ping scan in Nmap tool",
+    "options": {
+      "A": "sP",
+      "B": "Ps",
+      "C": "Sn",
+      "D": "Ns"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "While performing digital investigation, in which media an examination should never be performed?",
+    "options": {
+      "A": "Wireless",
+      "B": "Optic",
+      "C": "Magnetic",
+      "D": "Original"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Hackers useful in finding bugs and vulnerabilities in a system and don’t intend to crime",
+    "options": {
+      "A": "Black hat hackers",
+      "B": "White hat hackers",
+      "C": "Blue hat hackers",
+      "D": "Gray hat hackers"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_______ layer determines how the packets are coded and signaled by the hardware device over the medium to which the host is attached.",
+    "options": {
+      "A": "Link layer",
+      "B": "Network layer",
+      "C": "Transport layer",
+      "D": "Application layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "How many phases are extra in ADFM as comparing with RMDFR",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "8"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The Robots that have efficient processors, multiple sensors and huge memory are called _____",
+    "options": {
+      "A": "Intelligent Robots",
+      "B": "Industrial Robots",
+      "C": "Military Robots",
+      "D": "Domestic Robots"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is digital forensic science?",
+    "options": {
+      "A": "Recovery and investigation of material found in digital devices",
+      "B": "Things are connected to internet",
+      "C": "Put intelligence to machine",
+      "D": "Search the data from internet"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "HTTP port number is ______",
+    "options": {
+      "A": "80",
+      "B": "22",
+      "C": "64",
+      "D": "32"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ is an object responsible for data distribution",
+    "options": {
+      "A": "Publisher",
+      "B": "Subscriber",
+      "C": "Both a and b",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The data transmission can be done through wireless media such as____",
+    "options": {
+      "A": "Bluetooth, zigbee",
+      "B": "Wifi, GPRS",
+      "C": "EDGE",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ sensors include thermocouple , thermistors , resistor temperature detectors (RTDs) and integrated circuits (ICs)",
+    "options": {
+      "A": "Temperature",
+      "B": "Humidity",
+      "C": "Motion",
+      "D": "Gas"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A ______ comprises of distributed devices with sensors which are used to monitor the environmental and physical conditions",
+    "options": {
+      "A": "Wireless Sensor Network",
+      "B": "Physical Network",
+      "C": "Intranet",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The _____ block handles the communication for the IOT System.",
+    "options": {
+      "A": "Device",
+      "B": "Communication",
+      "C": "Service",
+      "D": "Management"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical hacking need to be planned____",
+    "options": {
+      "A": "After 1 year of installation of system",
+      "B": "During failure",
+      "C": "After failure",
+      "D": "In advance"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Kernal statistics are moving back and forth between cache and main memory, which make them _____",
+    "options": {
+      "A": "Non-volatile",
+      "B": "Static information",
+      "C": "Highly volatile",
+      "D": "Legal information"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Who is the father of Computer Forensics , came into limelight during this period?",
+    "options": {
+      "A": "John Macarthy",
+      "B": "Micheal Anderson",
+      "C": "Allen Turing",
+      "D": "Mary Shelley"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The compound components built from core components of AI is are ___",
+    "options": {
+      "A": "Knowledge",
+      "B": "Reasoning",
+      "C": "Search",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What to do in following case “ if DB holds sensitive information”",
+    "options": {
+      "A": "Avoid usage of shared web server",
+      "B": "Avoid usage of unshared web server",
+      "C": "Avoid usage of private web server",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of following factors can create weaknesses in messaging system",
+    "options": {
+      "A": "Rarely integrated security in software development",
+      "B": "Messaging protocol without security",
+      "C": "A & B",
+      "D": "None"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "______ standards provide low-cost and low-speed communication for power constrained devices.",
+    "options": {
+      "A": "802.3",
+      "B": "802.11",
+      "C": "802.15.4",
+      "D": "802.16"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "IOT devices may support a number of _____ protocols and can communicate with other devices and also with the infrastructure.",
+    "options": {
+      "A": "Internet",
+      "B": "Interoperable communication",
+      "C": "Intra system",
+      "D": "Intranet"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The Y dimension of AI philosophy in 3D representation consists of _____",
+    "options": {
+      "A": "Logic",
+      "B": "Reasoning",
+      "C": "Language",
+      "D": "All of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ is a communication model in which the client sends requests to the server and the server responds to the requests.",
+    "options": {
+      "A": "Request-response",
+      "B": "Publish-subscribe",
+      "C": "Push-pull",
+      "D": "Exclusive pair"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Most of processors designed by ARM are",
+    "options": {
+      "A": "16 bit",
+      "B": "32 bit",
+      "C": "64 bit",
+      "D": "8 bit"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ is a message that contains relevant meaning , implication or input for decision and/or action",
+    "options": {
+      "A": "Data",
+      "B": "Information",
+      "C": "Knowledge",
+      "D": "Intelligence"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______ will not be the type of scanning used in Ethical Hacking.",
+    "options": {
+      "A": "Port Scanning",
+      "B": "Network Scanning",
+      "C": "CT-scan",
+      "D": "Vulnerability scanning"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In digital forensic field , _____ are the set of moral principles that regulate the use of computers.",
+    "options": {
+      "A": "Compliance with the law",
+      "B": "Handling the digital evidences carefully",
+      "C": "Honesty towards investigation",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "An Ethical hacker is a security professional who applies their hacking skills for _____ purposes on behalf of the owners of information systems",
+    "options": {
+      "A": "Destructive",
+      "B": "Defensive",
+      "C": "Attacking",
+      "D": "Analyzing"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ can create man-in-middle attacks by maliciously using a tool such as the WIFI pineapple",
+    "options": {
+      "A": "Testers",
+      "B": "Hackers",
+      "C": "Programmer",
+      "D": "Developers"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ is the kind of evidence spoken by the spectator under the oath.",
+    "options": {
+      "A": "Substantial Evidence",
+      "B": "Testimonial Evidence",
+      "C": "Explainable Evidence",
+      "D": "Illustrative Evidence"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ only focus on current scenarios and react on it as per possible best action",
+    "options": {
+      "A": "Reactive Machines",
+      "B": "Limited Memory",
+      "C": "Theory of Mind",
+      "D": "Self-Awareness"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ARP means _____",
+    "options": {
+      "A": "Address resolution protocol",
+      "B": "Address requesting protocol",
+      "C": "Another resolution protocol",
+      "D": "Address requesting promotion"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following types of variables is categorical?",
+    "options": {
+      "A": "Age",
+      "B": "Weight",
+      "C": "Gender",
+      "D": "Income"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Write the correct sequence steps of procedure to establish the chain of custody?",
+    "options": {
+      "A": "Sequence of steps 1,2,3,4",
+      "B": "Sequence of steps 1,3,4,2",
+      "C": "Sequence of steps 2,3,4,1",
+      "D": "Sequence of steps 3,4,2,1"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the operation in the figure shown?",
+    "options": {
+      "A": "Finding MAC Address",
+      "B": "Scanning local airwaves",
+      "C": "Setting IP Address",
+      "D": "Setting server address"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The general ethical norms for investigator is _____",
+    "options": {
+      "A": "To contribute to society and human being",
+      "B": "Uphold any relevant evidence",
+      "C": "Declare any confidential matter",
+      "D": "Distort or falsify education"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Smart contracts, dApps, UI and chain code can be found on _____ layer of blockchain architecture?",
+    "options": {
+      "A": "Execution",
+      "B": "Semantic",
+      "C": "Consensus",
+      "D": "Application"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Layer of blockchain deals in validation of the transactions done in the blockchain network and also validating the blocks being created in the network?",
+    "options": {
+      "A": "Application",
+      "B": "Semantic",
+      "C": "Propagation",
+      "D": "Execution"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Attackers can use _____ running on your network to make their systems appear as your systems",
+    "options": {
+      "A": "Sniffdet",
+      "B": "PromiscDetect",
+      "C": "ARP(Address Resolution Protocol)",
+      "D": "FTP(File Transfer Protocol)"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ is used for network analysis.",
+    "options": {
+      "A": "WildPacketsEtherPeek",
+      "B": "NetCat",
+      "C": "Netscan",
+      "D": "Nmap"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The DNS(Domain Name System) port belongs to ____",
+    "options": {
+      "A": "FTP",
+      "B": "TCP",
+      "C": "WTP",
+      "D": "UDP"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Where is the Blockchain's central server?",
+    "options": {
+      "A": "Where the blockchain is created",
+      "B": "At First node",
+      "C": "There is no central server, it is distributed",
+      "D": "Located with owner of server"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "This symbol signifies:",
+    "options": {
+      "A": "White hat hackers, a hacker who gains access to systems with a view to fix the identified weaknesses",
+      "B": "Gray hat hacker, a hacker who is in between ethical and black hat hackers. He/she breaks into computer systems without authority",
+      "C": "Hacktivists, a hacker who use hacking to send social, religious, political,etc messages.",
+      "D": ""
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The skilled criminal experts who write some of the hacking tools, including the scripts and other programs that the script kiddies and security professionals use are known as____",
+    "options": {
+      "A": "Hacktivists",
+      "B": "Criminal Hackers",
+      "C": "Script Kiddies",
+      "D": "Security Professionals"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following chart types is best suited for showing proportions or percentages?",
+    "options": {
+      "A": "Line chart",
+      "B": "Scatter chart",
+      "C": "Pie chart",
+      "D": "Histogram"
+    },
+    "correct_option": "C"
+  }
+]

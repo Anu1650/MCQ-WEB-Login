@@ -1,0 +1,386 @@
+[
+  {
+    "question": "Ethical Hacking is also known as",
+    "options": {
+      "A": "Black Hat Hacking",
+      "B": "White Hat Hacking",
+      "C": "Encryption",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Tool(s) used by ethical hacker",
+    "options": {
+      "A": "Scanner",
+      "B": "Decoder",
+      "C": "Proxy",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Ethical hacking helps identify",
+    "options": {
+      "A": "Strengths",
+      "B": "Weakness",
+      "C": "A & B",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical hacking will allow to measure all the massive security breaches.",
+    "options": {
+      "A": "Remove",
+      "B": "Measure",
+      "C": "Reject",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Sequential step hackers use are:",
+    "options": {
+      "A": "Maintaining Access",
+      "B": "Reconnaissance",
+      "C": "Scanning",
+      "D": "Gaining Access"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is the art of exploiting the human elements to gain access to the authorized user.",
+    "options": {
+      "A": "Social Engineering",
+      "B": "IT Engineering",
+      "C": "Ethical Hacking",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A hacker who works for ethical purposes is called a",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "White hat hacker",
+      "C": "Grey hat hacker",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The term cracker refers to",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "White hat hacker",
+      "C": "Grey hat hacker",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Who described a dissertation on fundamentals of hacker’s attitude?",
+    "options": {
+      "A": "G. Palma",
+      "B": "Raymond",
+      "C": "Either",
+      "D": "Jhon Browman"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer Hackers have been in existence for more than a",
+    "options": {
+      "A": "Decade",
+      "B": "Year",
+      "C": "Century",
+      "D": "Era"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Hackers do hack for?",
+    "options": {
+      "A": "Fame",
+      "B": "Profit",
+      "C": "Revenge",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The intent of ethical hacker is to discover vulnerabilities from a(n) _____ point of view to better secure system.",
+    "options": {
+      "A": "Victims",
+      "B": "Attackers",
+      "C": "Both A & B",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Security audits are usually based on",
+    "options": {
+      "A": "Entries",
+      "B": "Checklists",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical hacking consists of",
+    "options": {
+      "A": "Penetration testing",
+      "B": "Intrusion testing",
+      "C": "Red teaming",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_____ is a person who finds and exploits the weakness in computer systems.",
+    "options": {
+      "A": "Victim",
+      "B": "Hacker",
+      "C": "Developer",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A black hat hacker is the one who",
+    "options": {
+      "A": "Fixes identified weaknesses",
+      "B": "Steals the data",
+      "C": "Identifies the weakness and leaves message to owner",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A grey hat hacker is the one who",
+    "options": {
+      "A": "Fixes identified weaknesses",
+      "B": "Steals the data",
+      "C": "Identifies the weakness and leaves message to owner",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Keeping information secured can protect an organization's image and save a lot of money.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Information is one of the most valuable assets of an organization.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A person stealing something is called?",
+    "options": {
+      "A": "Police",
+      "B": "Forensics",
+      "C": "Thief",
+      "D": "Hacker"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What can create a false feeling of safety?",
+    "options": {
+      "A": "Firewall",
+      "B": "Encryption",
+      "C": "VNPs",
+      "D": "All the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which type of attack involves manipulating people and users?",
+    "options": {
+      "A": "Nontechnical attacks",
+      "B": "Network infrastructure attack",
+      "C": "Operating system attack",
+      "D": "Application and other specialized attack"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Connecting into network through a rogue modem behind a firewall is an example of?",
+    "options": {
+      "A": "Nontechnical attacks",
+      "B": "Network infrastructure attack",
+      "C": "Operating system attack",
+      "D": "Application and other specialized attack"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which type of attack comprises a large portion of hacker attacks?",
+    "options": {
+      "A": "Nontechnical attacks",
+      "B": "Network infrastructure attack",
+      "C": "Operating system attack",
+      "D": "Application and other specialized attack"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What should be done before the ethical hacking process?",
+    "options": {
+      "A": "Data gathering",
+      "B": "Attacking",
+      "C": "Planning",
+      "D": "Research"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which permission is necessary before ethical hacking?",
+    "options": {
+      "A": "Written permission",
+      "B": "Decision maker permission",
+      "C": "Privacy permission",
+      "D": "Risk permission"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which tool is used to crack the password?",
+    "options": {
+      "A": "Nmap",
+      "B": "LC4",
+      "C": "ToneLOC",
+      "D": "Nessus"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which tool is used for depth analysis of a web application?",
+    "options": {
+      "A": "Whisker",
+      "B": "Super scan",
+      "C": "Nikto",
+      "D": "Kismet"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is PGP (pretty good privacy)?",
+    "options": {
+      "A": "WebInspect",
+      "B": "QualyGuard",
+      "C": "PGP (pretty good privacy)",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Malicious attackers often think like?",
+    "options": {
+      "A": "Thieves",
+      "B": "Kidnapper",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which hacker tries to distribute political or social messages through their work?",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "Hactivist",
+      "C": "Script kiddies",
+      "D": "White hat hacker"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Who are part of organized crime on the internet?",
+    "options": {
+      "A": "Criminal",
+      "B": "Antinationalist",
+      "C": "Hacker for hire",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which magazines release the latest hacking methods?",
+    "options": {
+      "A": "2600",
+      "B": "Hackin9",
+      "C": "PHRACK",
+      "D": "None of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Performing shoulder surfing to check others’ passwords is?",
+    "options": {
+      "A": "a good",
+      "B": "not so good",
+      "C": "very good social engineering practice",
+      "D": "a bad"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which has evolved into one of the most popular automated tools for unethical hacking?",
+    "options": {
+      "A": "Automated apps",
+      "B": "Database software",
+      "C": "Malware",
+      "D": "Worms"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Leaking your company data to the outside network without prior permission is a crime.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A penetration tester must identify and keep in mind the ___ of a firm.",
+    "options": {
+      "A": "privacy and security",
+      "B": "rules and regulations",
+      "C": "hacking techniques",
+      "D": "ethics to talk to seniors"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the term for leaking sensitive information?",
+    "options": {
+      "A": "stealing",
+      "B": "disclosure",
+      "C": "deleting",
+      "D": "hacking"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which point is not mandatory before penetration testing?",
+    "options": {
+      "A": "Know the nature of the organization",
+      "B": "Characteristics of work done in the firm",
+      "C": "System and network",
+      "D": "Type of broadband company used by the firm"
+    },
+    "correct_option": "D"
+  }
+]

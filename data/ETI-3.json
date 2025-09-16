@@ -1,0 +1,426 @@
+[
+  {
+    "question": "Digital forensics is all of them except:",
+    "options": {
+      "A": "Extraction of computer data.",
+      "B": "Preservation of computer data.",
+      "C": "Interpretation of computer data.",
+      "D": "Manipulation of computer data."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "IDIP stands for",
+    "options": {
+      "A": "Integrated Digital Investigation Process.",
+      "B": "Integrated Data Investigator Process.",
+      "C": "Integrated Digital Investigator Process.",
+      "D": "Independent Digital Investigator Process."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Who proposed Road Map for Digital Forensic Research (RMDFR)?",
+    "options": {
+      "A": "G. Gunsh.",
+      "B": "S. Ciardhuain",
+      "C": "J. Korn.",
+      "D": "G. Palmar"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Investigator should satisfy following points:",
+    "options": {
+      "A": "Contribute to society and human being.",
+      "B": "Avoid harm to others.",
+      "C": "Honest and trustworthy.",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In the past, the method for expressing an opinion has been to frame a ____ question based on available factual evidence.",
+    "options": {
+      "A": "Hypothetical",
+      "B": "Nested",
+      "C": "Challenging",
+      "D": "Contradictory"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "More subtle because you are not aware that you are running these macros (the document opens and the application automatically runs); spread via email",
+    "options": {
+      "A": "The purpose of copyright",
+      "B": "Danger of macro viruses",
+      "C": "Derivative works",
+      "D": "Computer-specific crime"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "There are three c's in computer forensics. Which is one of the three?",
+    "options": {
+      "A": "Control",
+      "B": "Chance",
+      "C": "Chains",
+      "D": "Core"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "When Federal Bureau Investigation program was created?",
+    "options": {
+      "A": "1979",
+      "B": "1984",
+      "C": "1995",
+      "D": "1989"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "When the field of PC forensics began?",
+    "options": {
+      "A": "1960's",
+      "B": "1970's",
+      "C": "1980's",
+      "D": "1990's"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is Digital Forensic?",
+    "options": {
+      "A": "Process of using scientific knowledge in analysis and presentation of evidence in court",
+      "B": "The application of computer science and investigative procedures for a legal purpose involving the analysis of digital evidence after proper search authority, chain of custody, validation with mathematics, use of validated tools, repeatability, reporting, and possible expert presentation",
+      "C": "Process where we develop and test hypotheses that answer questions about digital events",
+      "D": "Use of science or technology in the investigation and establishment of the facts or evidence in a court of law"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital Forensics entails _____.",
+    "options": {
+      "A": "Accessing the system's directories viewing mode and navigating through the various systems files and folders",
+      "B": "Undeleting and recovering lost files",
+      "C": "Identifying and solving computer crimes",
+      "D": "The identification, preservation, recovery, restoration and presentation of digital evidence from systems and devices"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is FALSE?",
+    "options": {
+      "A": "The digital forensic investigator must maintain absolute objectivity",
+      "B": "It is the investigator’s job to determine someone’s guilt or innocence.",
+      "C": "It is the investigator’s responsibility to accurately report the relevant facts of a case.",
+      "D": "The investigator must maintain strict confidentiality, discussing the results of an investigation on only a “need to know”"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the most significant legal issue in computer forensics?",
+    "options": {
+      "A": "Preserving Evidence",
+      "B": "Seizing Evidence",
+      "C": "Admissibility of Evidence",
+      "D": "Discovery of Evidence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______phase includes putting the pieces of a digital puzzle together and developing investigative hypotheses",
+    "options": {
+      "A": "Preservation phase",
+      "B": "Survey phase",
+      "C": "Documentation phase",
+      "D": "Reconstruction phase",
+      "E": "Presentation phase"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In _______phase investigator transfers the relevant data from a venue out of physical or administrative control of the investigator to a controlled location",
+    "options": {
+      "A": "Preservation phase",
+      "B": "Survey phase",
+      "C": "Documentation phase",
+      "D": "Reconstruction phase",
+      "E": "Presentation phase"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer forensics do not involve_____activity.",
+    "options": {
+      "A": "Preservation of computer data.",
+      "B": "Extraction of computer data.",
+      "C": "Manipulation of computer data.",
+      "D": "Interpretation of computer data."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A set of instruction compiled into a program that perform a particular task is known as:",
+    "options": {
+      "A": "Hardware.",
+      "B": "CPU",
+      "C": "Motherboard",
+      "D": "Software"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of following is not a rule of digital forensics?",
+    "options": {
+      "A": "An examination should be performed on the original data",
+      "B": "A copy is made onto forensically sterile media. New media should always be used if available.",
+      "C": "The copy of the evidence must be an exact, bit-by-bit copy",
+      "D": "The examination must be conducted in such a way as to prevent any modification of the evidence."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "To collect and analyze the digital evidence that was obtained from the physical investigation phase, is the goal of which phase?",
+    "options": {
+      "A": "Physical crime investigation",
+      "B": "Digital crime investigation.",
+      "C": "Review phase.",
+      "D": "Deployment phase."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "To provide mechanism to an incident to be detected and confirmed is purpose of which phase?",
+    "options": {
+      "A": "Physical crime investigation",
+      "B": "Digital crime investigation.",
+      "C": "Review phase.",
+      "D": "Deployment phase."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which phase entails a review of the whole investigation and identifies area of improvement?",
+    "options": {
+      "A": "Physical crime investigation",
+      "B": "Digital crime investigation.",
+      "C": "Review phase.",
+      "D": "Deployment phase"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____________is known as father of computer forensic.",
+    "options": {
+      "A": "G. Palmar",
+      "B": "J. Korn",
+      "C": "Michael Anderson",
+      "D": "S. Ciardhuain."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___________is well established science where various contribution have been made",
+    "options": {
+      "A": "Forensic",
+      "B": "Crime",
+      "C": "Cyber Crime",
+      "D": "Evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Who proposed End to End Digital Investigation Process (EEDIP)?",
+    "options": {
+      "A": "G. Palmar",
+      "B": "Stephenson",
+      "C": "Michael Anderson",
+      "D": "S. Ciardhuain"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which model of Investigation proposed by Carrier and Safford?",
+    "options": {
+      "A": "Extended Model of Cybercrime Investigation (EMCI)",
+      "B": "Integrated Digital Investigation Process(IDIP)",
+      "C": "Road Map for Digital Forensic Research (RMDFR)",
+      "D": "Abstract Digital Forensic Model (ADFM)"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not a property of computer evidence?",
+    "options": {
+      "A": "Authentic and Accurate.",
+      "B": "Complete and Convincing.",
+      "C": "Duplicated and Preserved.",
+      "D": "Conform and Human Readable."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______can makes or breaks investigation.",
+    "options": {
+      "A": "Crime",
+      "B": "Security",
+      "C": "Digital Forensic",
+      "D": "Evidence"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "__________ is software that blocks unauthorized users from connecting to your computer.",
+    "options": {
+      "A": "Firewall",
+      "B": "Quick launch",
+      "C": "OneLogin",
+      "D": "Centrify"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of following are general Ethical norms for Investigator?",
+    "options": {
+      "A": "To contribute to society and human being.",
+      "B": "To avoid harm to others.",
+      "C": "To be honest and trustworthy.",
+      "D": "All of above",
+      "E": "None of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of following are Unethical norms for Investigator?",
+    "options": {
+      "A": "Uphold any relevant evidence.",
+      "B": "Declare any confidential matters or knowledge.",
+      "C": "Distort or falsify education, training, credentials.",
+      "D": "All of above",
+      "E": "None of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of following is not general ethical norm for Investigator?",
+    "options": {
+      "A": "To contribute to society and human being.",
+      "B": "Uphold any relevant Evidence.",
+      "C": "To be honest and trustworthy.",
+      "D": "To honor confidentially."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of following is a not unethical norm for Digital Forensics Investigation?",
+    "options": {
+      "A": "Uphold any relevant evidence.",
+      "B": "Declare any confidential matters or knowledge.",
+      "C": "Distort or falsify education, training, credentials.",
+      "D": "To respect the privacy of others."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is called as the process of creation a duplicate of digital media for purpose of examining it?",
+    "options": {
+      "A": "Acquisition",
+      "B": "Steganography",
+      "C": "Live analysis",
+      "D": "Hashing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which term refers for modifying a computer in a way which was not originally intended to view Information?",
+    "options": {
+      "A": "Metadata",
+      "B": "Live analysis",
+      "C": "Hacking",
+      "D": "Bit Copy"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The ability to recover and read deleted or damaged files from a criminal’s computer is an example of a law enforcement specialty called?",
+    "options": {
+      "A": "Robotics",
+      "B": "Simulation",
+      "C": "Computer Forensics",
+      "D": "Animation"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the important parts of the mobile device which used in Digital forensic?",
+    "options": {
+      "A": "SIM",
+      "B": "RAM",
+      "C": "ROM",
+      "D": "EMMC chip"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Using what, data hiding in encrypted images be carried out in digital forensics?",
+    "options": {
+      "A": "Acquisition",
+      "B": "Steganography",
+      "C": "Live analysis",
+      "D": "Hashing"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of this is not a computer crime?",
+    "options": {
+      "A": "e-mail harassment",
+      "B": "Falsification of data",
+      "C": "Sabotage",
+      "D": "Identification of data"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which file is used to store the user entered password?",
+    "options": {
+      "A": ".exe",
+      "B": ".txt",
+      "C": ".iso",
+      "D": ".sam"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "__________is the process of recording as much data as possible to create reports and analysis on user input.",
+    "options": {
+      "A": "Data mining",
+      "B": "Data carving",
+      "C": "Meta data",
+      "D": "Data Spoofing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "________searches through raw data on a hard drive without using a file system.",
+    "options": {
+      "A": "Data mining",
+      "B": "Data carving",
+      "C": "Meta data",
+      "D": "Data Spoofing"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is first step to Handle Retrieving Data from an Encrypted Hard Drive?",
+    "options": {
+      "A": "Formatting disk",
+      "B": "Storing data",
+      "C": "Finding configuration files",
+      "D": "Deleting files"
+    },
+    "correct_option": "C"
+  }
+]

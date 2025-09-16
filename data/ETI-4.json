@@ -1,0 +1,428 @@
+[
+  {
+    "question": "A valid definition of digital evidence is:",
+    "options": {
+      "A": "Data stored or transmitted using a computer",
+      "B": "Information of probative value",
+      "C": "Digital data of probative value",
+      "D": "Any digital evidence on a computer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the three general categories of computer systems that can contain digital evidence?",
+    "options": {
+      "A": "Desktop, laptop, server",
+      "B": "Personal computer, Internet, mobile telephone",
+      "C": "Hardware, software, networks",
+      "D": "Open computer systems, communication systems, and embedded systems"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In terms of digital evidence, a hard drive is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In terms of digital evidence, a mobile telephone is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In terms of digital evidence, a Smart Card is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In terms of digital evidence, the Internet is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computers can be involved in which of the following types of crime?",
+    "options": {
+      "A": "Homicide and sexual assault",
+      "B": "Computer intrusions and intellectual property theft",
+      "C": "Civil disputes",
+      "D": "All the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "A logon record tells us that, at a specific time:",
+    "options": {
+      "A": "An unknown person logged into the system using the account",
+      "B": "The owner of a specific account logged into the system",
+      "C": "The account was used to log into the system",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Cyber trails are advantageous because:",
+    "options": {
+      "A": "They are not connected to the physical world.",
+      "B": "Nobody can be harmed by crime on the Internet.",
+      "C": "They are easy to follow.",
+      "D": "Offenders who are unaware of them leave behind more clues than they otherwise would have."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Private networks can be a richer source of evidence than the Internet because:",
+    "options": {
+      "A": "They retain data for longer periods of time.",
+      "B": "Owners of private networks are more cooperative with law enforcement.",
+      "C": "Private networks contain a higher concentration of digital evidence.",
+      "D": "All the above."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is NOT a significant drawback to closing each investigation quickly due to caseload and budget constraints?",
+    "options": {
+      "A": "Each unreported incident robs attorneys and law enforcement personnel of an opportunity to learn about the basics of computer-related crime.",
+      "B": "Responsibility for incident resolution frequently does not reside with the security professional, but with management.",
+      "C": "This approach results in under-reporting of criminal activity, deflating statistics that are used to allocate corporate and government spending on combating computer-related crime.",
+      "D": "Computer security professionals develop loose evidence processing habits that can make it more difficult for law enforcement personnel and attorneys to prosecute an offender. None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The criminological principle which states that, when anyone, or anything, enters a crime scene he/she takes something of the scene with him/her, and leaves something of himself/herself behind, is:",
+    "options": {
+      "A": "Locard’s Exchange Principle",
+      "B": "Differential Association Theory",
+      "C": "Beccaria’s Social Contract",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The author of a series of threatening e-mails consistently uses “im” instead of “I’m.” This is an example of:",
+    "options": {
+      "A": "An individual characteristic",
+      "B": "An incidental characteristic",
+      "C": "A class characteristic",
+      "D": "An indeterminate characteristic"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Personal computers and networks are often a valuable source of evidence. Those involved with should be comfortable with this technology.",
+    "options": {
+      "A": "Criminal investigation",
+      "B": "Prosecution",
+      "C": "Defense work",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "An argument for including computer forensic training computer security specialists is:",
+    "options": {
+      "A": "It provides an additional credential.",
+      "B": "It provides them with the tools to conduct their own investigations.",
+      "C": "It teaches them when it is time to call in law enforcement.",
+      "D": "None of the above."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The digital evidence are used to establish a credible link between",
+    "options": {
+      "A": "Attacker and victim and the crime scene",
+      "B": "Attacker and the crime scene",
+      "C": "Victim and the crime scene",
+      "D": "Attacker and Information"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Digital evidences must follow the requirements of the",
+    "options": {
+      "A": "Ideal Evidence rule",
+      "B": "Best Evidence rule",
+      "C": "Exchange rule",
+      "D": "All the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "From the two given statements 1 and 2, select the correct option from a-d.\n a. Original media can be used to carry out digital investigation process.\n b. By default, every part of the victim’s computer is considered as unreliable.",
+    "options": {
+      "A": "a and b both are true",
+      "B": "a is true and b is false",
+      "C": "a and b both are false",
+      "D": "a is false and b is true"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The evidences or proof can be obtained from the electronic source is called the",
+    "options": {
+      "A": "digital evidence",
+      "B": "demonstrative evidence",
+      "C": "Explainable evidence",
+      "D": "substantial evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is not a type of volatile evidence?",
+    "options": {
+      "A": "Routing tables",
+      "B": "Main memory",
+      "C": "Log files",
+      "D": "Cached data"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The evidence must be usable in the court which is called as",
+    "options": {
+      "A": "Admissible",
+      "B": "Authentic",
+      "C": "Complete",
+      "D": "Reliable"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Photographs, videos, sound recordings, X-rays, maps drawing, graphs, charts is a type of",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Electronic evidence",
+      "C": "Documented evidence",
+      "D": "Explainable evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Email, hard drives are examples of",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Electronic evidence",
+      "C": "Documented evidence",
+      "D": "Explainable evidence"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Blood, fingerprints, DNA these are examples of",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Electronic evidence",
+      "C": "Documented evidence",
+      "D": "Substantial evidence"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "When an incident takes place, a criminal will leave a hint evidence at the scene and remove a hint from the scene which is called as",
+    "options": {
+      "A": "Locard’s Exchange principle",
+      "B": "Anderson’s Exchange principle",
+      "C": "Charles’s Anthony principle",
+      "D": "Kevin Ashton principle"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which is not procedure to establish a chain of custody?",
+    "options": {
+      "A": "Save the original materials.",
+      "B": "Take photos of physical evidence.",
+      "C": "Don’t take screenshots of digital evidence content.",
+      "D": "Document date, time, and any other information of receipt."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which is not related with digital evidence?",
+    "options": {
+      "A": "Work with the original evidence to develop procedures.",
+      "B": "Use clean collecting media.",
+      "C": "Document any extra scope.",
+      "D": "Consider safety of personnel at the scene."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which is example of non-volatile memory.",
+    "options": {
+      "A": "Flash memory",
+      "B": "Registers and Cache",
+      "C": "Process table",
+      "D": "Arp cache"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is known as testimonial.",
+    "options": {
+      "A": "Oath affidavit",
+      "B": "DNA samples",
+      "C": "Fingerprint",
+      "D": "Dried blood"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The process of ensuring that providing or obtaining the data that you have collected is similar to the data provided or presented in a court is known as",
+    "options": {
+      "A": "Evidence validation",
+      "B": "Relative evidence",
+      "C": "Best evidence",
+      "D": "Illustrative evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "When cases go to trial your forensics examiner plays one of _____ role.",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Types of digital evidence",
+    "options": {
+      "A": "Eyewitness",
+      "B": "Picture and video",
+      "C": "Paperwork",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Rule of evidence is also known as",
+    "options": {
+      "A": "Law of witness",
+      "B": "Law of litigation",
+      "C": "Law of evidence",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Digital evidence is only useful in a court of law.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Attorneys and police are encountering progressively more digital evidence in their work.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Video surveillance can be a form of digital evidence.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "All forensic examinations should be performed on the original digital evidence.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital evidence can be duplicated exactly without any changes to the original data.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computers were involved in the investigations into both World Trade Center attacks.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Digital evidence is always circumstantial.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital evidence alone can be used to build a solid case.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computers can be used by terrorists to detonate bombs.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The aim of a forensic examination is to prove with certainty what occurred.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Even digital investigations that do not result in legal action can benefit from principles of forensic science.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Forensic science is the application of science to investigation and prosecution of crime or to the just resolution of conflict.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  }
+]

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Quizify</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+    padding: 50px 10px;
+  }
+  .container {
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px 30px;
+    width: 650px;
+    max-width: 100%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  /* OTP Section */
+  #otp-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  input[type="number"], input[type="text"], input[type="email"], input[type="password"] {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 160px;
+    transition: all 0.3s ease;
+  }
+  input:focus { border-color: #667eea; outline: none; }
+
+  button {
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  button:hover { opacity: 0.9; transform: translateY(-2px); }
+
+  #send-otp { background-color: #667eea; color: #fff; }
+  #verify-otp { background-color: #764ba2; color: #fff; }
+  #add-user { background-color: #28a745; color: #fff; }
+  #remove-user { background-color: #dc3545; color: #fff; }
+
+  /* Admin actions */
+  #admin-actions { display: none; }
+
+  /* Search box */
+  #search-box {
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  #search-box input {
+    padding: 10px;
+    width: 90%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+
+  /* Add/Remove user section */
+  #add-remove {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+  #add-remove input { flex: 1; min-width: 140px; }
+  #add-remove button { flex: 1; min-width: 140px; }
+
+  /* User table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+  }
+  th {
+    background: #667eea;
+    color: #fff;
+    font-size: 16px;
+  }
+  tr:nth-child(even) { background: #f7f7f7; }
+  tr:hover { background: #e0e0ff; }
+
+  @media (max-width: 700px) {
+    #add-remove { flex-direction: column; }
+    #add-remove input, #add-remove button { width: 100%; }
+    #otp-section { flex-direction: column; }
+    input[type="number"], input[type="text"], input[type="email"] { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Admin Panel<a href="\Homepage">Logout</a></h2>
+  <div id="otp-section">
+    <button id="send-otp">Send OTP</button>
+    <input type="number" id="otp-input" placeholder="Enter OTP">
+    <button id="verify-otp">Verify OTP</button>
+  </div>
+
+  <div id="admin-actions">
+    <div id="search-box">
+      <input type="text" id="search-user" placeholder="Search by ID, Name, or Email">
+    </div>
+
+    <div id="add-remove">
+      <input type="text" id="new-name" placeholder="Name">
+      <input type="email" id="new-email" placeholder="Email">
+      <input type="password" id="new-password" placeholder="Password">
+      <button id="add-user">Add User</button>
+      <input type="number" id="remove-id" placeholder="User ID">
+      <button id="remove-user">Remove User</button>
+    </div>
+
+    <div id="user-list">
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Email</th></tr>
+        </thead>
+        <tbody id="users-table"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+let allUsers = [];
+
+// Send OTP
+document.getElementById("send-otp").onclick = async () => {
+  const res = await fetch("/admin-send-otp", { method: "POST" });
+  const data = await res.json();
+  alert(data.message);
+};
+
+// Verify OTP
+document.getElementById("verify-otp").onclick = async () => {
+  const otp = document.getElementById("otp-input").value;
+  const res = await fetch("/admin-verify-otp", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ otp })
+  });
+  const data = await res.json();
+
+  if (data.error) alert(data.error);
+  else {
+    alert(data.message);
+    document.getElementById("otp-section").style.display = "none";
+    document.getElementById("admin-actions").style.display = "block";
+    allUsers = data.users;
+    renderUsers(allUsers);
+  }
+};
+
+// Render Users
+function renderUsers(users) {
+  const tbody = document.getElementById("users-table");
+  tbody.innerHTML = "";
+  users.forEach(u => {
+    tbody.innerHTML += `<tr><td>${u.id}</td><td>${u.name}</td><td>${u.email}</td></tr>`;
+  });
+}
+
+// Search User
+document.getElementById("search-user").oninput = (e) => {
+  const query = e.target.value.toLowerCase();
+  const filtered = allUsers.filter(u => 
+    u.name.toLowerCase().includes(query) || 
+    u.email.toLowerCase().includes(query) || 
+    u.id.toString() === query
+  );
+  renderUsers(filtered);
+};
+
+// Add User
+document.getElementById("add-user").onclick = async () => {
+  const name = document.getElementById("new-name").value;
+  const email = document.getElementById("new-email").value;
+  const password = document.getElementById("new-password").value;
+
+  const res = await fetch("/admin-add-user", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name, email, password })
+  });
+  const data = await res.json();
+  if (data.error) return alert(data.error);
+  allUsers.push(data.user);
+  renderUsers(allUsers);
+  alert("User added successfully!");
+};
+
+// Remove User
+document.getElementById("remove-user").onclick = async () => {
+  const id = document.getElementById("remove-id").value;
+  const res = await fetch("/admin-remove-user", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id })
+  });
+  const data = await res.json();
+  if (data.error) return alert(data.error);
+  allUsers = allUsers.filter(u => u.id != id);
+  renderUsers(allUsers);
+  alert("User removed successfully!");
+};
+</script>
+</body>
+</html>

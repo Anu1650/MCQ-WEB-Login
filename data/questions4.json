@@ -1,0 +1,4042 @@
+[
+  {
+    "question": "Which of these schools was not among the early leaders in AI research?",
+    "options": {
+      "A": "Dartmouth University",
+      "B": "Harvard University",
+      "C": "Massachusetts Institute of Technology",
+      "D": "Stanford University"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DARPA, the agency that has funded a great deal of American AI research, is part of the Department of:",
+    "options": {
+      "A": "Defense",
+      "B": "Energy",
+      "C": "Education",
+      "D": "Justice"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The conference that launched the AI revolution in 1956 was held at:",
+    "options": {
+      "A": "Dartmouth",
+      "B": "Harvard",
+      "C": "New York",
+      "D": "Stanford"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the term used for describing the judgmental or commonsense part of problem solving?",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What of the following is considered to be a pivotal event in the history of AI?",
+    "options": {
+      "A": "1949, Donald O, The organization of Behavior.",
+      "B": "1950, Computing Machinery and Intelligence.",
+      "C": "1956, Dartmouth University Conference Organized by John McCarthy.",
+      "D": "1961, Computer and Computer Sense."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A certain Professor at Stanford University coined the word 'artificial intelligence' in 1956 at a conference held at Dartmouth College. Can you name the Professor?",
+    "options": {
+      "A": "David Levy",
+      "B": "John McCarthy",
+      "C": "Joseph Weizenbaum",
+      "D": "Hans Berliner"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The field that investigates the mechanics of human intelligence is:",
+    "options": {
+      "A": "History",
+      "B": "Cognitive science",
+      "C": "Psychology",
+      "D": "Sociology"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A.M. Turing developed a technique for determining whether a computer could or could not demonstrate artificial intelligence. Presently, this technique is called:",
+    "options": {
+      "A": "Turing Test",
+      "B": "Algorithm",
+      "C": "Boolean Algebra",
+      "D": "Logarithm"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The first AI programming language was called:",
+    "options": {
+      "A": "BASIC",
+      "B": "FORTRAN",
+      "C": "IPL",
+      "D": "LISP"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is Artificial Intelligence?",
+    "options": {
+      "A": "Putting your intelligence into Computer",
+      "B": "Programming with your own intelligence",
+      "C": "Making a Machine intelligent",
+      "D": "Putting more memory into Computer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Who is a father of AI?",
+    "options": {
+      "A": "Alain Colmerauer",
+      "B": "John McCarthy",
+      "C": "Nicklaus Wirth",
+      "D": "Seymour Papert"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Artificial Intelligence has its expansion in the following application.",
+    "options": {
+      "A": "Planning and Scheduling",
+      "B": "Game Playing",
+      "C": "Robotics",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The characteristics of the computer system capable of thinking, reasoning and learning is known is",
+    "options": {
+      "A": "Machine intelligence",
+      "B": "Human intelligence",
+      "C": "Artificial intelligence",
+      "D": "Virtual intelligence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The first AI programming language was called:",
+    "options": {
+      "A": "BASIC",
+      "B": "FORTRAN",
+      "C": "IPL",
+      "D": "LISP"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The first widely used commercial form of Artificial Intelligence (AI) is being used in many popular products like microwave ovens, automobiles and plug-in circuit boards for desktop PCs. What is name of AI?",
+    "options": {
+      "A": "Boolean logic",
+      "B": "Human logic",
+      "C": "Fuzzy logic",
+      "D": "Functional logic"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is the term used for describing the judgmental or commonsense part of problem solving?",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ is a branch of computer science which deals with helping machines find solutions to complex problems in a more human-like fashion.",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Internet of Things",
+      "C": "Embedded System",
+      "D": "Cyber Security"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In ____ the goal is for the software to use what it has learned in one area to solve problems in other areas.",
+    "options": {
+      "A": "Machine Learning",
+      "B": "Deep Learning",
+      "C": "Neural Networks",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer programs that mimic the way the human brain processes information is called as",
+    "options": {
+      "A": "Machine Learning",
+      "B": "Deep Learning",
+      "C": "Neural Networks",
+      "D": "None of these"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A ____ is a rule of thumb, strategy, trick, simplification, or any other kind of device which drastically limits search for solutions in large problem spaces.",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ do not guarantee optimal/any solutions",
+    "options": {
+      "A": "Heuristic",
+      "B": "Critical",
+      "C": "Value based",
+      "D": "Analytical"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Cognitive science related with _____",
+    "options": {
+      "A": "Act like human",
+      "B": "ELIZA",
+      "C": "Think like human",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ Model should reflect how results were obtained.",
+    "options": {
+      "A": "Design model",
+      "B": "Logic model",
+      "C": "Computational model",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Communication between man and machine is related with ______",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "All of above",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "ELIZA created by _____",
+    "options": {
+      "A": "John McCarthy",
+      "B": "Steve Russell",
+      "C": "Alain Colmerauer",
+      "D": "Joseph Weizenbaum"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The concept derived from ________ level are propositional logic, tautology, predicate calculus, model, temporal logic.",
+    "options": {
+      "A": "Cognition level",
+      "B": "Logic level",
+      "C": "Functional level",
+      "D": "All of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "PROLOG is an AI programming language which solves problems with a form of symbolic logic known as ______.",
+    "options": {
+      "A": "Propositional logic",
+      "B": "Tautology",
+      "C": "Predicate calculus",
+      "D": "Temporal logic"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The ____ level contains constituents at the third level which are knowledge based system, heuristic search, automatic theorem proving, multi-agent system.",
+    "options": {
+      "A": "Cognition level",
+      "B": "Gross level",
+      "C": "Functional level",
+      "D": "All of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "PROLOG, LISP, NLP are the language of ____",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Machine Learning",
+      "C": "Internet of Things",
+      "D": "Deep Learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ is used for AI because it supports the implementation of software that computes with symbols very well.",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "PROLOG",
+      "D": "NLP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Symbols, symbolic expressions and computing with those is at the core of ______",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "PROLOG",
+      "D": "NLP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ that deals with the interaction between computers and humans using the natural language",
+    "options": {
+      "A": "LISP",
+      "B": "ELIZA",
+      "C": "PROLOG",
+      "D": "NLP"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The core components are constituents of AI are derived from",
+    "options": {
+      "A": "Concept of logic",
+      "B": "Cognition",
+      "C": "Computation",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Aristotle’s theory of syllogism and Descartes and Kant’s critic of pure reasoning made knowledge on _____.",
+    "options": {
+      "A": "Logic",
+      "B": "Computation logic",
+      "C": "Cognition logic",
+      "D": "All of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Charles Babbage and Boole who demonstrate the power of _______",
+    "options": {
+      "A": "Logic",
+      "B": "Computation logic",
+      "C": "Cognition logic",
+      "D": "All of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In 1960s, _____ pushed the logical formalism to integrate reasoning with knowledge.",
+    "options": {
+      "A": "Marvin Minsky",
+      "B": "Alain Colmerauer",
+      "C": "John McCarthy",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Sensing organs as input, mechanical movement organs as output and central nervous system (CNS) in brain as control and computing devices is known as _____ of human being",
+    "options": {
+      "A": "Information Control Paradigm",
+      "B": "Information Processing Paradigm",
+      "C": "Information Processing Control",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ model were developed and incorporated in machines which mimicked the functionalities of human origin.",
+    "options": {
+      "A": "Functional model",
+      "B": "Neural model",
+      "C": "Computational model",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Chomsky’s linguistic computational theory generated a model for syntactic analysis through __________",
+    "options": {
+      "A": "Regular Grammar",
+      "B": "Regular Expression",
+      "C": "Regular Word",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Human to Machine is _____ and Machine to Machine is ______.",
+    "options": {
+      "A": "Process, Process",
+      "B": "Process, Program",
+      "C": "Program, Hardware",
+      "D": "Program, Program"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Weak AI is also known as ____",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ AI is able to perform dedicated task.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Narrow AI is performs multiple task at a time.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Weak AI is____________",
+    "options": {
+      "A": "The embodiment of human intellectual capabilities within a computer.",
+      "B": "A set of computer programs that produce output that would be considered to reflect intelligence if it were generated by humans.",
+      "C": "The study of mental faculties through the use of mental models implemented on a computer",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Strong AI is__________",
+    "options": {
+      "A": "The embodiment of human intellectual capabilities within a computer.",
+      "B": "A set of computer programs that produce output that would be considered to reflect intelligence if it were generated by humans.",
+      "C": "The study of mental faculties through the use of mental models implemented on a computer",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Artificial intelligence is___________",
+    "options": {
+      "A": "The embodiment of human intellectual capabilities within a computer.",
+      "B": "A set of computer programs that produce output that would be considered to reflect intelligence if it were generated by humans.",
+      "C": "The study of mental faculties through the use of mental models implemented on a computer",
+      "D": "All of the above",
+      "E": "None of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Apple Siri is a good example of ______ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IBM Watson supercomputer comes under ____ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Neural AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ AI is a type of intelligence which could perform any intellectual task with efficiency like human.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The idea behind _________AI to make such a system which could be smarter and think like a human by its own.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The worldwide researchers are now focusing on developing machines with ___ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Playing chess, purchasing suggestions on e-commerce site, self-driving cars, speech recognition, and image recognition are the example of ____.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Machine can perform any task better than human with cognitive properties is known as ___ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Ability to think, puzzle, make judgments, plan, learn, communication by its own is known as ___ AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____ AI is hypothetical concept of AI.",
+    "options": {
+      "A": "Narrow AI",
+      "B": "General AI",
+      "C": "Super AI",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which AI system not store memories or past experiences for future actions.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which machines only focus on current scenarios and react on it as per as possible best action.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IBM’s Deep Blue system is example of ___.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Google Alpha Go is example of ____.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which can stores past experiences or some data for short period time.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Self-driving car is example of ____.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which AI should understand the human emotions, people, and beliefs and be able to interact socially like humans.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which machines will be smarter than human mind?",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Limited memory",
+      "C": "Theory of mind",
+      "D": "Self-Awareness"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_________machines will have their own consciousness and sentiments.",
+    "options": {
+      "A": "Reactive machine",
+      "B": "Theory of mind",
+      "C": "Self-Awareness",
+      "D": "Both B & C"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which is not the commonly used programming language for AI?",
+    "options": {
+      "A": "PROLOG",
+      "B": "LISP",
+      "C": "Perl",
+      "D": "Java script"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is Machine learning?",
+    "options": {
+      "A": "The autonomous acquisition of knowledge through the use of computer programs",
+      "B": "The autonomous acquisition of knowledge through the use of manual programs",
+      "C": "The selective acquisition of knowledge through the use of computer programs",
+      "D": "The selective acquisition of knowledge through the use of manual programs"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______________is a branch of science that deals with programming the systems in such a way that they automatically learn and improve with experience.",
+    "options": {
+      "A": "Machine Learning",
+      "B": "Deep Learning",
+      "C": "Neural Networks",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Classifying email as spam, labeling webpages based on their content, voice recognition are the example of _____.",
+    "options": {
+      "A": "Supervised learning",
+      "B": "Unsupervised learning",
+      "C": "Machine learning",
+      "D": "Deep learning"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "K-means, self-organizing maps, hierarchical clustering are the example of _____.",
+    "options": {
+      "A": "Supervised learning",
+      "B": "Unsupervised learning",
+      "C": "Machine learning",
+      "D": "Deep learning"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Deep learning is a subfield of machine learning where concerned algorithms are inspired by the structure and function of the brain called _____.",
+    "options": {
+      "A": "Machine learning",
+      "B": "Artificial neural networks",
+      "C": "Deep learning",
+      "D": "Robotics"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Machine learning was invented by _____.",
+    "options": {
+      "A": "John McCarthy",
+      "B": "Nicklaus Wirth",
+      "C": "Joseph Weizenbaum",
+      "D": "Arthur Samuel"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Embedded systems are_____",
+    "options": {
+      "A": "General purpose",
+      "B": "Special purpose"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Embedded system is______",
+    "options": {
+      "A": "An electronic system",
+      "B": "A pure mechanical system",
+      "C": "An electro-mechanical system",
+      "D": "(A) or (C)"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is not true about embedded systems?",
+    "options": {
+      "A": "Built around specialized hardware",
+      "B": "Always contain an operating system",
+      "C": "Execution behavior may be deterministic",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "E"
+  },
+  {
+    "question": "Which of the following is not an example of a “small-scale embedded system”?",
+    "options": {
+      "A": "Electronic Barbie doll",
+      "B": "Simple calculator",
+      "C": "Cell phone",
+      "D": "Electronic toy car"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The first recognized modern embedded system is",
+    "options": {
+      "A": "Apple computer",
+      "B": "Apollo Guidance Computer (AGC)",
+      "C": "Calculator",
+      "D": "Radio navigation system"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The first mass produced embedded system is",
+    "options": {
+      "A": "Minuteman-I",
+      "B": "Minuteman-II",
+      "C": "Autonetics D-17",
+      "D": "Apollo Guidance Computer (AGC)"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is an (are) an intended purpose(s) of embedded systems?",
+    "options": {
+      "A": "Data collection",
+      "B": "Data processing",
+      "C": "Data communication",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is (are) example(s) of embedded system for data communication? USB Mass Storage device",
+    "options": {
+      "A": "Network router",
+      "B": "Digital camera",
+      "C": "Music player",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What are the essential tight constraint/s related to the design metrics of an embedded system?",
+    "options": {
+      "A": "Ability to fit on a single chip",
+      "B": "Low power consumption",
+      "C": "Fast data processing for real-time operations",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "A digital multi meter is an example of an embedded system for",
+    "options": {
+      "A": "Data communication",
+      "B": "Monitoring",
+      "C": "Control",
+      "D": "All of these",
+      "E": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is an (are) example(s) of an embedded system for signal processing?",
+    "options": {
+      "A": "Apple iPOD (media player device)",
+      "B": "SanDisk USB mass storage device",
+      "C": "Both (A) and (B)",
+      "D": "None of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The instruction set of RISC processor is",
+    "options": {
+      "A": "Simple and lesser in number",
+      "B": "Complex and lesser in number",
+      "C": "Simple and larger in number",
+      "D": "Complex and larger in number"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is true about CISC processors?",
+    "options": {
+      "A": "The instruction set is non-orthogonal",
+      "B": "The number of general purpose registers is limited",
+      "C": "Instructions are like macros in c language",
+      "D": "Variable length instructions",
+      "E": "All of these",
+      "F": "None of these"
+    },
+    "correct_option": "E"
+  },
+  {
+    "question": "Main processor chip in computers is_______",
+    "options": {
+      "A": "ASIC",
+      "B": "ASSP",
+      "C": "CPU",
+      "D": "CPLD"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Processors used in many microcontroller products need to be______",
+    "options": {
+      "A": "high power",
+      "B": "low power",
+      "C": "low interrupt response",
+      "D": "low code density"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In microcontrollers, UART is acronym of_____",
+    "options": {
+      "A": "Universal Applied Receiver/Transmitter",
+      "B": "Universal Asynchronous Rectified Transmitter",
+      "C": "Universal Asynchronous Receiver/Transmitter",
+      "D": "United Asynchronous Receiver/Transmitter"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which architecture is followed by general purpose microprocessors?",
+    "options": {
+      "A": "Harvard architecture",
+      "B": "Von Neumann architecture",
+      "C": "None of the mentioned",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which architecture involves both the volatile and the non-volatile memory?",
+    "options": {
+      "A": "Harvard architecture",
+      "B": "Von Neumann architecture",
+      "C": "None of the mentioned",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which architecture provides separate buses for program and data memory?",
+    "options": {
+      "A": "Harvard architecture",
+      "B": "Von Neumann architecture",
+      "C": "None of the mentioned",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Harvard architecture allows:",
+    "options": {
+      "A": "Separate program and data memory",
+      "B": "Pipe-ling",
+      "C": "Complex architecture",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following processor architecture supports easier instruction pipelining?",
+    "options": {
+      "A": "Harvard",
+      "B": "Von Neumann",
+      "C": "Both of them",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is an example for wireless communication interface?",
+    "options": {
+      "A": "RS-232C",
+      "B": "Wi-Fi",
+      "C": "Bluetooth",
+      "D": "EEE1394",
+      "E": "Both (B) and (C)"
+    },
+    "correct_option": "E"
+  },
+  {
+    "question": "ARM stands for _________",
+    "options": {
+      "A": "Advanced RISC Machine",
+      "B": "Advanced RISC Methodology",
+      "C": "Advanced Reduced Machine",
+      "D": "Advanced Reduced Methodology"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the processor used by ARM7?",
+    "options": {
+      "A": "8-bit CISC",
+      "B": "8-bit RISC",
+      "C": "32-bit CISC",
+      "D": "32-bit RISC"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The main importance of ARM micro-processors is providing operation with ______",
+    "options": {
+      "A": "Low cost and low power consumption",
+      "B": "Higher degree of multi-tasking",
+      "C": "Lower error or glitches",
+      "D": "Efficient memory management"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ARM processors where basically designed for _______",
+    "options": {
+      "A": "Main frame systems",
+      "B": "Distributed systems",
+      "C": "Mobile systems",
+      "D": "Super computers"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "ASIC chip is",
+    "options": {
+      "A": "Simple in design.",
+      "B": "Manufacturing time is less.",
+      "C": "It is faster.",
+      "D": "Both A&C."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "ASIC stands for",
+    "options": {
+      "A": "Application-System Integrated Circuits",
+      "B": "Application-Specific Integrated Circuits",
+      "C": "Application-System Internal Circuits",
+      "D": "Application-Specific Internal Circuits"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "In microcontrollers, I2C stands for",
+    "options": {
+      "A": "Inter-Integrated Clock",
+      "B": "Initial-Integrated Clock",
+      "C": "Intel-Integrated Circuit",
+      "D": "Inter-Integrated Circuit"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______________ is the smallest microcontrollers which can be programmed to perform a large range of tasks.",
+    "options": {
+      "A": "PIC microcontrollers",
+      "B": "ARM microcontrollers",
+      "C": "AVR microcontrollers",
+      "D": "ASIC microcontrollers"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______________ was developed in the year 1996 by ATMEL Corporation.",
+    "options": {
+      "A": "PIC",
+      "B": "AVR",
+      "C": "ARM",
+      "D": "ASIC"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "AVR stands for_____________________.",
+    "options": {
+      "A": "Advanced Virtual RISC",
+      "B": "Alf-Egil Bogen and Vegard Wollan RISC",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "AVR microcontroller executes most of the instruction in _________________.",
+    "options": {
+      "A": "Single execution cycle",
+      "B": "Double execution cycle",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Term 'the Internet of things' was coined by",
+    "options": {
+      "A": "Edward L. Schneider",
+      "B": "Kevin Ashton",
+      "C": "John H.",
+      "D": "Charles Anthony"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The huge numbers of devices connected to the Internet of Things have to communicate automatically, not via humans, what is this called?",
+    "options": {
+      "A": "Bot to Bot (B2B)",
+      "B": "Machine to Machine (M2M)",
+      "C": "InterCloud",
+      "D": "Skynet"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What does “Things” in IoT refers to?",
+    "options": {
+      "A": "General device",
+      "B": "Information",
+      "C": "IoT devices",
+      "D": "Object"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Interconnection of Internet and computing devices embedded in everyday objects, enabling them to send and receive data is called_____________",
+    "options": {
+      "A": "Internet of Things",
+      "B": "Network Interconnection",
+      "C": "Object Determination",
+      "D": "None of these"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____________ is a computing concept that describes the idea of everyday physical objects being connected to the internet.",
+    "options": {
+      "A": "IOT (Internet of Things)",
+      "B": "MQTT",
+      "C": "COAP",
+      "D": "SPI"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ devices may support a number of interoperable communication protocols and communicate with other device and also with infrastructure.",
+    "options": {
+      "A": "Artificial Intelligence",
+      "B": "Machine Learning",
+      "C": "Internet of Things",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which one is not element of IOT?",
+    "options": {
+      "A": "Process",
+      "B": "People",
+      "C": "Security",
+      "D": "Things"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "IIOT stands for",
+    "options": {
+      "A": "Information Internet of Things",
+      "B": "Industrial Internet of Things",
+      "C": "Inovative Internet of Things",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Name of the IOT device which is first recognized?",
+    "options": {
+      "A": "Smart Watch",
+      "B": "ATM",
+      "C": "Radio",
+      "D": "Video Game"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_____ is used by IOT",
+    "options": {
+      "A": "Radio information technology",
+      "B": "Satellite",
+      "C": "Cable",
+      "D": "Broadband"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ consists of communication protocols for electronic devices, typically a mobile device and a standard device.",
+    "options": {
+      "A": "RFID",
+      "B": "MQTT",
+      "C": "NFC",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____________ refers to establish a proper connection between all the things of IOT.",
+    "options": {
+      "A": "Connectivity",
+      "B": "Analyzing",
+      "C": "Sensing",
+      "D": "Active Engagement"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IOT devices which have unique identities and can perform ________________________.",
+    "options": {
+      "A": "Remote sensing",
+      "B": "Actuating",
+      "C": "Monitoring capabilities",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The sensed data communicated ___________________.",
+    "options": {
+      "A": "Cloud-based servers/storage",
+      "B": "I/O interfaces",
+      "C": "Internet connectivity",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "IOT devices are various types, for instance______________.",
+    "options": {
+      "A": "Wearable sensors",
+      "B": "Smart watches",
+      "C": "LED lights",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______________ is a collection of wired Ethernet standard for the link layer.",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ is a collection of WLAN communication standards.",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____ is a collection of wireless broadband standards (WiMax).",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___ is a collection of standards for LR-WPANs.",
+    "options": {
+      "A": "IEEE 802.3",
+      "B": "IEEE 802.11",
+      "C": "IEEE 802.16",
+      "D": "IEEE 802.15.4"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "LR-WPANs standards from basis of specifications for high level communication protocol such as ___.",
+    "options": {
+      "A": "Zigbee",
+      "B": "Allsean",
+      "C": "Tyrell",
+      "D": "Microsoft's Azure"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______ includes GSM and CDMA.",
+    "options": {
+      "A": "2G",
+      "B": "3G",
+      "C": "4G",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "______include UMTS and CDMA2000.",
+    "options": {
+      "A": "2G",
+      "B": "3G",
+      "C": "4G",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "______include LTE.",
+    "options": {
+      "A": "2G",
+      "B": "3G",
+      "C": "4G",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____________ layer protocols determine how the data is physically sent over the network’s physical layer or medium.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______ layer is responsible for sending of IP datagrams from the source network to the destination network.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___ layer perform the host addressing and packet routing.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____________ protocols provide end to end message transfer capability independent of the underlying network.",
+    "options": {
+      "A": "Network layer",
+      "B": "Transport layer",
+      "C": "Application layer",
+      "D": "Link layer"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The ___ protocols define how the applications interface with the lower layer protocol to send the data over the network.",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Network layer",
+      "D": "Link layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "6LOWPAN stands for",
+    "options": {
+      "A": "6 LOW Personal Area Network",
+      "B": "IPv6 LOW Personal Area Network",
+      "C": "IPv6 over Low power wireless personal area network",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "802.3 is the standard for 10BASE5 Ethernet that uses ___________ cable as shared medium.",
+    "options": {
+      "A": "Twisted pair cable",
+      "B": "Coaxial cable",
+      "C": "Fiber optic cable",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IEEE 802.11 standards provide data rates ______________",
+    "options": {
+      "A": "10 Gbit/s",
+      "B": "1 Gbit/s",
+      "C": "1 Mb/s to up to 6.75 Gb/s",
+      "D": "250 Kb/s"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "________ of the following is a protocol related to IOT",
+    "options": {
+      "A": "Zigbee",
+      "B": "6LoWPAN",
+      "C": "CoAP",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______________ is useful for time-sensitive application that have very small data units to exchange and do not want the overhead of connection setup.",
+    "options": {
+      "A": "TCP",
+      "B": "UDP",
+      "C": "Transport layer",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "____________ protocol uses Universal Resource Identifiers (URIs) to identify HTTP resources.",
+    "options": {
+      "A": "HTTP",
+      "B": "COAP",
+      "C": "WebSocket",
+      "D": "MQTT"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The 10/100Mbit Ethernet support enables the board to connect to _________",
+    "options": {
+      "A": "LAN",
+      "B": "MAN",
+      "C": "WAN",
+      "D": "WLAN"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which one out of these is not a data link layer technology?",
+    "options": {
+      "A": "Bluetooth",
+      "B": "UART",
+      "C": "Wi-Fi",
+      "D": "HTTP"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is size of the IPv6 Address?",
+    "options": {
+      "A": "32 bits",
+      "B": "64 bits",
+      "C": "128 bits",
+      "D": "256 bits"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "MQTT stands for _____________",
+    "options": {
+      "A": "MQ Telemetry Things",
+      "B": "MQ Transport Telemetry",
+      "C": "MQ Transport Things",
+      "D": "MQ Telemetry Transport"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "MQTT is better than HTTP for sending and receiving data.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "MQTT is _________ protocol.",
+    "options": {
+      "A": "Machine to Machine",
+      "B": "Internet of Things",
+      "C": "Machine to Machine and Internet of Things",
+      "D": "Machine Things"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which protocol is lightweight?",
+    "options": {
+      "A": "MQTT",
+      "B": "HTTP",
+      "C": "CoAP",
+      "D": "SPI"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "MQTT is:",
+    "options": {
+      "A": "Based on client-server architecture",
+      "B": "Based on publish-subscribe architecture",
+      "C": "Based on both of the above",
+      "D": "Based on none of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "XMPP is used for streaming which type of elements?",
+    "options": {
+      "A": "XPL",
+      "B": "XML",
+      "C": "XHL",
+      "D": "MPL"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "XMPP creates _________ identity.",
+    "options": {
+      "A": "Device",
+      "B": "Email",
+      "C": "Message",
+      "D": "Data"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "XMPP uses ________ architecture.",
+    "options": {
+      "A": "Decentralized client-server",
+      "B": "Centralized client-server",
+      "C": "Message",
+      "D": "Public/subscriber"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What does HTTP do?",
+    "options": {
+      "A": "Enables network resources and reduces perception of latency",
+      "B": "Reduces perception of latency and allows multiple concurrency exchange",
+      "C": "Allows multiple concurrent exchange and enables network resources",
+      "D": "Enables network resources and reduces perception of latency and Allows multiple concurrent exchange"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "HTTP expands?",
+    "options": {
+      "A": "Hyper Text Transfer Protocol",
+      "B": "Hyper Terminal Transfer Protocol",
+      "C": "Hyper Text Terminal Protocol",
+      "D": "Hyper Terminal Text Protocol"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "CoAP is specialized in ___________",
+    "options": {
+      "A": "Internet applications",
+      "B": "Device applications",
+      "C": "Wireless applications",
+      "D": "Wired applications"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which protocol is used to link all the devices in the IoT?",
+    "options": {
+      "A": "TCP/IP",
+      "B": "Network",
+      "C": "UDP",
+      "D": "HTTP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Data in network layer is transferred in the form of ____________",
+    "options": {
+      "A": "Layers",
+      "B": "Packets",
+      "C": "Bytes",
+      "D": "Bits"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Services provided by application layer?",
+    "options": {
+      "A": "Web chat",
+      "B": "Error control",
+      "C": "Connection services",
+      "D": "Congestion control"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "TCP and UDP are called?",
+    "options": {
+      "A": "Application protocols",
+      "B": "Session protocols",
+      "C": "Transport protocols",
+      "D": "Network protocols"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Security based connection is provided by which layer?",
+    "options": {
+      "A": "Application layer",
+      "B": "Transport layer",
+      "C": "Session layer",
+      "D": "Network layer"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Using which layer in transport layer data integrity can be assured?",
+    "options": {
+      "A": "Checksum",
+      "B": "Repetition codes",
+      "C": "Cyclic redundancy checks",
+      "D": "Error correction codes"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Transport layer receives data in the form of?",
+    "options": {
+      "A": "Packets",
+      "B": "Byte streams",
+      "C": "Bits stream",
+      "D": "both packet and Byte stream"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The network layer is considered as the _______?",
+    "options": {
+      "A": "Backbone",
+      "B": "packets",
+      "C": "Bytes",
+      "D": "bits"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The network layer consists of which hardware devices?",
+    "options": {
+      "A": "Router",
+      "B": "Bridges",
+      "C": "Switches",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Network layer protocol exists in_____?",
+    "options": {
+      "A": "Host",
+      "B": "Switches",
+      "C": "Packets",
+      "D": "Bridges"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which protocol has a quality of service?",
+    "options": {
+      "A": "XMPP",
+      "B": "HTTP",
+      "C": "CoAP",
+      "D": "MQTT"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is a data-centric middleware standard for device-to-device and machine-to-machine communication.",
+    "options": {
+      "A": "Data Distribution Service (DDS)",
+      "B": "Advance Message Queuing Protocol (AMQP)",
+      "C": "Extensible Messaging and Presence Protocol (XMPP)",
+      "D": "Message Queue Telemetry Transport (MQTT)"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is a bi-directional, fully duplex communication model that uses a persistent connection between client and server.",
+    "options": {
+      "A": "Request-Response",
+      "B": "Publish-Subscriber",
+      "C": "Push-Pull",
+      "D": "Exclusive Pair"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "___ is a stateful communication model and server is aware of all open connection.",
+    "options": {
+      "A": "Request-Response",
+      "B": "Publish-Subscriber",
+      "C": "Push-Pull",
+      "D": "Exclusive Pair"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which is not an IoT communication model.",
+    "options": {
+      "A": "Request-Response",
+      "B": "Publish-Subscribe",
+      "C": "Push-Producer",
+      "D": "Exclusive Pair"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In Node MCU, MCU stands for_____.",
+    "options": {
+      "A": "Micro Control Unit",
+      "B": "Micro Controller Unit",
+      "C": "Macro Control Unit",
+      "D": "Macro Controller Unit"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "REST is acronym for________",
+    "options": {
+      "A": "Representational State Transfer",
+      "B": "Represent State Transfer",
+      "C": "Representational State Transmit",
+      "D": "Representational Store Transfer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "WSN stands for",
+    "options": {
+      "A": "Wide Sensor Network",
+      "B": "Wireless Sensor Network",
+      "C": "Wired Sensor Network",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Benefit of cloud computing services",
+    "options": {
+      "A": "Fast",
+      "B": "Anywhere access",
+      "C": "Higher utilization",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "PaaS stands for_____",
+    "options": {
+      "A": "Platform as a Service",
+      "B": "Platform as a Survey",
+      "C": "People as a Service",
+      "D": "Platform as a Survey"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_________ as a Service is a cloud computing infrastructure that creates a development environment upon which applications may be build.",
+    "options": {
+      "A": "Infrastructure",
+      "B": "Service",
+      "C": "Platform",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_________ is a cloud computing service model in which hardware is virtualized in the cloud.",
+    "options": {
+      "A": "IaaS",
+      "B": "CaaS",
+      "C": "PaaS",
+      "D": "None of the mentioned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is the fundamental unit of virtualized client in an IaaS deployment?",
+    "options": {
+      "A": "workunit",
+      "B": "workspace",
+      "C": "workload",
+      "D": "all of the mentioned"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "______ offering provides the tools and development environment to deploy applications on another vendor’s application.",
+    "options": {
+      "A": "PaaS",
+      "B": "IaaS",
+      "C": "CaaS",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "_________ is the most refined and restrictive service model.",
+    "options": {
+      "A": "IaaS",
+      "B": "CaaS",
+      "C": "PaaS",
+      "D": "All of the mentioned"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_____ is suitable for IOT applications to have low latency or high throughput requirements.",
+    "options": {
+      "A": "REST",
+      "B": "Publish-Subscriber",
+      "C": "Push-Pull",
+      "D": "WebSocket"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ is a one of the most popular wireless technologies used by WSNs.",
+    "options": {
+      "A": "Zigbee",
+      "B": "AllSean",
+      "C": "Tyrell",
+      "D": "Z-Wave"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Zigbee specification are based on ______.",
+    "options": {
+      "A": "802.3",
+      "B": "802.11",
+      "C": "802.16",
+      "D": "802.15.4"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ is a transformative computing paradigm that involves delivering applications and services over the internet.",
+    "options": {
+      "A": "WSN",
+      "B": "Cloud Computing",
+      "C": "Big Data",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The process of collecting, organizing and collecting large sets of data called as",
+    "options": {
+      "A": "WSN",
+      "B": "Cloud Computing",
+      "C": "Big Data",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Does Raspberry Pi need external hardware?",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Does RPi have an internal memory?",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What do we use to connect TV to RPi?",
+    "options": {
+      "A": "Male HDMI",
+      "B": "Female HDMI",
+      "C": "Male HDMI and Adapter",
+      "D": "Female HDMI and Adapter"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "How power supply is done to RPi?",
+    "options": {
+      "A": "USB connection",
+      "B": "Internal battery",
+      "C": "Charger",
+      "D": "Adapter"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the Ethernet/LAN cable used in RPi?",
+    "options": {
+      "A": "Cat5",
+      "B": "at5e",
+      "C": "cat6",
+      "D": "RJ45"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which instruction set architecture is used in Raspberry Pi?",
+    "options": {
+      "A": "X86",
+      "B": "MSP",
+      "C": "AVR",
+      "D": "ARM"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Does micro SD card present in all modules?",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which characteristics involve the facility the thing to respond in an intelligent way to a particular situation?",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "________ empowers IoT by bringing together everyday objects.",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The collection of data is achieved with ________ changes.",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The number of devices that need to be managed and that communicate with each other will be much larger.",
+    "options": {
+      "A": "Intelligence",
+      "B": "Connectivity",
+      "C": "Dynamic Nature",
+      "D": "Enormous Scale"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "________ in IoT as one of the key characteristics, devices have different hardware platforms and networks.",
+    "options": {
+      "A": "Sensors",
+      "B": "Heterogeneity",
+      "C": "Security",
+      "D": "Connectivity"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Devices that transforms electrical signals into physical movements",
+    "options": {
+      "A": "Sensors",
+      "B": "Actuators",
+      "C": "Switches",
+      "D": "Display"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Stepper motors are_____",
+    "options": {
+      "A": "AC motors",
+      "B": "DC motors",
+      "C": "Electromagnets",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DC motors converts electrical into ___ energy.",
+    "options": {
+      "A": "Mechanical",
+      "B": "Wind",
+      "C": "Electric",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Linear actuators are used in________",
+    "options": {
+      "A": "Machine tools",
+      "B": "Industrial machinery",
+      "C": "both A and B",
+      "D": "None"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Solenoid is a specially designed ________",
+    "options": {
+      "A": "Actuator",
+      "B": "Machine",
+      "C": "Electromagnet",
+      "D": "none of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Stepper motors are_____",
+    "options": {
+      "A": "AC motors",
+      "B": "DC motors",
+      "C": "Electromagnets",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Accelerometer sensors are used in______",
+    "options": {
+      "A": "Smartphones",
+      "B": "Aircrafts",
+      "C": "Both",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Image sensors are found in_______",
+    "options": {
+      "A": "Cameras",
+      "B": "Night-vision equipment",
+      "C": "Sonars",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Gas sensors are used to detect _____gases.",
+    "options": {
+      "A": "Toxic",
+      "B": "Natural",
+      "C": "Oxygen",
+      "D": "Hydrogen"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Properties of Arduino are:",
+    "options": {
+      "A": "Inexpensive",
+      "B": "Independent",
+      "C": "Simple",
+      "D": "both A and C"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Properties of IoT devices.",
+    "options": {
+      "A": "Sense",
+      "B": "Send and receive data",
+      "C": "Both A and B",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "IoT devices are ____",
+    "options": {
+      "A": "Standard",
+      "B": "Non-standard",
+      "C": "Both",
+      "D": "None"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the microcontroller used in Arduino UNO?",
+    "options": {
+      "A": "ATmega328p",
+      "B": "ATmega2560",
+      "C": "ATmega32114",
+      "D": "AT91SAM3x8E"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "___ is an open source electronic platform based on easy to used hardware and software.",
+    "options": {
+      "A": "Arduino",
+      "B": "Uno",
+      "C": "Raspberry Pi",
+      "D": "Node"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ is used latching, locking, triggering.",
+    "options": {
+      "A": "Solenoid",
+      "B": "Relay",
+      "C": "Linear Actuator",
+      "D": "Servo motors"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____detect the presence or absence of nearby object without any physical contact.",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Pressure Sensor",
+      "C": "IR Sensor",
+      "D": "Proximity Sensor"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ sensors include thermocouples, thermistors, resistor temperature detectors (RTDs) and integratd circuits (ICs).",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Temperature Sensor",
+      "C": "IR Sensor",
+      "D": "Proximity Sensor"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The measurement of humidity is",
+    "options": {
+      "A": "RH",
+      "B": "PH",
+      "C": "IC",
+      "D": "None of aboved"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "____ sensor is used for automatic door controls, automatic parking system, automated sinks, automated toilet flushers, hand dryers.",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Temperature Sensor",
+      "C": "IR Sensor",
+      "D": "Motion Sensor"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "____ sensor measure heat emitted by objects.",
+    "options": {
+      "A": "Smoke Sensor",
+      "B": "Temperature Sensor",
+      "C": "IR Sensor",
+      "D": "Proximity Sensor"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Digital forensics is all of them except:",
+    "options": {
+      "A": "Extraction of computer data.",
+      "B": "Preservation of computer data.",
+      "C": "Interpretation of computer data.",
+      "D": "Manipulation of computer data."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "IDIP stands for",
+    "options": {
+      "A": "Integrated Digital Investigation Process.",
+      "B": "Integrated Data Investigator Process.",
+      "C": "Integrated Digital Investigator Process.",
+      "D": "Independent Digital Investigator Process."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Who proposed Road Map for Digital Forensic Research (RMDFR)?",
+    "options": {
+      "A": "G. Gunsh.",
+      "B": "S. Ciardhuain",
+      "C": "J. Korn.",
+      "D": "G. Palmar"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Investigator should satisfy following points:",
+    "options": {
+      "A": "Contribute to society and human being.",
+      "B": "Avoid harm to others.",
+      "C": "Honest and trustworthy.",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In the past, the method for expressing an opinion has been to frame a ____ question based on available factual evidence.",
+    "options": {
+      "A": "Hypothetical",
+      "B": "Nested",
+      "C": "Challenging",
+      "D": "Contradictory"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "More subtle because you are not aware that you are running these macros (the document opens and the application automatically runs); spread via email",
+    "options": {
+      "A": "The purpose of copyright",
+      "B": "Danger of macro viruses",
+      "C": "Derivative works",
+      "D": "Computer-specific crime"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "There are three c's in computer forensics. Which is one of the three?",
+    "options": {
+      "A": "Control",
+      "B": "Chance",
+      "C": "Chains",
+      "D": "Core"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "When Federal Bureau Investigation program was created?",
+    "options": {
+      "A": "1979",
+      "B": "1984",
+      "C": "1995",
+      "D": "1989"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "When the field of PC forensics began?",
+    "options": {
+      "A": "1960's",
+      "B": "1970's",
+      "C": "1980's",
+      "D": "1990's"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What is Digital Forensic?",
+    "options": {
+      "A": "Process of using scientific knowledge in analysis and presentation of evidence in court",
+      "B": "The application of computer science and investigative procedures for a legal purpose involving the analysis of digital evidence after proper search authority, chain of custody, validation with mathematics, use of validated tools, repeatability, reporting, and possible expert presentation",
+      "C": "Process where we develop and test hypotheses that answer questions about digital events",
+      "D": "Use of science or technology in the investigation and establishment of the facts or evidence in a court of law"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital Forensics entails _____.",
+    "options": {
+      "A": "Accessing the system's directories viewing mode and navigating through the various systems files and folders",
+      "B": "Undeleting and recovering lost files",
+      "C": "Identifying and solving computer crimes",
+      "D": "The identification, preservation, recovery, restoration and presentation of digital evidence from systems and devices"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following is FALSE?",
+    "options": {
+      "A": "The digital forensic investigator must maintain absolute objectivity",
+      "B": "It is the investigator’s job to determine someone’s guilt or innocence.",
+      "C": "It is the investigator’s responsibility to accurately report the relevant facts of a case.",
+      "D": "The investigator must maintain strict confidentiality, discussing the results of an investigation on only a “need to know”"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the most significant legal issue in computer forensics?",
+    "options": {
+      "A": "Preserving Evidence",
+      "B": "Seizing Evidence",
+      "C": "Admissibility of Evidence",
+      "D": "Discovery of Evidence"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "_______phase includes putting the pieces of a digital puzzle together and developing investigative hypotheses",
+    "options": {
+      "A": "Preservation phase",
+      "B": "Survey phase",
+      "C": "Documentation phase",
+      "D": "Reconstruction phase",
+      "E": "Presentation phase"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In _______phase investigator transfers the relevant data from a venue out of physical or administrative control of the investigator to a controlled location",
+    "options": {
+      "A": "Preservation phase",
+      "B": "Survey phase",
+      "C": "Documentation phase",
+      "D": "Reconstruction phase",
+      "E": "Presentation phase"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer forensics do not involve_____activity.",
+    "options": {
+      "A": "Preservation of computer data.",
+      "B": "Extraction of computer data.",
+      "C": "Manipulation of computer data.",
+      "D": "Interpretation of computer data."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A set of instruction compiled into a program that perform a particular task is known as:",
+    "options": {
+      "A": "Hardware.",
+      "B": "CPU",
+      "C": "Motherboard",
+      "D": "Software"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of following is not a rule of digital forensics?",
+    "options": {
+      "A": "An examination should be performed on the original data",
+      "B": "A copy is made onto forensically sterile media. New media should always be used if available.",
+      "C": "The copy of the evidence must be an exact, bit-by-bit copy",
+      "D": "The examination must be conducted in such a way as to prevent any modification of the evidence."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "To collect and analyze the digital evidence that was obtained from the physical investigation phase, is the goal of which phase?",
+    "options": {
+      "A": "Physical crime investigation",
+      "B": "Digital crime investigation.",
+      "C": "Review phase.",
+      "D": "Deployment phase."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "To provide mechanism to an incident to be detected and confirmed is purpose of which phase?",
+    "options": {
+      "A": "Physical crime investigation",
+      "B": "Digital crime investigation.",
+      "C": "Review phase.",
+      "D": "Deployment phase."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which phase entails a review of the whole investigation and identifies area of improvement?",
+    "options": {
+      "A": "Physical crime investigation",
+      "B": "Digital crime investigation.",
+      "C": "Review phase.",
+      "D": "Deployment phase"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "____________is known as father of computer forensic.",
+    "options": {
+      "A": "G. Palmar",
+      "B": "J. Korn",
+      "C": "Michael Anderson",
+      "D": "S. Ciardhuain."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "___________is well established science where various contribution have been made",
+    "options": {
+      "A": "Forensic",
+      "B": "Crime",
+      "C": "Cyber Crime",
+      "D": "Evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Who proposed End to End Digital Investigation Process (EEDIP)?",
+    "options": {
+      "A": "G. Palmar",
+      "B": "Stephenson",
+      "C": "Michael Anderson",
+      "D": "S. Ciardhuain"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which model of Investigation proposed by Carrier and Safford?",
+    "options": {
+      "A": "Extended Model of Cybercrime Investigation (EMCI)",
+      "B": "Integrated Digital Investigation Process(IDIP)",
+      "C": "Road Map for Digital Forensic Research (RMDFR)",
+      "D": "Abstract Digital Forensic Model (ADFM)"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not a property of computer evidence?",
+    "options": {
+      "A": "Authentic and Accurate.",
+      "B": "Complete and Convincing.",
+      "C": "Duplicated and Preserved.",
+      "D": "Conform and Human Readable."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_______can makes or breaks investigation.",
+    "options": {
+      "A": "Crime",
+      "B": "Security",
+      "C": "Digital Forensic",
+      "D": "Evidence"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "__________ is software that blocks unauthorized users from connecting to your computer.",
+    "options": {
+      "A": "Firewall",
+      "B": "Quick launch",
+      "C": "OneLogin",
+      "D": "Centrify"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of following are general Ethical norms for Investigator?",
+    "options": {
+      "A": "To contribute to society and human being.",
+      "B": "To avoid harm to others.",
+      "C": "To be honest and trustworthy.",
+      "D": "All of above",
+      "E": "None of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of following are Unethical norms for Investigator?",
+    "options": {
+      "A": "Uphold any relevant evidence.",
+      "B": "Declare any confidential matters or knowledge.",
+      "C": "Distort or falsify education, training, credentials.",
+      "D": "All of above",
+      "E": "None of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of following is not general ethical norm for Investigator?",
+    "options": {
+      "A": "To contribute to society and human being.",
+      "B": "Uphold any relevant Evidence.",
+      "C": "To be honest and trustworthy.",
+      "D": "To honor confidentially."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of following is a not unethical norm for Digital Forensics Investigation?",
+    "options": {
+      "A": "Uphold any relevant evidence.",
+      "B": "Declare any confidential matters or knowledge.",
+      "C": "Distort or falsify education, training, credentials.",
+      "D": "To respect the privacy of others."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is called as the process of creation a duplicate of digital media for purpose of examining it?",
+    "options": {
+      "A": "Acquisition",
+      "B": "Steganography",
+      "C": "Live analysis",
+      "D": "Hashing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which term refers for modifying a computer in a way which was not originally intended to view Information?",
+    "options": {
+      "A": "Metadata",
+      "B": "Live analysis",
+      "C": "Hacking",
+      "D": "Bit Copy"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The ability to recover and read deleted or damaged files from a criminal’s computer is an example of a law enforcement specialty called?",
+    "options": {
+      "A": "Robotics",
+      "B": "Simulation",
+      "C": "Computer Forensics",
+      "D": "Animation"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the important parts of the mobile device which used in Digital forensic?",
+    "options": {
+      "A": "SIM",
+      "B": "RAM",
+      "C": "ROM",
+      "D": "EMMC chip"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Using what, data hiding in encrypted images be carried out in digital forensics?",
+    "options": {
+      "A": "Acquisition",
+      "B": "Steganography",
+      "C": "Live analysis",
+      "D": "Hashing"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of this is not a computer crime?",
+    "options": {
+      "A": "e-mail harassment",
+      "B": "Falsification of data",
+      "C": "Sabotage",
+      "D": "Identification of data"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which file is used to store the user entered password?",
+    "options": {
+      "A": ".exe",
+      "B": ".txt",
+      "C": ".iso",
+      "D": ".sam"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "__________is the process of recording as much data as possible to create reports and analysis on user input.",
+    "options": {
+      "A": "Data mining",
+      "B": "Data carving",
+      "C": "Meta data",
+      "D": "Data Spoofing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "________searches through raw data on a hard drive without using a file system.",
+    "options": {
+      "A": "Data mining",
+      "B": "Data carving",
+      "C": "Meta data",
+      "D": "Data Spoofing"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is first step to Handle Retrieving Data from an Encrypted Hard Drive?",
+    "options": {
+      "A": "Formatting disk",
+      "B": "Storing data",
+      "C": "Finding configuration files",
+      "D": "Deleting files"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "A valid definition of digital evidence is:",
+    "options": {
+      "A": "Data stored or transmitted using a computer",
+      "B": "Information of probative value",
+      "C": "Digital data of probative value",
+      "D": "Any digital evidence on a computer"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the three general categories of computer systems that can contain digital evidence?",
+    "options": {
+      "A": "Desktop, laptop, server",
+      "B": "Personal computer, Internet, mobile telephone",
+      "C": "Hardware, software, networks",
+      "D": "Open computer systems, communication systems, and embedded systems"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "In terms of digital evidence, a hard drive is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "In terms of digital evidence, a mobile telephone is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In terms of digital evidence, a Smart Card is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In terms of digital evidence, the Internet is an example of:",
+    "options": {
+      "A": "Open computer systems",
+      "B": "Communication systems",
+      "C": "Embedded computer systems",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computers can be involved in which of the following types of crime?",
+    "options": {
+      "A": "Homicide and sexual assault",
+      "B": "Computer intrusions and intellectual property theft",
+      "C": "Civil disputes",
+      "D": "All the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "A logon record tells us that, at a specific time:",
+    "options": {
+      "A": "An unknown person logged into the system using the account",
+      "B": "The owner of a specific account logged into the system",
+      "C": "The account was used to log into the system",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Cyber trails are advantageous because:",
+    "options": {
+      "A": "They are not connected to the physical world.",
+      "B": "Nobody can be harmed by crime on the Internet.",
+      "C": "They are easy to follow.",
+      "D": "Offenders who are unaware of them leave behind more clues than they otherwise would have."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Private networks can be a richer source of evidence than the Internet because:",
+    "options": {
+      "A": "They retain data for longer periods of time.",
+      "B": "Owners of private networks are more cooperative with law enforcement.",
+      "C": "Private networks contain a higher concentration of digital evidence.",
+      "D": "All the above."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is NOT a significant drawback to closing each investigation quickly due to caseload and budget constraints?",
+    "options": {
+      "A": "Each unreported incident robs attorneys and law enforcement personnel of an opportunity to learn about the basics of computer-related crime.",
+      "B": "Responsibility for incident resolution frequently does not reside with the security professional, but with management.",
+      "C": "This approach results in under-reporting of criminal activity, deflating statistics that are used to allocate corporate and government spending on combating computer-related crime.",
+      "D": "Computer security professionals develop loose evidence processing habits that can make it more difficult for law enforcement personnel and attorneys to prosecute an offender. None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The criminological principle which states that, when anyone, or anything, enters a crime scene he/she takes something of the scene with him/her, and leaves something of himself/herself behind, is:",
+    "options": {
+      "A": "Locard’s Exchange Principle",
+      "B": "Differential Association Theory",
+      "C": "Beccaria’s Social Contract",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The author of a series of threatening e-mails consistently uses “im” instead of “I’m.” This is an example of:",
+    "options": {
+      "A": "An individual characteristic",
+      "B": "An incidental characteristic",
+      "C": "A class characteristic",
+      "D": "An indeterminate characteristic"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Personal computers and networks are often a valuable source of evidence. Those involved with should be comfortable with this technology.",
+    "options": {
+      "A": "Criminal investigation",
+      "B": "Prosecution",
+      "C": "Defense work",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "An argument for including computer forensic training computer security specialists is:",
+    "options": {
+      "A": "It provides an additional credential.",
+      "B": "It provides them with the tools to conduct their own investigations.",
+      "C": "It teaches them when it is time to call in law enforcement.",
+      "D": "None of the above."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The digital evidence are used to establish a credible link between",
+    "options": {
+      "A": "Attacker and victim and the crime scene",
+      "B": "Attacker and the crime scene",
+      "C": "Victim and the crime scene",
+      "D": "Attacker and Information"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Digital evidences must follow the requirements of the",
+    "options": {
+      "A": "Ideal Evidence rule",
+      "B": "Best Evidence rule",
+      "C": "Exchange rule",
+      "D": "All the mentioned"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "From the two given statements 1 and 2, select the correct option from a-d.\n a. Original media can be used to carry out digital investigation process.\n b. By default, every part of the victim’s computer is considered as unreliable.",
+    "options": {
+      "A": "a and b both are true",
+      "B": "a is true and b is false",
+      "C": "a and b both are false",
+      "D": "a is false and b is true"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The evidences or proof can be obtained from the electronic source is called the",
+    "options": {
+      "A": "digital evidence",
+      "B": "demonstrative evidence",
+      "C": "Explainable evidence",
+      "D": "substantial evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is not a type of volatile evidence?",
+    "options": {
+      "A": "Routing tables",
+      "B": "Main memory",
+      "C": "Log files",
+      "D": "Cached data"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "The evidence must be usable in the court which is called as",
+    "options": {
+      "A": "Admissible",
+      "B": "Authentic",
+      "C": "Complete",
+      "D": "Reliable"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Photographs, videos, sound recordings, X-rays, maps drawing, graphs, charts is a type of",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Electronic evidence",
+      "C": "Documented evidence",
+      "D": "Explainable evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Email, hard drives are examples of",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Electronic evidence",
+      "C": "Documented evidence",
+      "D": "Explainable evidence"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Blood, fingerprints, DNA these are examples of",
+    "options": {
+      "A": "Illustrative evidence",
+      "B": "Electronic evidence",
+      "C": "Documented evidence",
+      "D": "Substantial evidence"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "When an incident takes place, a criminal will leave a hint evidence at the scene and remove a hint from the scene which is called as",
+    "options": {
+      "A": "Locard’s Exchange principle",
+      "B": "Anderson’s Exchange principle",
+      "C": "Charles’s Anthony principle",
+      "D": "Kevin Ashton principle"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which is not procedure to establish a chain of custody?",
+    "options": {
+      "A": "Save the original materials.",
+      "B": "Take photos of physical evidence.",
+      "C": "Don’t take screenshots of digital evidence content.",
+      "D": "Document date, time, and any other information of receipt."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which is not related with digital evidence?",
+    "options": {
+      "A": "Work with the original evidence to develop procedures.",
+      "B": "Use clean collecting media.",
+      "C": "Document any extra scope.",
+      "D": "Consider safety of personnel at the scene."
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which is example of non-volatile memory.",
+    "options": {
+      "A": "Flash memory",
+      "B": "Registers and Cache",
+      "C": "Process table",
+      "D": "Arp cache"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is known as testimonial.",
+    "options": {
+      "A": "Oath affidavit",
+      "B": "DNA samples",
+      "C": "Fingerprint",
+      "D": "Dried blood"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The process of ensuring that providing or obtaining the data that you have collected is similar to the data provided or presented in a court is known as",
+    "options": {
+      "A": "Evidence validation",
+      "B": "Relative evidence",
+      "C": "Best evidence",
+      "D": "Illustrative evidence"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "When cases go to trial your forensics examiner plays one of _____ role.",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "3",
+      "D": "5"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Types of digital evidence",
+    "options": {
+      "A": "Eyewitness",
+      "B": "Picture and video",
+      "C": "Paperwork",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Rule of evidence is also known as",
+    "options": {
+      "A": "Law of witness",
+      "B": "Law of litigation",
+      "C": "Law of evidence",
+      "D": "All of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Digital evidence is only useful in a court of law.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Attorneys and police are encountering progressively more digital evidence in their work.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Video surveillance can be a form of digital evidence.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "All forensic examinations should be performed on the original digital evidence.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital evidence can be duplicated exactly without any changes to the original data.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computers were involved in the investigations into both World Trade Center attacks.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Digital evidence is always circumstantial.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Digital evidence alone can be used to build a solid case.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computers can be used by terrorists to detonate bombs.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The aim of a forensic examination is to prove with certainty what occurred.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Even digital investigations that do not result in legal action can benefit from principles of forensic science.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Forensic science is the application of science to investigation and prosecution of crime or to the just resolution of conflict.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Ethical Hacking is also known as",
+    "options": {
+      "A": "Black Hat Hacking",
+      "B": "White Hat Hacking",
+      "C": "Encryption",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Tool(s) used by ethical hacker",
+    "options": {
+      "A": "Scanner",
+      "B": "Decoder",
+      "C": "Proxy",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Ethical hacking helps identify",
+    "options": {
+      "A": "Strengths",
+      "B": "Weakness",
+      "C": "A & B",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical hacking will allow to measure all the massive security breaches.",
+    "options": {
+      "A": "Remove",
+      "B": "Measure",
+      "C": "Reject",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Sequential step hackers use are:",
+    "options": {
+      "A": "Maintaining Access",
+      "B": "Reconnaissance",
+      "C": "Scanning",
+      "D": "Gaining Access"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "_____ is the art of exploiting the human elements to gain access to the authorized user.",
+    "options": {
+      "A": "Social Engineering",
+      "B": "IT Engineering",
+      "C": "Ethical Hacking",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A hacker who works for ethical purposes is called a",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "White hat hacker",
+      "C": "Grey hat hacker",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "The term cracker refers to",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "White hat hacker",
+      "C": "Grey hat hacker",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Who described a dissertation on fundamentals of hacker’s attitude?",
+    "options": {
+      "A": "G. Palma",
+      "B": "Raymond",
+      "C": "Either",
+      "D": "Jhon Browman"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Computer Hackers have been in existence for more than a",
+    "options": {
+      "A": "Decade",
+      "B": "Year",
+      "C": "Century",
+      "D": "Era"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Hackers do hack for?",
+    "options": {
+      "A": "Fame",
+      "B": "Profit",
+      "C": "Revenge",
+      "D": "All of these"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "The intent of ethical hacker is to discover vulnerabilities from a(n) _____ point of view to better secure system.",
+    "options": {
+      "A": "Victims",
+      "B": "Attackers",
+      "C": "Both A & B",
+      "D": "None of these"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Security audits are usually based on",
+    "options": {
+      "A": "Entries",
+      "B": "Checklists",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Ethical hacking consists of",
+    "options": {
+      "A": "Penetration testing",
+      "B": "Intrusion testing",
+      "C": "Red teaming",
+      "D": "All of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "_____ is a person who finds and exploits the weakness in computer systems.",
+    "options": {
+      "A": "Victim",
+      "B": "Hacker",
+      "C": "Developer",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A black hat hacker is the one who",
+    "options": {
+      "A": "Fixes identified weaknesses",
+      "B": "Steals the data",
+      "C": "Identifies the weakness and leaves message to owner",
+      "D": "None of the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A grey hat hacker is the one who",
+    "options": {
+      "A": "Fixes identified weaknesses",
+      "B": "Steals the data",
+      "C": "Identifies the weakness and leaves message to owner",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Keeping information secured can protect an organization's image and save a lot of money.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Information is one of the most valuable assets of an organization.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A person stealing something is called?",
+    "options": {
+      "A": "Police",
+      "B": "Forensics",
+      "C": "Thief",
+      "D": "Hacker"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What can create a false feeling of safety?",
+    "options": {
+      "A": "Firewall",
+      "B": "Encryption",
+      "C": "VNPs",
+      "D": "All the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which type of attack involves manipulating people and users?",
+    "options": {
+      "A": "Nontechnical attacks",
+      "B": "Network infrastructure attack",
+      "C": "Operating system attack",
+      "D": "Application and other specialized attack"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Connecting into network through a rogue modem behind a firewall is an example of?",
+    "options": {
+      "A": "Nontechnical attacks",
+      "B": "Network infrastructure attack",
+      "C": "Operating system attack",
+      "D": "Application and other specialized attack"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which type of attack comprises a large portion of hacker attacks?",
+    "options": {
+      "A": "Nontechnical attacks",
+      "B": "Network infrastructure attack",
+      "C": "Operating system attack",
+      "D": "Application and other specialized attack"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What should be done before the ethical hacking process?",
+    "options": {
+      "A": "Data gathering",
+      "B": "Attacking",
+      "C": "Planning",
+      "D": "Research"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which permission is necessary before ethical hacking?",
+    "options": {
+      "A": "Written permission",
+      "B": "Decision maker permission",
+      "C": "Privacy permission",
+      "D": "Risk permission"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which tool is used to crack the password?",
+    "options": {
+      "A": "Nmap",
+      "B": "LC4",
+      "C": "ToneLOC",
+      "D": "Nessus"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which tool is used for depth analysis of a web application?",
+    "options": {
+      "A": "Whisker",
+      "B": "Super scan",
+      "C": "Nikto",
+      "D": "Kismet"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which of the following is PGP (pretty good privacy)?",
+    "options": {
+      "A": "WebInspect",
+      "B": "QualyGuard",
+      "C": "PGP (pretty good privacy)",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Malicious attackers often think like?",
+    "options": {
+      "A": "Thieves",
+      "B": "Kidnapper",
+      "C": "Both A & B",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which hacker tries to distribute political or social messages through their work?",
+    "options": {
+      "A": "Black hat hacker",
+      "B": "Hactivist",
+      "C": "Script kiddies",
+      "D": "White hat hacker"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Who are part of organized crime on the internet?",
+    "options": {
+      "A": "Criminal",
+      "B": "Antinationalist",
+      "C": "Hacker for hire",
+      "D": "None of the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which magazines release the latest hacking methods?",
+    "options": {
+      "A": "2600",
+      "B": "Hackin9",
+      "C": "PHRACK",
+      "D": "None of the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Performing shoulder surfing to check others’ passwords is?",
+    "options": {
+      "A": "a good",
+      "B": "not so good",
+      "C": "very good social engineering practice",
+      "D": "a bad"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which has evolved into one of the most popular automated tools for unethical hacking?",
+    "options": {
+      "A": "Automated apps",
+      "B": "Database software",
+      "C": "Malware",
+      "D": "Worms"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Leaking your company data to the outside network without prior permission is a crime.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A penetration tester must identify and keep in mind the ___ of a firm.",
+    "options": {
+      "A": "privacy and security",
+      "B": "rules and regulations",
+      "C": "hacking techniques",
+      "D": "ethics to talk to seniors"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the term for leaking sensitive information?",
+    "options": {
+      "A": "stealing",
+      "B": "disclosure",
+      "C": "deleting",
+      "D": "hacking"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which point is not mandatory before penetration testing?",
+    "options": {
+      "A": "Know the nature of the organization",
+      "B": "Characteristics of work done in the firm",
+      "C": "System and network",
+      "D": "Type of broadband company used by the firm"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "SNMP stands for",
+    "options": {
+      "A": "Simple Network Messaging Protocol",
+      "B": "Simple Network Mailing Protocol",
+      "C": "Simple Network Management Protocol",
+      "D": "Simple Network Master Protocol"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following tool is used for Network Testing and port Scanning",
+    "options": {
+      "A": "NetCat",
+      "B": "SuperScan",
+      "C": "NetScan",
+      "D": "All of above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Banner grabbing is used for",
+    "options": {
+      "A": "White Hat Hacking",
+      "B": "Black Hat Hacking",
+      "C": "Grey Hat Hacking",
+      "D": "Script Kiddies"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "An attacker can create an attack by sending hundreds or thousands of e-mails a with very large attachments.",
+    "options": {
+      "A": "Connection Attack",
+      "B": "Auto responder Attack",
+      "C": "Attachment Overloading Attack",
+      "D": "All the above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following tool is used for Windows for network queries from DNS lookups to trace routes?",
+    "options": {
+      "A": "Sam Spade",
+      "B": "SuperScan",
+      "C": "NetScan",
+      "D": "Netcat"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which tool is used for ping sweeps and port scanning?",
+    "options": {
+      "A": "Netcat",
+      "B": "SamSpade",
+      "C": "SuperScan",
+      "D": "All the above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following tool is used for security checks as port scanning and firewall testing?",
+    "options": {
+      "A": "Netcat",
+      "B": "Nmap",
+      "C": "Netscan",
+      "D": "None of the above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the most important activity in system cracking?",
+    "options": {
+      "A": "Information gathering",
+      "B": "Cracking password",
+      "C": "Escalating privileges",
+      "D": "Covering tracks"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which Nmap scan does not completely open a TCP connection?",
+    "options": {
+      "A": "SYN stealth scan",
+      "B": "TCP scan",
+      "C": "XMAS tree scan",
+      "D": "ACK scan"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Key loggers are form of",
+    "options": {
+      "A": "Spyware",
+      "B": "Shoulder surfing",
+      "C": "Trojan",
+      "D": "Social engineering"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Nmap is abbreviated as Network Mapper.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is a popular tool used for discovering network as well as security auditing.",
+    "options": {
+      "A": "Ettercap",
+      "B": "Metasploit",
+      "C": "Nmap",
+      "D": "Burp Suit"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of this Nmap do not check?",
+    "options": {
+      "A": "Services different hosts are offering",
+      "B": "On what OS they are running.",
+      "C": "What kind of firewall in use?",
+      "D": "What type of antivirus in use?"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is purpose of Denial of Service attacks?",
+    "options": {
+      "A": "Exploit weakness in TCP/IP attack.",
+      "B": "To execute a trojan horse on a system.",
+      "C": "To overload a system so it is no longer operational.",
+      "D": "To shutdown services by turning them off."
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the some of the most common vulnerabilities that exist in a network system?",
+    "options": {
+      "A": "Changing manufacturer, or recommended settings of newly installed application.",
+      "B": "Additional unused feature on commercial software package.",
+      "C": "Utilizing open source application code.",
+      "D": "Balancing security and ease of use of system."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Which of the following is not a characteristic of ethical hacker?",
+    "options": {
+      "A": "Excellent knowledge of Windows.",
+      "B": "Understands the process of exploiting network vulnerabilities.",
+      "C": "Patience, persistence and perseverance.",
+      "D": "Has the highest level of security for the organization."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ ethical hacking.",
+    "options": {
+      "A": "Local networking",
+      "B": "Social engineering",
+      "C": "Physical entry",
+      "D": "Remote networking"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "The first phase of hacking an IT system is compromise of which foundation of security?",
+    "options": {
+      "A": "Availability",
+      "B": "Confidentiality",
+      "C": "Integrity",
+      "D": "Authentication"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Why would a ping sweep be used?",
+    "options": {
+      "A": "To identify live systems",
+      "B": "To locate live systems",
+      "C": "To identify open ports",
+      "D": "To locate firewalls"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What are the port states determined by Nmap?",
+    "options": {
+      "A": "Active, inactive, standby",
+      "B": "Open, half-open, closed",
+      "C": "Open, filtered, unfiltered",
+      "D": "Active, closed, unused"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What port does Telnet use?",
+    "options": {
+      "A": "22",
+      "B": "80",
+      "C": "20",
+      "D": "23"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which of the following will allow foot printing to be conducted without detection?",
+    "options": {
+      "A": "PingSweep",
+      "B": "Traceroute",
+      "C": "War Dialers",
+      "D": "ARIN"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Performing hacking activities with the intent on gaining visibility for an unfair situation is called",
+    "options": {
+      "A": "Cracking",
+      "B": "Analysis",
+      "C": "Hacktivism",
+      "D": "Exploitation"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Why would a hacker use a proxy server?",
+    "options": {
+      "A": "To create a stronger connection with the target.",
+      "B": "To create a ghost server on the network.",
+      "C": "To obtain a remote access connection",
+      "D": "To hide malicious activity on the network"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which phase of hacking performs actual attack on a network or system?",
+    "options": {
+      "A": "Reconnaissance",
+      "B": "Maintaining Access",
+      "C": "Scanning",
+      "D": "Gaining Access"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "______ stack",
+    "options": {
+      "A": "Passive stack",
+      "B": "Active stack",
+      "C": "Passive banner grabbing",
+      "D": "Scanned"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Services running on a system are determined by",
+    "options": {
+      "A": "The system’s IP address",
+      "B": "The Active Directory",
+      "C": "The system’s network name",
+      "D": "The port assigned"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What are the types of scanning?",
+    "options": {
+      "A": "Port, network, and services",
+      "B": "Network, vulnerability, and port",
+      "C": "Passive, active, and interactive",
+      "D": "Server, client, and network"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Enumeration is part of what phase of ethical hacking?",
+    "options": {
+      "A": "Reconnaissance",
+      "B": "Maintaining Access",
+      "C": "Gaining Access",
+      "D": "Scanning"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "is a popular IP address and port scanner.",
+    "options": {
+      "A": "Cain and Abel",
+      "B": "Snort",
+      "C": "Angry IP Scanner",
+      "D": "Ettercap"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "is a popular tool used for network analysis in multiprotocol diverse network",
+    "options": {
+      "A": "Snort",
+      "B": "SuperScan",
+      "C": "Burp Suit",
+      "D": "EtterPeak"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "scans TCP ports and resolves different hostnames.",
+    "options": {
+      "A": "SuperScan",
+      "B": "Snort",
+      "C": "Ettercap",
+      "D": "QualysGuard"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What tool can be used to perform SNMP enumeration?",
+    "options": {
+      "A": "DNSlookup",
+      "B": "Whois",
+      "C": "Nslookup",
+      "D": "IP Network Browser"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Wireshark is a tool.",
+    "options": {
+      "A": "network protocol analysis",
+      "B": "network connection security",
+      "C": "connection analysis",
+      "D": "defending malicious packet-filtering"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Aircrack-ng is used for",
+    "options": {
+      "A": "Firewall bypassing",
+      "B": "Wi-Fi attacks",
+      "C": "Packet filtering",
+      "D": "System password cracking"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Phishing is a form of",
+    "options": {
+      "A": "Spamming",
+      "B": "Identify Theft",
+      "C": "Impersonation",
+      "D": "Scanning"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the types of scanning?",
+    "options": {
+      "A": "Port, network, and services",
+      "B": "Network, vulnerability, and port",
+      "C": "Passive, active, and interactive",
+      "D": "Server, client, and network"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "is used for searching of multiple hosts in order to target just one specific open port.",
+    "options": {
+      "A": "Ping Sweep",
+      "B": "Port scan",
+      "C": "Ipconfig",
+      "D": "Spamming"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "ARP spoofing is often referred to as",
+    "options": {
+      "A": "Man-in-the-Middle attack",
+      "B": "Denial-of-Service attack",
+      "C": "Sniffing",
+      "D": "Spoofing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is a tool that allows you to look into network and analyze data going across the wire for network optimization, security and troubleshooting purposes.",
+    "options": {
+      "A": "Network analyzer",
+      "B": "Crypt tool",
+      "C": "John-the -Ripper",
+      "D": "Back track"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is not a function of network analyzer tool.",
+    "options": {
+      "A": "Captures all network traffic",
+      "B": "Interprets or decodes what is found into a human-readable format.",
+      "C": "Displays it all in chronological order.",
+      "D": "Banner grabbing"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "protocol is used for network monitoring.",
+    "options": {
+      "A": "FTP",
+      "B": "SNMP",
+      "C": "RELNET",
+      "D": "ARP"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the attack called “evil twin”?",
+    "options": {
+      "A": "rouge access point",
+      "B": "ARP poisoning",
+      "C": "session hijacking",
+      "D": "MAC spoofing"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "What is the primary goal of an ethical hacker?",
+    "options": {
+      "A": "avoiding detection",
+      "B": "testing security controls",
+      "C": "resolving security vulnerabilities",
+      "D": "determining return on investment for security measures"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are the forms of password cracking technique?",
+    "options": {
+      "A": "Attack syllable",
+      "B": "Attack brute forcing",
+      "C": "Attacks hybrid",
+      "D": "All the above"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Which type of hacker represents the highest risk to your network?",
+    "options": {
+      "A": "black-hat hackers",
+      "B": "grey-hat hackers",
+      "C": "script kiddies",
+      "D": "disgruntled employees"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Hacking for a cause is called",
+    "options": {
+      "A": "hacktivism",
+      "B": "black-hat hacking",
+      "C": "active hacking",
+      "D": "activism"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "is a type of cyber attack that occurs from outside the network.",
+    "options": {
+      "A": "local access",
+      "B": "remote attack",
+      "C": "internal attack",
+      "D": "physical access"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "A type of attack that overloads the resources of a single system to cause it to crash or hang.",
+    "options": {
+      "A": "Resource Starvation",
+      "B": "Active Sniffing",
+      "C": "Passive Sniffing",
+      "D": "Session Hijacking"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "In computer networking, is any technical effort to manipulate the normal behavior of network connections and connected systems.",
+    "options": {
+      "A": "Hacking",
+      "B": "Evidence",
+      "C": "Tracing",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "generally refers to unauthorized intrusion into a computer or a network.",
+    "options": {
+      "A": "Hacking",
+      "B": "Evidence",
+      "C": "Tracing",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "We can eliminate many well-known network vulnerabilities by simply patch-ing your network hosts with their latest and",
+    "options": {
+      "A": "Hackers and Prackers",
+      "B": "Updates and patches",
+      "C": "Firewalls and antivirus",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "Network consist devices such as routers, firewalls, hosts that you must assess as a part of process.",
+    "options": {
+      "A": "Prackers",
+      "B": "Black hat hacking",
+      "C": "Grey hat hacking process",
+      "D": "Ethical hacking process"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Network infrastructure vulnerabilities are the foundation for most technical security issues in your information systems.",
+    "options": {
+      "A": "Operating system vulnerabilities",
+      "B": "Web vulnerabilities",
+      "C": "Wireless network vulnerabilities",
+      "D": "Network infrastructure vulnerabilities"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "attack, which can take down your Internet connection or your entire network.",
+    "options": {
+      "A": "MAC",
+      "B": "DOS",
+      "C": "IDS",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "DOS stands for",
+    "options": {
+      "A": "Detection of system",
+      "B": "Denial of Service",
+      "C": "Detection of service",
+      "D": "None of above"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "IDS stands for",
+    "options": {
+      "A": "Intrusion detection system",
+      "B": "Information documentation service",
+      "C": "Intrusion documentation system",
+      "D": "None of above"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "Which protocols are in use is vulnerable",
+    "options": {
+      "A": "TCL",
+      "B": "SSL",
+      "C": "FTP",
+      "D": "SMTP"
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "SSL stands for",
+    "options": {
+      "A": "Secure Sockets Layer",
+      "B": "Software Security Layer",
+      "C": "Socket security layer",
+      "D": "System software layer"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "include phishing, SQL injection, hacking, social engineering, spamming, denial of service attacks, Trojans, virus and worm attacks.",
+    "options": {
+      "A": "Operating system vulnerabilities",
+      "B": "Web vulnerabilities",
+      "C": "Wireless network vulnerabilities",
+      "D": "Network infrastructure vulnerabilities"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Who invent worm attack?",
+    "options": {
+      "A": "Brightn Godfrey",
+      "B": "Alan yeung",
+      "C": "Robert Morris",
+      "D": "None of above"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "Which of the following is not a typical characteristic of an ethical hacker?",
+    "options": {
+      "A": "Excellent knowledge of Windows.",
+      "B": "Understands the process of exploiting network vulnerabilities.",
+      "C": "Patience, persistence and perseverance.",
+      "D": "Has the highest level of security for the organization."
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "What is the purpose of a Denial of Service attack?",
+    "options": {
+      "A": "Exploit a weakness in the TCP/IP stack",
+      "B": "To execute a Trojan on a system",
+      "C": "To overload a system so it is no longer operational",
+      "D": "To shutdown services by turning them off"
+    },
+    "correct_option": "C"
+  },
+  {
+    "question": "What are some of the most common vulnerabilities that exist in a network or system?",
+    "options": {
+      "A": "Changing manufacturer, or recommended, settings of a newly installed application.",
+      "B": "Additional unused features on commercial software packages.",
+      "C": "Utilizing open source application code",
+      "D": "Balancing security concerns with functionality and ease of use of a system."
+    },
+    "correct_option": "B"
+  },
+  {
+    "question": "What is the sequence of a TCP connection?",
+    "options": {
+      "A": "SYN-ACK-FIN",
+      "B": "SYN-SYN ACK-ACK",
+      "C": "SYN-ACK",
+      "D": "SYN-SYN-ACK"
+    },
+    "correct_option": "D"
+  },
+  {
+    "question": "Why would a ping sweep be used?",
+    "options": {
+      "A": "To identify live systems",
+      "B": "To locate live systems",
+      "C": "To identify open ports",
+      "D": "To locate firewalls"
+    },
+    "correct_option": "A"
+  },
+  {
+    "question": "A packet with no flags set is which type of scan?",
+    "options": {
+      "A": "TCP",
+      "B": "XMAS",
+      "C": "IDLE",
+      "D": "NULL"
+    },
+    "correct_option": "D"
+  }
+]
